@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinh Vật Studio</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">🐉</span><div><h1>Sinh Vật Studio</h1><p>Chọn loài, chọn giọng, bấm tạo video</p></div></div>
+  <div id="status" class="status"></div>
+</header>
+
+<main>
+  <section class="setup">
+    <div class="card">
+      <h2><span class="num">1</span>Chọn loài</h2>
+      <div class="row">
+        <input id="search" type="search" placeholder="Tìm loài...">
+        <select id="channelFilter"><option value="">Tất cả kênh</option></select>
+      </div>
+      <div id="creatures" class="creatures"></div>
+    </div>
+
+    <div class="card">
+      <h2><span class="num">2</span>Giọng đọc</h2>
+      <div id="engines" class="seg"></div>
+      <div class="row">
+        <select id="voice"></select>
+        <button id="previewVoice" class="ghost" title="Nghe thử giọng">▶ Nghe thử</button>
+      </div>
+      <label class="slider">Tốc độ <input id="speed" type="range" min="0.8" max="1.3" step="0.05" value="1"><b id="speedVal">1.00×</b></label>
+      <audio id="voiceAudio" controls hidden></audio>
+      <p id="langNote" class="hint"></p>
+      <details id="cloneBox">
+        <summary>Thêm giọng clone (VieNeu, đoạn ghi âm 3-8 giây)</summary>
+        <div class="row">
+          <input id="cloneName" placeholder="Tên giọng, vd: Giọng tao">
+          <input id="cloneFile" type="file" accept="audio/*">
+          <button id="cloneBtn" class="ghost">Thêm</button>
+        </div>
+        <p class="hint">Chỉ clone giọng của chính mày hoặc người đã đồng ý.</p>
+      </details>
+    </div>
+
+    <div class="card">
+      <h2><span class="num">3</span>Kịch bản</h2>
+      <div class="seg" id="scriptSrc">
+        <button data-v="full">Có sẵn · bản dài</button>
+        <button data-v="reel">Có sẵn · reel 30-45s</button>
+        <button data-v="ai">AI viết mới</button>
+      </div>
+      <div id="aiBox" hidden>
+        <div class="row">
+          <select id="aiKind"><option value="full">Bản dài ~60-75s</option><option value="reel">Reel 30-45s</option></select>
+          <button id="aiBtn" class="ghost">✨ Cho AI viết thử</button>
+        </div>
+        <textarea id="aiNote" rows="2" placeholder="Yêu cầu thêm (không bắt buộc): vd tập trung vào vụ nhìn thấy năm 1967, giọng kể rùng rợn hơn..."></textarea>
+        <p class="hint">Không bấm viết thử thì AI sẽ tự viết khi tạo video.</p>
+      </div>
+      <div id="scriptPreview" class="scenes"></div>
+    </div>
+
+    <div class="card">
+      <h2><span class="num">4</span>Hình ảnh và nhạc</h2>
+      <label>Phong cách vẽ <select id="style"></select></label>
+      <p id="styleNote" class="hint"></p>
+      <label>Nguồn vẽ <select id="provider"></select></label>
+      <div class="checks">
+        <label><input type="checkbox" id="consistent" checked> Giữ sinh vật giống nhau giữa các cảnh</label>
+        <label><input type="checkbox" id="effects" checked> Hiệu ứng sương, hạt phim, bụi bay</label>
+        <label><input type="checkbox" id="titles" checked> Chữ lớn đầu mỗi cảnh</label>
+      </div>
+      <div class="row">
+        <label>Nhạc nền <select id="music"><option value="">Không nhạc</option></select></label>
+        <label class="slider">Âm lượng <input id="musicVol" type="range" min="0" max="0.4" step="0.02" value="0.12"></label>
+      </div>
+      <p class="hint">Bỏ file nhạc (.mp3) vào thư mục <code>studio/music/</code> để chọn ở đây.</p>
+    </div>
+
+    <button id="go" class="go">🎬 Tạo video</button>
+    <p id="goMsg" class="hint center"></p>
+  </section>
+
+  <section class="progress">
+    <div class="card sticky">
+      <div class="jobhead">
+        <h2 id="jobTitle">Chưa có video nào đang làm</h2>
+        <span id="jobStatus" class="badge"></span>
+      </div>
+      <p id="jobMeta" class="hint"></p>
+      <ol id="steps" class="steps"></ol>
+      <div id="sceneStrip" class="strip"></div>
+      <div id="result" hidden>
+        <video id="player" controls playsinline></video>
+        <div class="links" id="links"></div>
+      </div>
+      <div class="row">
+        <button id="cancel" class="danger" hidden>Dừng</button>
+      </div>
+      <details open><summary>Nhật ký</summary><pre id="log" class="log"></pre></details>
+    </div>
+  </section>
+</main>
+
+<section class="history">
+  <h2>Video đã làm</h2>
+  <div id="history" class="grid"></div>
+</section>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
