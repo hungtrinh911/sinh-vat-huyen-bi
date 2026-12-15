@@ -1,0 +1,102 @@
+{
+  "slug": "bigfoot",
+  "title_vi": "Bigfoot: 59 giây gây tranh cãi suốt nửa thế kỷ",
+  "channel": "World",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "massive hairy bipedal ape-man, 2.5 meters tall, dark reddish-brown fur, long arms, conical head, Pacific Northwest forest",
+  "image_search": [
+    "Bigfoot footprint cast",
+    "Bluff Creek California",
+    "Gigantopithecus"
+  ],
+  "stock_terms": [
+    "redwood forest",
+    "foggy forest",
+    "black bear standing",
+    "footprints mud",
+    "old film camera"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Ngày 20 tháng 10 năm 1967, ở Bluff Creek, California, hai người đàn ông quay được 59 giây khiến cả thế giới tranh cãi.",
+      "visual": "Rừng gỗ đỏ, máy quay phim 16mm cũ.",
+      "image_prompt": "vintage 16mm film camera on a log beside a creek in a misty redwood forest, 1960s",
+      "video_prompt": "camera slowly pushes toward the creek bank, film grain flicker, fog drifting"
+    },
+    {
+      "id": 2,
+      "section": "Truyền thuyết",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Người bản địa Bắc Mỹ từ lâu kể về người hoang dã trong rừng. Tên Sasquatch bắt nguồn từ tiếng Halkomelem ở British Columbia.",
+      "visual": "Rừng già, bóng người khổng lồ xa xa.",
+      "image_prompt": "silhouette of a huge hairy figure between giant trees at dusk, seen from far away",
+      "video_prompt": "figure steps behind a tree and disappears, slow pan"
+    },
+    {
+      "id": 3,
+      "section": "Cái tên Bigfoot",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Năm 1958, báo Humboldt Times đưa tin về những dấu chân khổng lồ ở một công trường. Cái tên Bigfoot ra đời từ đó.",
+      "visual": "Dấu chân lớn trên bùn, công trường gỗ thập niên 50.",
+      "image_prompt": "giant humanlike footprints in fresh mud next to a 1950s logging bulldozer",
+      "video_prompt": "camera tracks along the footprints, shallow depth of field"
+    },
+    {
+      "id": 4,
+      "section": "Vụ giả mạo",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Năm 2002, khi Ray Wallace qua đời, gia đình ông nói chính ông đã làm những dấu chân đó bằng một đôi chân gỗ.",
+      "visual": "Đôi chân gỗ khắc hình bàn chân lớn.",
+      "image_prompt": "pair of carved wooden giant feet with straps lying on a workbench, dramatic side light",
+      "video_prompt": "slow rotate around the wooden feet, dust particles in light"
+    },
+    {
+      "id": 5,
+      "section": "Khoa học",
+      "duration_s": 16,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Năm 2014, các nhà di truyền học phân tích lông được cho là của người vượn. Tất cả đều thuộc loài đã biết: gấu, sói, bò, cả người. Chưa từng có một bộ xương Bigfoot.",
+      "visual": "Phòng thí nghiệm DNA, sợi lông dưới kính hiển vi.",
+      "image_prompt": "scientist examining a single brown hair under a microscope in a modern genetics lab",
+      "video_prompt": "monitor shows DNA sequence scrolling, focus pull to the scientist"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 12,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Nhiều nhân chứng có thể đã thấy một con gấu đen đứng bằng hai chân. Nhưng đoạn phim năm 1967 vẫn chưa ai giải thích thuyết phục hết. Bạn tin không?",
+      "visual": "Gấu đen đứng thẳng trong sương.",
+      "image_prompt": "black bear standing upright on hind legs in foggy forest, looking at the camera",
+      "video_prompt": "bear drops to all fours and walks away into fog"
+    }
+  ],
+  "youtube": {
+    "title": "Bigfoot có thật? Sự thật về đoạn phim 1967 #bigfoot #sasquatch",
+    "description": "Đoạn phim Patterson–Gimlin, vụ dấu chân giả của Ray Wallace và kết quả DNA năm 2014.",
+    "tags": [
+      "bigfoot",
+      "sasquatch",
+      "người vượn",
+      "sinh vật huyền bí",
+      "cryptid"
+    ],
+    "thumbnail": {
+      "text": "BIGFOOT CÓ THẬT?",
+      "prompt": "huge hairy ape-man walking across a forest clearing, looking back over its shoulder, grainy film look"
+    }
+  }
+}

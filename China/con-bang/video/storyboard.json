@@ -1,0 +1,101 @@
+{
+  "slug": "con-bang",
+  "title_vi": "Côn Bằng: cá nghìn dặm hóa chim che trời",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "Kunpeng: a colossal whale-like fish thousands of li long transforming into a gigantic bird whose wings are like clouds covering the sky",
+  "image_search": [
+    "Kun Peng",
+    "Zhuangzi",
+    "North Sea"
+  ],
+  "stock_terms": [
+    "ocean aerial",
+    "giant whale",
+    "clouds timelapse",
+    "eagle soaring",
+    "stormy ocean"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Biển Bắc có một con cá tên là Côn. Côn lớn không biết mấy nghìn dặm. Đó là câu mở đầu sách Trang Tử.",
+      "visual": "Biển Bắc tối, bóng cá khổng lồ.",
+      "image_prompt": "dark northern ocean from above, a gigantic fish shadow longer than islands beneath the surface",
+      "video_prompt": "shadow moves, waves part"
+    },
+    {
+      "id": 2,
+      "section": "Hóa chim",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Côn hóa thành chim, tên là Bằng. Lưng Bằng cũng không biết mấy nghìn dặm, cánh như mây rủ xuống che kín bầu trời.",
+      "visual": "Cá biến thành chim khổng lồ.",
+      "image_prompt": "colossal fish breaching the ocean and transforming into a gigantic bird with cloud-like wings",
+      "video_prompt": "fins become wings, water becomes clouds"
+    },
+    {
+      "id": 3,
+      "section": "Bay về Nam",
+      "duration_s": 14,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Khi biển động, chim Bằng vỗ cánh trên mặt nước ba nghìn dặm, cưỡi gió xoáy bay lên chín vạn dặm, sang biển Nam.",
+      "visual": "Chim Bằng cưỡi lốc xoáy.",
+      "image_prompt": "gigantic bird rising on a whirlwind above the ocean, beating wings across the horizon",
+      "video_prompt": "whirlwind lifts the bird into the stratosphere"
+    },
+    {
+      "id": 4,
+      "section": "Ngụ ngôn",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nhưng đây là ngụ ngôn. Con ve và chim cưu cười chim Bằng: bay cao thế làm gì? Trang Tử muốn nói về sự hạn hẹp của tầm nhìn nhỏ.",
+      "visual": "Con ve trên cành nhìn lên chim Bằng.",
+      "image_prompt": "tiny cicada on a branch looking up at an enormous bird blotting out the sky",
+      "video_prompt": "cicada chirps, the bird passes overhead"
+    },
+    {
+      "id": 5,
+      "section": "Ngày nay",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Tên Côn Bằng ngày nay được đặt cho máy bay vận tải Y-20, chip máy chủ, và cả một loài thằn lằn bay hóa thạch.",
+      "visual": "Máy bay vận tải bay qua mây.",
+      "image_prompt": "large military transport aircraft flying above clouds at sunset, the shadow of a giant mythical bird beside it",
+      "video_prompt": "bird shadow and plane fly together"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Côn Bằng là thần thoại lớn nhất Trung Hoa, và cũng là bài học về tự do: muốn bay xa, phải chờ được gió lớn.",
+      "visual": "Chim Bằng bay vào mặt trời.",
+      "image_prompt": "gigantic bird flying toward a rising sun over the southern sea",
+      "video_prompt": "bird becomes a silhouette in the sun"
+    }
+  ],
+  "youtube": {
+    "title": "Côn Bằng: con cá dài nghìn dặm hóa chim che trời #cônbằng #trangtử",
+    "description": "Thần thoại Côn Bằng trong thiên Tiêu Dao Du của Trang Tử.",
+    "tags": [
+      "côn bằng",
+      "kunpeng",
+      "trang tử",
+      "thần thoại trung hoa"
+    ],
+    "thumbnail": {
+      "text": "CÁ HÓA CHIM",
+      "prompt": "gigantic fish breaching and turning into a cloud-winged bird over a stormy sea"
+    }
+  }
+}

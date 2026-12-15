@@ -1,0 +1,16 @@
+{
+  "video_subject": "Kraken: quái vật biển có thật",
+  "video_script": "Hàng trăm năm, thủy thủ Bắc Âu thề đã thấy một hòn đảo biết lặn xuống biển. Họ gọi nó là Kraken. Năm 1752, giám mục Na Uy Erik Pontoppidan viết rằng Kraken lớn như một hòn đảo, khi lặn xuống tạo xoáy nước có thể kéo chìm tàu. Nhưng Kraken có thể có thật. Mực ống khổng lồ Architeuthis dài tới khoảng 12 mét, có đôi mắt lớn nhất trong giới động vật, to cỡ cái đĩa ăn. Năm 2004, nhà khoa học Nhật Tsunemi Kubodera chụp được mực khổng lồ sống lần đầu tiên. Năm 2012, người ta quay được nó trong môi trường tự nhiên ở độ sâu hàng trăm mét. Kẻ thù của nó là cá nhà táng. Trên da cá nhà táng còn những vết giác hút tròn, dấu tích của những trận chiến dưới đáy biển. Kraken không đánh chìm tàu. Nhưng con quái vật thật vẫn đang sống ở nơi con người hiếm khi chạm tới. Bạn nghĩ biển sâu còn giấu gì nữa?",
+  "video_terms": [
+    "deep ocean",
+    "giant squid",
+    "stormy sea ship",
+    "underwater darkness",
+    "sperm whale"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

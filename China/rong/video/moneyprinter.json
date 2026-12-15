@@ -1,0 +1,16 @@
+{
+  "video_subject": "Rồng Trung Hoa đến từ đâu?",
+  "video_script": "Rồng phương Tây phun lửa, giết người. Rồng phương Đông lại làm mưa, ban phúc. Vì sao cùng là rồng mà khác nhau đến thế? Rồng Trung Hoa là tổng hợp của nhiều loài: thân rắn, vảy cá, móng chim ưng, sừng hươu, thường ôm một viên ngọc minh châu. Ở Bộc Dương, Hà Nam, các nhà khảo cổ tìm thấy hình rồng xếp bằng vỏ trai trong một ngôi mộ khoảng 6000 năm tuổi. Giới học giả đưa ra bốn giả thuyết: rồng sinh ra từ con rắn, từ cá sấu Dương Tử, từ tín ngưỡng thờ sấm sét, và từ thờ thiên nhiên. Rồng trở thành biểu tượng của hoàng đế. Thời Minh và Thanh, rồng năm móng chỉ hoàng đế mới được dùng. Từ vỏ trai đến ngai vàng, rồng là giấc mơ của người xưa về sức mạnh của mưa và trời.",
+  "video_terms": [
+    "chinese dragon dance",
+    "misty mountains china",
+    "yangtze river",
+    "thunderstorm",
+    "forbidden city"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

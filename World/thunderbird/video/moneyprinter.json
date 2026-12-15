@@ -1,0 +1,16 @@
+{
+  "video_subject": "Thunderbird: linh điểu vỗ cánh ra sấm",
+  "video_script": "Khi bầu trời Bắc Mỹ nổi giông, nhiều dân tộc bản địa tin rằng đó là tiếng vỗ cánh của Thunderbird, Chim Sấm. Người Algonquian kể Chim Sấm vỗ cánh tạo ra sấm, chớp mắt tạo ra sét. Nó là đấng bảo hộ, nhưng đòi hỏi được tôn kính. Hình Chim Sấm xuất hiện ở các di chỉ khảo cổ khoảng 4000 năm qua, từ tranh khắc đá ở Wisconsin đến cột totem bờ Tây Bắc. Bắc Mỹ từng có chim khổng lồ thật: loài teratorn, sải cánh tới khoảng 5 mét. Nhưng chúng tuyệt chủng từ cuối Kỷ Băng hà. Ngày nay vẫn có người kể thấy chim khổng lồ trên bầu trời nước Mỹ. Phần lớn có thể là kền kền khoang cổ hoặc đại bàng bị ước lượng sai kích thước. Chim Sấm là biểu tượng thiêng của những dân tộc vẫn đang sống. Lần tới nghe sấm, hãy nhớ đến nó.",
+  "video_terms": [
+    "thunderstorm sky",
+    "eagle flying",
+    "totem pole",
+    "pacific northwest coast",
+    "lightning"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

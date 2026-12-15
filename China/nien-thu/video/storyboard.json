@@ -1,0 +1,101 @@
+{
+  "slug": "nien-thu",
+  "title_vi": "Niên thú: con quái vật đứng sau phong tục Tết",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "Nian beast: flat-faced lion-like monster with dog body, two long horns, large sharp teeth, afraid of red and loud noises",
+  "image_search": [
+    "Nian beast",
+    "Chinese New Year firecrackers",
+    "Lion dance"
+  ],
+  "stock_terms": [
+    "firecrackers",
+    "red lanterns",
+    "lion dance",
+    "chinese new year",
+    "snowy village night"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Vì sao Tết phải treo đồ đỏ và đốt pháo? Truyền thuyết nói tất cả là để đuổi một con quái vật tên là Niên.",
+      "visual": "Làng cổ đêm giao thừa, bóng quái vật.",
+      "image_prompt": "ancient Chinese village on New Year's Eve in snow, a huge horned beast shadow approaching",
+      "video_prompt": "villagers shut doors"
+    },
+    {
+      "id": 2,
+      "section": "Niên",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Mỗi đêm giao thừa, Niên từ dưới biển hoặc trong núi lên làng, ăn gia súc, mùa màng, cả trẻ con.",
+      "visual": "Niên thú cận cảnh.",
+      "image_prompt": "flat-faced lion-like beast with two long horns and sharp teeth stalking through a snowy village",
+      "video_prompt": "beast sniffs the air"
+    },
+    {
+      "id": 3,
+      "section": "Ông lão",
+      "duration_s": 14,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Một năm, có ông lão mặc áo đỏ đến làng. Ông dán giấy đỏ, đốt tre cho nổ lốp bốp. Niên sợ hãi bỏ chạy.",
+      "visual": "Ông lão áo đỏ, tre nổ.",
+      "image_prompt": "old man in red robe lighting bamboo that explodes with sparks in front of a house with red paper",
+      "video_prompt": "beast recoils from the bang and flees"
+    },
+    {
+      "id": 4,
+      "section": "Phong tục",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Từ đó có tục treo câu đối đỏ, đèn lồng đỏ, đốt pháo và múa lân. Ăn Tết, người Hoa gọi là quá niên, vượt qua con Niên.",
+      "visual": "Đường phố Tết rực đỏ.",
+      "image_prompt": "street full of red lanterns, couplets and a lion dance with firecrackers",
+      "video_prompt": "lion dance leaps, confetti flies"
+    },
+    {
+      "id": 5,
+      "section": "Sự thật",
+      "duration_s": 16,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nhưng nguồn văn bản sớm nhất nhắc đến con Niên chỉ có từ đầu thế kỷ 20. Trong khi tục đốt tre xua tà đã có từ hơn một nghìn năm trước.",
+      "visual": "Trang sách cổ và trang báo đầu thế kỷ 20.",
+      "image_prompt": "ancient book page next to an early 20th century newspaper page, candlelight",
+      "video_prompt": "camera moves from old book to newspaper"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 8,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Có thể Niên trẻ hơn bạn nghĩ. Nhưng câu chuyện thì vẫn làm Tết thêm vui.",
+      "visual": "Pháo hoa trên trời đêm.",
+      "image_prompt": "fireworks exploding over a Chinese city skyline at midnight",
+      "video_prompt": "fireworks burst"
+    }
+  ],
+  "youtube": {
+    "title": "Niên thú: quái vật đứng sau phong tục Tết có thể chỉ mới 100 tuổi #tết #niênthú",
+    "description": "Truyền thuyết con Niên, phong tục Tết và những gì sử liệu thật sự nói.",
+    "tags": [
+      "niên thú",
+      "nian",
+      "tết nguyên đán",
+      "thần thoại trung hoa"
+    ],
+    "thumbnail": {
+      "text": "QUÁI VẬT NGÀY TẾT",
+      "prompt": "horned Nian beast fleeing from red lanterns and firecrackers in a snowy village"
+    }
+  }
+}

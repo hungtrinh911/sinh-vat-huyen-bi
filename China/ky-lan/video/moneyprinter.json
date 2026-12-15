@@ -1,0 +1,16 @@
+{
+  "video_subject": "Kỳ lân và con hươu cao cổ năm 1414",
+  "video_script": "Năm 1414, hoàng đế nhà Minh nhận được một con kỳ lân. Chỉ có điều, nó đến từ châu Phi. Kỳ lân là thần thú một sừng, thân hươu, có vảy, hiền đến mức không giẫm lên cỏ sống. Nó xuất hiện khi thánh nhân ra đời. Sử chép năm 481 trước Công nguyên, nước Lỗ bắt được một con lân. Khổng Tử nhận ra nó, và người ta coi đó là điềm ông sắp mất. Hạm đội Trịnh Hòa đến Malindi, nay thuộc Kenya, và mang về một con hươu cao cổ. Triều đình gọi nó là kỳ lân, điềm lành cho hoàng đế Vĩnh Lạc. Đến nay, tiếng Nhật và tiếng Hàn vẫn gọi hươu cao cổ là kirin, tức kỳ lân. Đôi khi thần thoại không biến mất. Nó chỉ tìm được một con vật thật để khoác lên.",
+  "video_terms": [
+    "giraffe",
+    "chinese treasure ship",
+    "ming dynasty palace",
+    "african savanna",
+    "ancient chinese painting"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

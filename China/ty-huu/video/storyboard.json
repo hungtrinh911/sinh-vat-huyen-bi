@@ -1,0 +1,101 @@
+{
+  "slug": "ty-huu",
+  "title_vi": "Tỳ Hưu: thần thú chỉ ăn vàng",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "Pixiu: muscular winged lion-like beast with one or two horns, curled mane, big belly, jade-green or gold, auspicious clouds",
+  "image_search": [
+    "Pixiu",
+    "Bixie stone sculpture Nanjing",
+    "Tianlu tomb guardian"
+  ],
+  "stock_terms": [
+    "gold coins",
+    "jade carving",
+    "stone statue",
+    "chinese tomb",
+    "feng shui"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Có một loài thần thú chỉ ăn vàng bạc châu báu, mà không bao giờ thải ra. Người ta đặt nó trong nhà để giữ của.",
+      "visual": "Tỳ Hưu nuốt đồng vàng.",
+      "image_prompt": "winged lion-like Pixiu swallowing a stream of gold coins, glowing",
+      "video_prompt": "coins pour into its mouth"
+    },
+    {
+      "id": 2,
+      "section": "Hai loại",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Tỳ Hưu có hai loại theo số sừng: Thiên Lộc một sừng giữ tài lộc, Tịch Tà hai sừng xua đuổi tà ma.",
+      "visual": "Hai con Tỳ Hưu một sừng và hai sừng.",
+      "image_prompt": "two Pixiu statues facing each other, one with a single horn and one with two horns, jade",
+      "video_prompt": "camera arcs between them"
+    },
+    {
+      "id": 3,
+      "section": "Tên gọi",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Trong văn bản cổ, chữ Tỳ chỉ một loài mèo lớn giống báo. Thần thú có lẽ bắt đầu từ một con thú săn mồi có thật.",
+      "visual": "Báo hoa mai hóa thành Tỳ Hưu.",
+      "image_prompt": "leopard in ink painting gradually transforming into a winged Pixiu",
+      "video_prompt": "brush strokes morph the animal"
+    },
+    {
+      "id": 4,
+      "section": "Lăng mộ",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Quanh Nam Kinh vẫn còn những tượng đá thú có cánh khổng lồ canh lăng mộ từ thời Nam triều, hơn 1500 năm tuổi.",
+      "visual": "Tượng đá thú có cánh phủ rêu ngoài đồng.",
+      "image_prompt": "giant weathered stone winged beast statue guarding a tomb path in a field near Nanjing, morning mist",
+      "video_prompt": "slow orbit around the statue"
+    },
+    {
+      "id": 5,
+      "section": "Ngày nay",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Ngày nay, Tỳ Hưu là món đồ phong thủy phổ biến nhất châu Á. Còn có mang lại tiền hay không, đó là chuyện niềm tin.",
+      "visual": "Mặt dây chuyền Tỳ Hưu ngọc.",
+      "image_prompt": "jade Pixiu pendant on a red string on a wooden table with coins",
+      "video_prompt": "pendant swings gently"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Từ con báo, thành thần thú canh mộ, rồi thành bùa chiêu tài. Bạn có đang đeo một con không?",
+      "visual": "Tỳ Hưu vàng phát sáng.",
+      "image_prompt": "golden Pixiu glowing on a cloud above a night city",
+      "video_prompt": "it roars silently, coins shimmer"
+    }
+  ],
+  "youtube": {
+    "title": "Tỳ Hưu: thần thú chỉ ăn vàng không thải #tỳhưu #phongthủy",
+    "description": "Nguồn gốc Tỳ Hưu, Thiên Lộc và Tịch Tà, tượng đá canh lăng mộ Nam triều.",
+    "tags": [
+      "tỳ hưu",
+      "pixiu",
+      "phong thủy",
+      "thần thú"
+    ],
+    "thumbnail": {
+      "text": "CHỈ ĂN VÀNG",
+      "prompt": "jade and gold Pixiu sitting on a mountain of gold coins"
+    }
+  }
+}

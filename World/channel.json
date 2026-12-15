@@ -1,0 +1,12 @@
+{
+  "channel": "World",
+  "ten_kenh_goi_y": "Hồ Sơ Quái Vật",
+  "mo_ta": "Kênh về sinh vật huyền bí phương Tây và thế giới: truyền thuyết, nhân chứng, và khoa học lên tiếng.",
+  "visual_style": "cinematic dark documentary, moody fog, muted teal and amber color grade, 35mm film grain, volumetric light, ultra detailed, photorealistic",
+  "negative_prompt": "cartoon, anime, text, watermark, logo, extra limbs, deformed hands, blurry, low quality, gore",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "nhac_nen": "dark ambient, low drones, nhịp chậm (YouTube Audio Library: thể loại Ambient / Cinematic)",
+  "intro": "Logo 2s: dấu chân trên bùn + tiếng sấm. Câu chào: 'Chào mừng đến với Hồ Sơ Quái Vật.'",
+  "outro": "Câu hỏi mở cho người xem bình luận + gợi ý tập tiếp theo.",
+  "font_phu_de": "Be Vietnam Pro Bold, viền đen 4px"
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "mokele-mbembe",
+  "title_vi": "Mokele-mbembe: khủng long còn sống ở Congo?",
+  "channel": "World",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "elephant-sized river creature with long neck and long tail, brown-grey skin, partially submerged in a jungle swamp",
+  "image_search": [
+    "Likouala swamp Congo",
+    "Lake Tele",
+    "Brontosaurus Charles R. Knight"
+  ],
+  "stock_terms": [
+    "congo river",
+    "jungle swamp",
+    "african forest elephant",
+    "dugout canoe",
+    "rainforest aerial"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Năm 1980, một giáo sư Đại học Chicago lên đường vào đầm lầy Congo. Mục tiêu: tìm một con khủng long còn sống.",
+      "visual": "Thuyền độc mộc trên sông giữa rừng.",
+      "image_prompt": "expedition team in a dugout canoe on a dark jungle river in the Congo, 1980s gear",
+      "video_prompt": "canoe glides forward, mist over water"
+    },
+    {
+      "id": 2,
+      "section": "Truyền thuyết",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Người dân vùng Likouala kể về Mokele-mbembe, tiếng Lingala thường dịch là kẻ chặn dòng sông, một sinh vật lớn sống dưới nước.",
+      "visual": "Mặt nước đầm lầy bị khuấy động.",
+      "image_prompt": "large dark shape stirring under the surface of a jungle river, water bulging",
+      "video_prompt": "water parts, a long neck rises then sinks"
+    },
+    {
+      "id": 3,
+      "section": "Thám hiểm",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Roy Mackal dẫn hai đoàn năm 1980 và 1981. Hàng chục đoàn khác theo sau. Không ai mang về được bằng chứng.",
+      "visual": "Bản đồ hồ Télé, lều thám hiểm.",
+      "image_prompt": "expedition tent camp at the edge of a remote lake in the rainforest, maps on a table",
+      "video_prompt": "camera moves over the map, rain begins"
+    },
+    {
+      "id": 4,
+      "section": "Vấn đề",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Lời kể khớp với hình khủng long kéo đuôi, ngâm mình trong đầm, một quan niệm khoa học cũ đã bị bác bỏ. Có thể người ta chỉ kể lại tranh minh họa được cho xem.",
+      "visual": "So sánh tranh khủng long cũ và mới.",
+      "image_prompt": "split image: old-fashioned swamp-dwelling sauropod with dragging tail versus modern accurate sauropod walking on land",
+      "video_prompt": "image slides from old to new"
+    },
+    {
+      "id": 5,
+      "section": "Khoa học",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Khủng long chân thằn lằn tuyệt chủng 66 triệu năm trước. Nhiều lời kể có thể là voi rừng, hà mã hoặc linh vật trong tín ngưỡng địa phương.",
+      "visual": "Voi rừng châu Phi lội sông.",
+      "image_prompt": "African forest elephant wading across a jungle river, trunk raised like a long neck",
+      "video_prompt": "elephant raises its trunk, camera reveals full body"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Đầm lầy Congo vẫn chưa được khám phá hết. Nhưng có lẽ khủng long chỉ sống trong trí tưởng tượng của chúng ta.",
+      "visual": "Toàn cảnh rừng mưa từ trên cao.",
+      "image_prompt": "aerial view of endless Congo rainforest and winding river at sunset",
+      "video_prompt": "slow aerial push forward"
+    }
+  ],
+  "youtube": {
+    "title": "Khủng long còn sống ở Congo? Cuộc săn Mokele-mbembe #mokelembembe",
+    "description": "Truyền thuyết vùng Likouala, các đoàn thám hiểm của Roy Mackal và phân tích của giới khoa học.",
+    "tags": [
+      "mokele mbembe",
+      "khủng long",
+      "congo",
+      "sinh vật huyền bí",
+      "cryptid"
+    ],
+    "thumbnail": {
+      "text": "KHỦNG LONG CÒN SỐNG?",
+      "prompt": "long-necked dinosaur silhouette rising from a misty jungle river, explorer canoe in foreground"
+    }
+  }
+}

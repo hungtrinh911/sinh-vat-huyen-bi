@@ -1,0 +1,102 @@
+{
+  "slug": "thunderbird",
+  "title_vi": "Thunderbird: linh điểu vỗ cánh ra sấm",
+  "channel": "World",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "colossal bird of prey with storm-dark feathers, lightning crackling from its eyes, wingspan larger than a canoe, Pacific Northwest style motifs",
+  "image_search": [
+    "Thunderbird totem pole",
+    "Thunderbird petroglyph",
+    "Teratorn"
+  ],
+  "stock_terms": [
+    "thunderstorm sky",
+    "eagle flying",
+    "totem pole",
+    "pacific northwest coast",
+    "lightning"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Khi bầu trời Bắc Mỹ nổi giông, nhiều dân tộc bản địa tin rằng đó là tiếng vỗ cánh của Thunderbird, Chim Sấm.",
+      "visual": "Mây giông, bóng chim khổng lồ.",
+      "image_prompt": "colossal eagle-like bird silhouette inside towering storm clouds over a coastal forest",
+      "video_prompt": "lightning flashes inside the clouds as wings beat"
+    },
+    {
+      "id": 2,
+      "section": "Thần thoại",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Người Algonquian kể Chim Sấm vỗ cánh tạo ra sấm, chớp mắt tạo ra sét. Nó là đấng bảo hộ, nhưng đòi hỏi được tôn kính.",
+      "visual": "Mắt chim phát tia chớp.",
+      "image_prompt": "close-up of a giant raptor eye flashing with lightning, rain streaks",
+      "video_prompt": "eye blinks, lightning arcs outward"
+    },
+    {
+      "id": 3,
+      "section": "Dấu vết cổ",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "archive",
+      "voiceover": "Hình Chim Sấm xuất hiện ở các di chỉ khảo cổ khoảng 4000 năm qua, từ tranh khắc đá ở Wisconsin đến cột totem bờ Tây Bắc.",
+      "visual": "Cột totem có Thunderbird trên đỉnh; tranh khắc đá.",
+      "image_prompt": "carved wooden totem pole topped by a thunderbird with outstretched wings, overcast sky",
+      "video_prompt": "camera tilts up the totem pole"
+    },
+    {
+      "id": 4,
+      "section": "Chim tiền sử",
+      "duration_s": 16,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Bắc Mỹ từng có chim khổng lồ thật: loài teratorn, sải cánh tới khoảng 5 mét. Nhưng chúng tuyệt chủng từ cuối Kỷ Băng hà.",
+      "visual": "Teratorn bay trên đồng cỏ Kỷ Băng hà.",
+      "image_prompt": "giant prehistoric teratorn bird soaring over an Ice Age plain with mammoths below",
+      "video_prompt": "bird glides overhead, shadow passes over mammoths"
+    },
+    {
+      "id": 5,
+      "section": "Thời hiện đại",
+      "duration_s": 13,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Ngày nay vẫn có người kể thấy chim khổng lồ trên bầu trời nước Mỹ. Phần lớn có thể là kền kền khoang cổ hoặc đại bàng bị ước lượng sai kích thước.",
+      "visual": "Kền kền condor bay giữa hẻm núi.",
+      "image_prompt": "California condor soaring through a canyon, huge wingspan against the sun",
+      "video_prompt": "condor banks toward camera"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Chim Sấm là biểu tượng thiêng của những dân tộc vẫn đang sống. Lần tới nghe sấm, hãy nhớ đến nó.",
+      "visual": "Bầu trời sau cơn giông, cầu vồng.",
+      "image_prompt": "storm clearing over a Pacific Northwest coast at sunset, a single eagle flying",
+      "video_prompt": "clouds part, light breaks through"
+    }
+  ],
+  "youtube": {
+    "title": "Thunderbird: Chim Sấm của người bản địa Bắc Mỹ #thunderbird",
+    "description": "Thần thoại bản địa, dấu vết khảo cổ 4000 năm và loài chim khổng lồ teratorn.",
+    "tags": [
+      "thunderbird",
+      "chim sấm",
+      "native american",
+      "thần thoại",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "CHIM SẤM",
+      "prompt": "gigantic thunderbird with lightning eyes spreading wings over a stormy coastline"
+    }
+  }
+}

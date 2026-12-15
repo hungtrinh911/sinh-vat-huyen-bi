@@ -1,0 +1,101 @@
+{
+  "slug": "ky-lan",
+  "title_vi": "Kỳ lân và con hươu cao cổ năm 1414",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "Chinese qilin: deer-like hooved body covered in scales, single horn, flowing mane, ox tail, gentle eyes, auspicious clouds at its hooves",
+  "image_search": [
+    "Tribute giraffe Shen Du",
+    "Qilin",
+    "Zheng He ship"
+  ],
+  "stock_terms": [
+    "giraffe",
+    "chinese treasure ship",
+    "ming dynasty palace",
+    "african savanna",
+    "ancient chinese painting"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Năm 1414, hoàng đế nhà Minh nhận được một con kỳ lân. Chỉ có điều, nó đến từ châu Phi.",
+      "visual": "Hươu cao cổ trong sân cung điện Minh.",
+      "image_prompt": "giraffe being led into a Ming dynasty palace courtyard by attendants, courtiers bowing",
+      "video_prompt": "giraffe lowers its head toward the camera"
+    },
+    {
+      "id": 2,
+      "section": "Kỳ lân",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Kỳ lân là thần thú một sừng, thân hươu, có vảy, hiền đến mức không giẫm lên cỏ sống. Nó xuất hiện khi thánh nhân ra đời.",
+      "visual": "Kỳ lân bước trên mây.",
+      "image_prompt": "gentle qilin walking on clouds above grass without touching it",
+      "video_prompt": "hooves glow softly with each step"
+    },
+    {
+      "id": 3,
+      "section": "Khổng Tử",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Sử chép năm 481 trước Công nguyên, nước Lỗ bắt được một con lân. Khổng Tử nhận ra nó, và người ta coi đó là điềm ông sắp mất.",
+      "visual": "Khổng Tử khóc bên con lân bị thương.",
+      "image_prompt": "elderly Confucius kneeling beside a wounded qilin in a hunting field, ancient China",
+      "video_prompt": "Confucius reaches out, wind blows leaves"
+    },
+    {
+      "id": 4,
+      "section": "Trịnh Hòa",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Hạm đội Trịnh Hòa đến Malindi, nay thuộc Kenya, và mang về một con hươu cao cổ. Triều đình gọi nó là kỳ lân, điềm lành cho hoàng đế Vĩnh Lạc.",
+      "visual": "Thuyền báu khổng lồ cập bến châu Phi.",
+      "image_prompt": "massive Ming treasure ship anchored off an East African coast, a giraffe on the shore",
+      "video_prompt": "ship sails sway, giraffe walks toward the boat"
+    },
+    {
+      "id": 5,
+      "section": "Ngày nay",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Đến nay, tiếng Nhật và tiếng Hàn vẫn gọi hươu cao cổ là kirin, tức kỳ lân.",
+      "visual": "Chữ 麒麟 hiện trên nền hươu cao cổ.",
+      "image_prompt": "giraffe on an African savanna at sunset with the characters 麒麟 painted in ink in the sky",
+      "video_prompt": "ink characters fade in"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Đôi khi thần thoại không biến mất. Nó chỉ tìm được một con vật thật để khoác lên.",
+      "visual": "Kỳ lân và hươu cao cổ đứng cạnh nhau.",
+      "image_prompt": "a mythical qilin and a real giraffe standing side by side in a misty Ming garden",
+      "video_prompt": "qilin dissolves into the giraffe"
+    }
+  ],
+  "youtube": {
+    "title": "Hoàng đế Trung Hoa nhận được kỳ lân... từ châu Phi #kỳlân #qilin",
+    "description": "Kỳ lân trong Xuân Thu, Khổng Tử và con hươu cao cổ của Trịnh Hòa năm 1414.",
+    "tags": [
+      "kỳ lân",
+      "qilin",
+      "trịnh hòa",
+      "thần thoại trung hoa"
+    ],
+    "thumbnail": {
+      "text": "KỲ LÂN = HƯƠU CAO CỔ?",
+      "prompt": "giraffe wearing Ming dynasty silk standing in a palace with a glowing qilin spirit behind it"
+    }
+  }
+}

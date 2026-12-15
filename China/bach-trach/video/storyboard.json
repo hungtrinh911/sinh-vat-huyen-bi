@@ -1,0 +1,102 @@
+{
+  "slug": "bach-trach",
+  "title_vi": "Bạch Trạch: bách khoa 11.520 loài yêu ma",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "Baize: white lion-ox beast with goat beard, horns, multiple wise eyes on its face and flanks, calm and intelligent, speaking",
+  "image_search": [
+    "Bai Ze",
+    "Hakutaku",
+    "Yellow Emperor"
+  ],
+  "stock_terms": [
+    "ancient scroll",
+    "chinese seashore",
+    "ink painting",
+    "temple incense",
+    "mountains mist"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Có một thần thú biết nói tiếng người và biết tên mọi loài yêu ma trên đời. Nó tên là Bạch Trạch.",
+      "visual": "Thần thú trắng nhiều mắt trong sương.",
+      "image_prompt": "white mythical beast with many glowing wise eyes emerging from sea mist on a rocky shore",
+      "video_prompt": "eyes open one by one"
+    },
+    {
+      "id": 2,
+      "section": "Hoàng Đế",
+      "duration_s": 14,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Truyền thuyết kể Hoàng Đế đi tuần ở phương đông, gặp Bạch Trạch bên bờ biển. Bạch Trạch kể cho ông nghe về 11.520 loài yêu quái.",
+      "visual": "Hoàng Đế ngồi nghe thần thú bên bờ biển.",
+      "image_prompt": "Yellow Emperor in ancient robes sitting on a rock listening to a white beast speaking, waves behind",
+      "video_prompt": "ghostly monsters form in the mist as it speaks"
+    },
+    {
+      "id": 3,
+      "section": "Bạch Trạch Đồ",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Hoàng Đế cho vẽ lại tất cả, thành Bạch Trạch Đồ, để dân chúng biết mặt yêu ma mà phòng tránh.",
+      "visual": "Họa sĩ vẽ hàng trăm quái vật lên lụa.",
+      "image_prompt": "ancient court painters drawing hundreds of strange creatures on long silk scrolls by lamplight",
+      "video_prompt": "scroll unrolls endlessly"
+    },
+    {
+      "id": 4,
+      "section": "Đôn Hoàng",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Đây không chỉ là truyền thuyết. Trong hang Đôn Hoàng, người ta tìm thấy bản chép tay Bạch Trạch Tinh Quái Đồ từ hơn nghìn năm trước.",
+      "visual": "Hang Đôn Hoàng, bản thảo cổ.",
+      "image_prompt": "Dunhuang cave with Buddhist murals and stacks of ancient manuscripts, torchlight",
+      "video_prompt": "hand lifts a fragile manuscript"
+    },
+    {
+      "id": 5,
+      "section": "Bùa hộ mệnh",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Tranh Bạch Trạch được treo để trừ tà, ở Nhật thời Edo còn được mang theo khi đi đường hay mùa dịch bệnh.",
+      "visual": "Tranh Bạch Trạch treo trước cửa.",
+      "image_prompt": "painted talisman of the Baize beast hanging on a wooden door, Edo period street",
+      "video_prompt": "talisman flutters in wind"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Bạch Trạch là ước mơ của người xưa: chỉ cần biết tên nỗi sợ, ta sẽ thắng được nó. Từ tập sau, Bạch Trạch sẽ dẫn bạn gặp từng loài.",
+      "visual": "Bạch Trạch nhìn thẳng vào ống kính.",
+      "image_prompt": "white many-eyed Baize looking directly at the viewer, ink mountains behind",
+      "video_prompt": "it bows its head"
+    }
+  ],
+  "youtube": {
+    "title": "Bạch Trạch: thần thú biết tên 11.520 loài yêu quái #bạchtrạch",
+    "description": "Truyền thuyết Hoàng Đế gặp Bạch Trạch và bản thảo Bạch Trạch Tinh Quái Đồ ở Đôn Hoàng.",
+    "tags": [
+      "bạch trạch",
+      "baize",
+      "hoàng đế",
+      "đôn hoàng",
+      "yêu quái"
+    ],
+    "thumbnail": {
+      "text": "11.520 LOÀI YÊU MA",
+      "prompt": "white many-eyed mythical beast before a giant scroll full of monsters"
+    }
+  }
+}

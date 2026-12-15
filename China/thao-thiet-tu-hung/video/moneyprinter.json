@@ -1,0 +1,16 @@
+{
+  "video_subject": "Thao Thiết và Tứ Hung",
+  "video_script": "Trên những chiếc đỉnh đồng 3000 năm tuổi, có một khuôn mặt nhìn chằm chằm vào bạn. Người đời sau gọi nó là Thao Thiết. Thao Thiết là một trong Tứ Hung, bốn ác thú thời thượng cổ: Hỗn Độn không mặt, Cùng Kỳ hổ có cánh, Đào Ngột ngang bướng, và Thao Thiết tham ăn. Sơn Hải Kinh tả Hỗn Độn như một cái túi màu vàng đỏ, sáu chân, bốn cánh, không mặt, nhưng biết múa hát. Điều bất ngờ: sách Tả Truyện không coi Tứ Hung là quái thú, mà là bốn kẻ xấu xa có thật thời thượng cổ, con cháu các dòng họ lớn. Lã Thị Xuân Thu viết: Thao Thiết có đầu không thân, ăn người chưa kịp nuốt đã hại đến thân mình. Một lời răn về lòng tham. Ba nghìn năm trước, người xưa đúc lòng tham thành một khuôn mặt, để nhắc nhở chính mình.",
+  "video_terms": [
+    "ancient bronze vessel",
+    "museum artifacts",
+    "dark cave",
+    "ancient china ritual",
+    "fire smoke"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

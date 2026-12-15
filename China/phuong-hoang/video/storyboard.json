@@ -1,0 +1,100 @@
+{
+  "slug": "phuong-hoang",
+  "title_vi": "Phượng hoàng không phải phoenix",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "Chinese fenghuang: elegant bird with rooster head, swallow chin, snake neck, long flowing five-colored tail feathers of red, gold, green, blue and black",
+  "image_search": [
+    "Fenghuang",
+    "Phoenix Chinese embroidery",
+    "Ming phoenix crown"
+  ],
+  "stock_terms": [
+    "phoenix bird art",
+    "parasol tree",
+    "chinese palace",
+    "peacock",
+    "bamboo forest"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Phượng hoàng của Trung Hoa không bốc cháy, cũng không tái sinh từ tro. Nó chỉ xuất hiện khi thiên hạ thái bình.",
+      "visual": "Phoenix lửa phương Tây tan, thay bằng phượng hoàng ngũ sắc.",
+      "image_prompt": "fiery Western phoenix dissolving into smoke that becomes an elegant five-colored Chinese fenghuang",
+      "video_prompt": "transformation from fire to silk-like feathers"
+    },
+    {
+      "id": 2,
+      "section": "Tên gọi",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Tên gốc gồm hai chữ: Phượng là con trống, Hoàng là con mái. Về sau gộp làm một và mang tính nữ, biểu tượng của hoàng hậu.",
+      "visual": "Hai chim bay quấn lấy nhau.",
+      "image_prompt": "two Chinese phoenixes, male and female, circling each other in golden clouds",
+      "video_prompt": "birds spiral upward"
+    },
+    {
+      "id": 3,
+      "section": "Hình dáng",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Theo cổ thư, nó có đầu gà trống, cổ rắn, cằm én, lưng rùa, đuôi cá, mang năm màu tượng trưng năm đức của Nho gia.",
+      "visual": "Cận cảnh phượng hoàng ngũ sắc.",
+      "image_prompt": "detailed fenghuang with rooster head and long five-colored tail feathers perched on a parasol tree",
+      "video_prompt": "tail feathers sway in the wind"
+    },
+    {
+      "id": 4,
+      "section": "Tính cách",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Phượng hoàng chỉ đậu trên cây ngô đồng, chỉ ăn hạt trúc, chỉ uống nước suối ngọt.",
+      "visual": "Cây ngô đồng, rừng trúc, suối.",
+      "image_prompt": "Chinese parasol tree beside a clear spring in a bamboo forest, golden light",
+      "video_prompt": "fenghuang lands softly on the branch"
+    },
+    {
+      "id": 5,
+      "section": "Khổng Tử",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Trong Luận Ngữ, Khổng Tử than rằng phượng hoàng chẳng đến, ý tiếc thời loạn không có minh quân.",
+      "visual": "Khổng Tử nhìn bầu trời trống.",
+      "image_prompt": "Confucius as an old scholar looking at an empty sky from a pavilion, melancholy dusk",
+      "video_prompt": "camera pans to the empty sky"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 10,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Long phượng trình tường: rồng và phượng cùng xuất hiện là điềm lành lớn nhất, đến nay vẫn thêu trên áo cưới.",
+      "visual": "Rồng và phượng trên áo cưới đỏ.",
+      "image_prompt": "red Chinese wedding dress embroidered with a golden dragon and phoenix",
+      "video_prompt": "camera glides over the embroidery"
+    }
+  ],
+  "youtube": {
+    "title": "Phượng hoàng không phải phoenix! #phượnghoàng #thầnthoại",
+    "description": "Phượng hoàng Trung Hoa: tên gọi, hình dáng, ý nghĩa và khác biệt với phoenix phương Tây.",
+    "tags": [
+      "phượng hoàng",
+      "fenghuang",
+      "thần thoại trung hoa"
+    ],
+    "thumbnail": {
+      "text": "KHÔNG PHẢI PHOENIX",
+      "prompt": "five-colored Chinese fenghuang spreading its tail feathers in front of a palace"
+    }
+  }
+}

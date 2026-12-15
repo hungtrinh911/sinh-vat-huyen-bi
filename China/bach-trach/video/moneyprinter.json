@@ -1,0 +1,16 @@
+{
+  "video_subject": "Bạch Trạch: bách khoa 11.520 loài yêu ma",
+  "video_script": "Có một thần thú biết nói tiếng người và biết tên mọi loài yêu ma trên đời. Nó tên là Bạch Trạch. Truyền thuyết kể Hoàng Đế đi tuần ở phương đông, gặp Bạch Trạch bên bờ biển. Bạch Trạch kể cho ông nghe về 11.520 loài yêu quái. Hoàng Đế cho vẽ lại tất cả, thành Bạch Trạch Đồ, để dân chúng biết mặt yêu ma mà phòng tránh. Đây không chỉ là truyền thuyết. Trong hang Đôn Hoàng, người ta tìm thấy bản chép tay Bạch Trạch Tinh Quái Đồ từ hơn nghìn năm trước. Tranh Bạch Trạch được treo để trừ tà, ở Nhật thời Edo còn được mang theo khi đi đường hay mùa dịch bệnh. Bạch Trạch là ước mơ của người xưa: chỉ cần biết tên nỗi sợ, ta sẽ thắng được nó. Từ tập sau, Bạch Trạch sẽ dẫn bạn gặp từng loài.",
+  "video_terms": [
+    "ancient scroll",
+    "chinese seashore",
+    "ink painting",
+    "temple incense",
+    "mountains mist"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

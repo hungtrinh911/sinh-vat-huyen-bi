@@ -1,0 +1,16 @@
+{
+  "video_subject": "Thủy quái hồ Thiên Trì",
+  "video_script": "Trên đỉnh một ngọn núi lửa, ở độ cao hơn 2000 mét, có một hồ nước xanh thẳm. Người ta nói trong đó có quái vật. Lời kể đầu tiên năm 1903: một sinh vật như con trâu tấn công ba người, bị bắn sáu phát, rồi lặn mất. Tháng 8 năm 1962, một người dùng ống nhòm thấy hai con đuổi nhau dưới hồ. Hơn một trăm người khác cũng nói đã thấy. Năm 2007, một phóng viên truyền hình nói đã quay 20 phút video sáu sinh vật giống hải cẩu bơi theo từng cặp, nhanh như du thuyền. Các nhà khoa học hoài nghi: hồ lạnh, nghèo thức ăn, và núi lửa từng phun trào dữ dội. Thứ trôi trên mặt hồ có thể chỉ là đá bọt núi lửa. Trung Quốc có Thiên Trì, Scotland có Loch Ness. Bạn muốn xem tập về Nessie không?",
+  "video_terms": [
+    "volcanic crater lake",
+    "mountain lake winter",
+    "seal swimming",
+    "tourists mountain",
+    "volcano"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

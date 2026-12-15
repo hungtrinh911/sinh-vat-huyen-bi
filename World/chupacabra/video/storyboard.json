@@ -1,0 +1,101 @@
+{
+  "slug": "chupacabra",
+  "title_vi": "Chupacabra: quái vật hút máu dê",
+  "channel": "World",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "spiny bipedal creature about 1.2 meters tall, large dark almond eyes, grey skin, row of quills down its back, clawed hands",
+  "image_search": [
+    "Chupacabra",
+    "Coyote with mange",
+    "Puerto Rico Canovanas"
+  ],
+  "stock_terms": [
+    "goat farm night",
+    "puerto rico countryside",
+    "coyote",
+    "night forest flashlight",
+    "farm animals"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Năm 1995, ở Puerto Rico, đàn dê chết hàng loạt với những vết thủng nhỏ ở cổ. Người ta nói chúng bị hút cạn máu.",
+      "visual": "Chuồng dê ban đêm, đèn pin.",
+      "image_prompt": "goat pen at night in rural Puerto Rico, flashlight beam on an empty broken fence",
+      "video_prompt": "flashlight sweeps, something moves in the dark"
+    },
+    {
+      "id": 2,
+      "section": "Nhân chứng",
+      "duration_s": 13,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Một phụ nữ ở Canóvanas, Madelyne Tolentino, mô tả sinh vật đi hai chân, mắt to, gai dọc lưng. Mô tả này thành hình mẫu Chupacabra.",
+      "visual": "Sinh vật gai lưng đứng ở bìa rừng.",
+      "image_prompt": "spiny bipedal creature with large dark eyes standing at the edge of tropical forest at night",
+      "video_prompt": "creature tilts its head, quills rise along its back"
+    },
+    {
+      "id": 3,
+      "section": "Lan rộng",
+      "duration_s": 12,
+      "label": "❓",
+      "source": "stock",
+      "voiceover": "Từ đó, tin đồn lan khắp Mexico, Texas và Nam Mỹ. Nhưng ở Texas, Chupacabra lại trông giống một con chó trụi lông.",
+      "visual": "Bản đồ châu Mỹ với điểm lan rộng.",
+      "image_prompt": "map of the Americas with red markers spreading from Puerto Rico to Mexico and Texas, dark style",
+      "video_prompt": "markers appear one by one"
+    },
+    {
+      "id": 4,
+      "section": "Lời giải 1",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nhà nghiên cứu Benjamin Radford điều tra 5 năm. Ông phát hiện mô tả của bà Tolentino rất giống quái vật trong phim Species, bộ phim bà đã xem trước đó.",
+      "visual": "Rạp chiếu phim cũ thập niên 90.",
+      "image_prompt": "1990s movie theater with a sci-fi poster glow on the screen, silhouette of a woman watching",
+      "video_prompt": "light from the screen flickers on her face"
+    },
+    {
+      "id": 5,
+      "section": "Lời giải 2",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Còn Chupacabra ở Texas? Đó là chó sói đồng bị ghẻ nặng, rụng hết lông, da dày nhăn nheo. Máu gia súc cũng không bị hút: sau khi chết, máu đông lại.",
+      "visual": "Chó sói đồng bị ghẻ trong đồng cỏ khô.",
+      "image_prompt": "hairless coyote with thick wrinkled grey skin from mange walking in dry Texas brush",
+      "video_prompt": "coyote looks at camera then trots away"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Chupacabra có lẽ sinh ra từ một rạp chiếu phim. Nhưng nỗi sợ ấy đã lan khắp châu Mỹ.",
+      "visual": "Gai lưng quái vật mờ dần thành poster phim.",
+      "image_prompt": "spiny creature silhouette dissolving into an old film reel",
+      "video_prompt": "film reel spins, image burns out"
+    }
+  ],
+  "youtube": {
+    "title": "Chupacabra: quái vật hút máu dê sinh ra từ phim Hollywood? #chupacabra",
+    "description": "Vụ Puerto Rico 1995, điều tra của Benjamin Radford và bệnh ghẻ ở chó sói đồng.",
+    "tags": [
+      "chupacabra",
+      "quái vật hút máu",
+      "puerto rico",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "SINH RA TỪ PHIM?",
+      "prompt": "spiny alien-like creature with big eyes behind a goat fence at night, film reel in corner"
+    }
+  }
+}

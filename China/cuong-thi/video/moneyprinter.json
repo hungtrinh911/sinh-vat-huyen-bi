@@ -1,0 +1,16 @@
+{
+  "video_subject": "Cương thi: bí mật nghề đưa xác đêm",
+  "video_script": "Nửa đêm, một đoàn xác chết nhảy qua làng. Đi trước là một đạo sĩ rung chuông. Ai thấy đều đóng chặt cửa. Đó là cương thi, xác chết cứng đờ sống lại, hút sinh khí người sống. Nó sợ bùa vàng, gạo nếp, gương bát quái và kiếm gỗ đào. Hình ảnh xác nhảy có thể bắt nguồn từ nghề cản thi ở Tương Tây, Hồ Nam: thợ đưa thi thể người chết xa quê về an táng, buộc xác vào cây tre dài, đi ban đêm. Nhà Hán học de Groot cho rằng niềm tin này đến từ nỗi sợ trước xác chết chưa được chôn cất, vốn rất phổ biến ở Trung Hoa thời đế chế. Năm 1985, phim Hồng Kông Cương thi tiên sinh gây sốt khắp châu Á. Từ đó, cương thi luôn mặc quan phục nhà Thanh. Cương thi không có thật. Nhưng những người thợ đi đêm đưa người chết về quê thì có thật.",
+  "video_terms": [
+    "foggy mountain path night",
+    "chinese temple",
+    "lanterns night",
+    "paper talisman",
+    "old hong kong film"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

@@ -1,0 +1,16 @@
+{
+  "video_subject": "Dã nhân Thần Nông Giá: Bigfoot Trung Quốc",
+  "video_script": "Năm 1976, sáu cán bộ địa phương ở Thần Nông Giá báo gặp một sinh vật lạ trên đường. Cả Trung Quốc phát sốt vì dã nhân. Người ta tìm lại cổ thư: bài Sơn Quỷ của Khuất Nguyên, những ghi chép thời Đường về người lông sống trong núi. Năm 1977, Viện Khoa học Trung Quốc tổ chức đoàn khảo sát lớn. Hàng chục năm sau đó, người ta thu được lông, dấu chân, thậm chí cả xác. Kết quả: tất cả bằng chứng đều thuộc động vật đã biết, gấu, khỉ và vượn. Đến cuối thập niên 1980, giới khoa học gần như từ bỏ. Nam Trung Quốc từng có vượn khổng lồ Gigantopithecus, nhưng nó tuyệt chủng từ hàng trăm nghìn năm trước. Thần Nông Giá nay là di sản thế giới. Dã nhân có thể không có thật, nhưng khu rừng ấy đáng được bảo vệ.",
+  "video_terms": [
+    "chinese mountain forest",
+    "golden snub-nosed monkey",
+    "bear forest",
+    "expedition",
+    "fog forest"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

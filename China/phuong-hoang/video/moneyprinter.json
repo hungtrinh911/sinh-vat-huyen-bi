@@ -1,0 +1,16 @@
+{
+  "video_subject": "Phượng hoàng không phải phoenix",
+  "video_script": "Phượng hoàng của Trung Hoa không bốc cháy, cũng không tái sinh từ tro. Nó chỉ xuất hiện khi thiên hạ thái bình. Tên gốc gồm hai chữ: Phượng là con trống, Hoàng là con mái. Về sau gộp làm một và mang tính nữ, biểu tượng của hoàng hậu. Theo cổ thư, nó có đầu gà trống, cổ rắn, cằm én, lưng rùa, đuôi cá, mang năm màu tượng trưng năm đức của Nho gia. Phượng hoàng chỉ đậu trên cây ngô đồng, chỉ ăn hạt trúc, chỉ uống nước suối ngọt. Trong Luận Ngữ, Khổng Tử than rằng phượng hoàng chẳng đến, ý tiếc thời loạn không có minh quân. Long phượng trình tường: rồng và phượng cùng xuất hiện là điềm lành lớn nhất, đến nay vẫn thêu trên áo cưới.",
+  "video_terms": [
+    "phoenix bird art",
+    "parasol tree",
+    "chinese palace",
+    "peacock",
+    "bamboo forest"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

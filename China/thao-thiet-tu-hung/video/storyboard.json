@@ -1,0 +1,102 @@
+{
+  "slug": "thao-thiet-tu-hung",
+  "title_vi": "Thao Thiết và Tứ Hung",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "Taotie: monstrous symmetrical mask-like face with huge bulging eyes, horns, gaping mouth and no lower jaw, bronze texture, emerging from darkness",
+  "image_search": [
+    "Taotie ding bronze",
+    "Shang dynasty bronze taotie",
+    "Hundun"
+  ],
+  "stock_terms": [
+    "ancient bronze vessel",
+    "museum artifacts",
+    "dark cave",
+    "ancient china ritual",
+    "fire smoke"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Trên những chiếc đỉnh đồng 3000 năm tuổi, có một khuôn mặt nhìn chằm chằm vào bạn. Người đời sau gọi nó là Thao Thiết.",
+      "visual": "Họa tiết mặt thú trên đỉnh đồng.",
+      "image_prompt": "close-up of a Shang dynasty bronze ding with a symmetrical monster face motif, museum lighting",
+      "video_prompt": "slow push-in on the bulging eyes"
+    },
+    {
+      "id": 2,
+      "section": "Tứ Hung",
+      "duration_s": 14,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Thao Thiết là một trong Tứ Hung, bốn ác thú thời thượng cổ: Hỗn Độn không mặt, Cùng Kỳ hổ có cánh, Đào Ngột ngang bướng, và Thao Thiết tham ăn.",
+      "visual": "Bốn ác thú hiện ra trong khói.",
+      "image_prompt": "four monstrous beasts emerging from dark smoke: faceless winged sack creature, winged tiger, tusked tiger-footed beast, gluttonous horned beast",
+      "video_prompt": "each beast lights up in turn"
+    },
+    {
+      "id": 3,
+      "section": "Hỗn Độn",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Sơn Hải Kinh tả Hỗn Độn như một cái túi màu vàng đỏ, sáu chân, bốn cánh, không mặt, nhưng biết múa hát.",
+      "visual": "Hỗn Độn nhảy múa.",
+      "image_prompt": "round yellow-red sack-like creature with six legs and four wings and no face dancing on a mountain top",
+      "video_prompt": "it spins and dances"
+    },
+    {
+      "id": 4,
+      "section": "Người hay thú",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Điều bất ngờ: sách Tả Truyện không coi Tứ Hung là quái thú, mà là bốn kẻ xấu xa có thật thời thượng cổ, con cháu các dòng họ lớn.",
+      "visual": "Bốn người quý tộc cổ đại mờ thành quái thú.",
+      "image_prompt": "four ancient Chinese nobles in robes whose shadows are monstrous beasts",
+      "video_prompt": "shadows grow larger than the men"
+    },
+    {
+      "id": 5,
+      "section": "Tham lam",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Lã Thị Xuân Thu viết: Thao Thiết có đầu không thân, ăn người chưa kịp nuốt đã hại đến thân mình. Một lời răn về lòng tham.",
+      "visual": "Thao Thiết chỉ còn cái đầu.",
+      "image_prompt": "giant bodiless bronze monster head with an open mouth floating in darkness",
+      "video_prompt": "the head bites and crumbles"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Ba nghìn năm trước, người xưa đúc lòng tham thành một khuôn mặt, để nhắc nhở chính mình.",
+      "visual": "Đỉnh đồng trong bảo tàng tối.",
+      "image_prompt": "ancient bronze ding alone in a dark museum hall with a single spotlight",
+      "video_prompt": "spotlight dims"
+    }
+  ],
+  "youtube": {
+    "title": "Thao Thiết: khuôn mặt bí ẩn trên đỉnh đồng 3000 năm #thaothiết #tứhung",
+    "description": "Tứ Hung trong Sơn Hải Kinh và Tả Truyện, họa tiết thao thiết trên đồ đồng Thương Chu.",
+    "tags": [
+      "thao thiết",
+      "tứ hung",
+      "hỗn độn",
+      "cùng kỳ",
+      "sơn hải kinh"
+    ],
+    "thumbnail": {
+      "text": "TỨ HUNG",
+      "prompt": "four ancient Chinese monsters in a row with a bronze taotie face glowing above them"
+    }
+  }
+}

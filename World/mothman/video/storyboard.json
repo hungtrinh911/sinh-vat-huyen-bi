@@ -1,0 +1,102 @@
+{
+  "slug": "mothman",
+  "title_vi": "Mothman: điềm báo của cây cầu sập",
+  "channel": "World",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "tall humanoid figure about 2 meters with huge folded moth-like wings, no visible neck, two glowing red eyes, dark grey body",
+  "image_search": [
+    "Mothman statue Point Pleasant",
+    "Silver Bridge Point Pleasant",
+    "Sandhill crane"
+  ],
+  "stock_terms": [
+    "abandoned factory night",
+    "bridge river night",
+    "car headlights forest road",
+    "sandhill crane",
+    "small town night"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Đêm 15 tháng 11 năm 1966, hai cặp vợ chồng phóng xe trong hoảng loạn. Thứ đuổi theo họ có cánh, và đôi mắt đỏ rực.",
+      "visual": "Xe ô tô thập niên 60 chạy đêm, mắt đỏ trong gương chiếu hậu.",
+      "image_prompt": "1960s car speeding on a dark country road, two glowing red eyes visible in the rear window",
+      "video_prompt": "car speeds past camera, red eyes follow"
+    },
+    {
+      "id": 2,
+      "section": "Khu TNT",
+      "duration_s": 12,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Họ đang ở khu TNT, một kho thuốc nổ bỏ hoang từ Thế chiến II gần Point Pleasant, West Virginia. Trong những tháng sau, hàng chục người kể đã thấy nó.",
+      "visual": "Lô cốt bê tông bỏ hoang trong rừng đêm.",
+      "image_prompt": "abandoned concrete WWII explosives bunkers covered in vines at night, fog",
+      "video_prompt": "camera drifts between bunkers, a winged shadow passes overhead"
+    },
+    {
+      "id": 3,
+      "section": "Tên gọi",
+      "duration_s": 10,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Báo chí đặt tên nó là Mothman, người bướm, theo trào lưu phim Batman trên truyền hình lúc đó.",
+      "visual": "Trang báo cũ với tiêu đề lớn.",
+      "image_prompt": "1960s small-town newspaper front page with a dramatic headline about a winged creature",
+      "video_prompt": "slow push-in on the headline"
+    },
+    {
+      "id": 4,
+      "section": "Thảm họa",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "archive",
+      "voiceover": "Ngày 15 tháng 12 năm 1967, cầu Silver Bridge sập trong giờ cao điểm. 46 người chết. Từ đó, người ta tin Mothman là điềm báo.",
+      "visual": "Cầu treo trên sông Ohio ban đêm; ảnh tư liệu cầu sập.",
+      "image_prompt": "steel suspension bridge over a river at dusk with rush hour traffic, a winged silhouette perched on the tower",
+      "video_prompt": "bridge sways, lights flicker, silhouette spreads its wings"
+    },
+    {
+      "id": 5,
+      "section": "Khoa học",
+      "duration_s": 16,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nguyên nhân sập cầu là một thanh liên kết thép bị nứt. Còn Mothman? Nhà sinh học Robert Smith cho rằng đó là sếu đồi cát, cao gần bằng người, quanh mắt có mảng đỏ.",
+      "visual": "Sếu đồi cát dang cánh trong ánh đèn pha.",
+      "image_prompt": "sandhill crane with red forehead spreading wide wings in car headlights at night",
+      "video_prompt": "crane takes off, wings fill the frame"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Ngày nay Point Pleasant có tượng Mothman và lễ hội hằng năm. Điềm báo, hay chỉ là trùng hợp?",
+      "visual": "Tượng kim loại Mothman ở thị trấn.",
+      "image_prompt": "polished metal statue of a winged creature with red eyes in a small town square at night",
+      "video_prompt": "camera orbits the statue"
+    }
+  ],
+  "youtube": {
+    "title": "Mothman: người bướm báo trước thảm họa cây cầu 1967? #mothman",
+    "description": "Loạt lời kể ở Point Pleasant 1966–1967 và vụ sập cầu Silver Bridge.",
+    "tags": [
+      "mothman",
+      "người bướm",
+      "silver bridge",
+      "point pleasant",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "ĐIỀM BÁO?",
+      "prompt": "winged dark figure with glowing red eyes standing on a bridge tower above a river at night"
+    }
+  }
+}

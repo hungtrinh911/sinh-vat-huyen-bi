@@ -1,0 +1,16 @@
+{
+  "video_subject": "Chupacabra: quái vật hút máu dê",
+  "video_script": "Năm 1995, ở Puerto Rico, đàn dê chết hàng loạt với những vết thủng nhỏ ở cổ. Người ta nói chúng bị hút cạn máu. Một phụ nữ ở Canóvanas, Madelyne Tolentino, mô tả sinh vật đi hai chân, mắt to, gai dọc lưng. Mô tả này thành hình mẫu Chupacabra. Từ đó, tin đồn lan khắp Mexico, Texas và Nam Mỹ. Nhưng ở Texas, Chupacabra lại trông giống một con chó trụi lông. Nhà nghiên cứu Benjamin Radford điều tra 5 năm. Ông phát hiện mô tả của bà Tolentino rất giống quái vật trong phim Species, bộ phim bà đã xem trước đó. Còn Chupacabra ở Texas? Đó là chó sói đồng bị ghẻ nặng, rụng hết lông, da dày nhăn nheo. Máu gia súc cũng không bị hút: sau khi chết, máu đông lại. Chupacabra có lẽ sinh ra từ một rạp chiếu phim. Nhưng nỗi sợ ấy đã lan khắp châu Mỹ.",
+  "video_terms": [
+    "goat farm night",
+    "puerto rico countryside",
+    "coyote",
+    "night forest flashlight",
+    "farm animals"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

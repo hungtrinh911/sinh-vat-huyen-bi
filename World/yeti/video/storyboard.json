@@ -1,0 +1,102 @@
+{
+  "slug": "yeti",
+  "title_vi": "Yeti: xét nghiệm DNA người tuyết",
+  "channel": "World",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "towering ape-like creature with thick white-grey fur, walking upright through Himalayan snow, ice in its fur",
+  "image_search": [
+    "Yeti scalp Khumjung",
+    "Eric Shipton yeti footprint",
+    "Himalayan brown bear"
+  ],
+  "stock_terms": [
+    "himalaya mountains",
+    "snow footprints",
+    "tibetan monastery",
+    "brown bear snow",
+    "dna laboratory"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "❓",
+      "source": "archive",
+      "voiceover": "Năm 1951, nhà leo núi Eric Shipton chụp một dấu chân khổng lồ trên tuyết Himalaya. Bức ảnh khiến thế giới phát cuồng vì người tuyết.",
+      "visual": "Dấu chân lớn cạnh chiếc rìu phá băng.",
+      "image_prompt": "large footprint in snow next to an ice axe for scale, Himalayan glacier, 1950s photograph style",
+      "video_prompt": "slow zoom into the footprint, wind blowing snow"
+    },
+    {
+      "id": 2,
+      "section": "Truyền thuyết",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Người Sherpa kể về Yeti, sinh vật hoang dã của núi cao. Báo chí phương Tây gọi nó là Người tuyết đáng ghê tởm từ năm 1921.",
+      "visual": "Tu viện Tây Tạng trong tuyết, cờ cầu nguyện.",
+      "image_prompt": "Tibetan Buddhist monastery in a snowstorm with prayer flags, a dark shape on the ridge above",
+      "video_prompt": "prayer flags flutter, shape on the ridge vanishes into snow"
+    },
+    {
+      "id": 3,
+      "section": "Da đầu Yeti",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Một tu viện ở Khumjung giữ một da đầu Yeti. Năm 1960, đoàn của Edmund Hillary mượn đi phân tích. Kết luận: làm từ da sơn dương.",
+      "visual": "Hiện vật da đầu hình nón trong hộp gỗ.",
+      "image_prompt": "cone-shaped reddish fur scalp relic displayed in a wooden box in a dim monastery room",
+      "video_prompt": "candle light flickers across the relic, slow push-in"
+    },
+    {
+      "id": 4,
+      "section": "DNA",
+      "duration_s": 16,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Năm 2017, nhóm của Charlotte Lindqvist xét nghiệm 9 mẫu Yeti: xương, răng, da, lông. 8 mẫu là gấu, gồm gấu nâu Himalaya và gấu ngựa. Mẫu còn lại là chó.",
+      "visual": "Phòng thí nghiệm, ống nghiệm dán nhãn YETI.",
+      "image_prompt": "test tubes labeled YETI in a rack in a genetics lab, blue light",
+      "video_prompt": "robotic pipette moves, DNA helix hologram rotates"
+    },
+    {
+      "id": 5,
+      "section": "Tại sao dấu chân to",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Còn dấu chân? Nắng làm tuyết tan, dấu chân động vật nở to ra, trông như của người khổng lồ.",
+      "visual": "Timelapse dấu chân tan và nở rộng.",
+      "image_prompt": "timelapse of animal footprints in snow melting and widening under bright sun",
+      "video_prompt": "timelapse footprints expand, shadows sweep"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Yeti có lẽ là gấu. Nhưng nỗi sợ trước núi tuyết mênh mông thì có thật. Tập sau: Bigfoot.",
+      "visual": "Gấu nâu Himalaya đứng trên sườn tuyết.",
+      "image_prompt": "Himalayan brown bear standing on a snowy ridge at sunset, epic mountains behind",
+      "video_prompt": "bear turns and walks over the ridge, camera cranes up"
+    }
+  ],
+  "youtube": {
+    "title": "Xét nghiệm DNA người tuyết Yeti: kết quả bất ngờ #yeti #himalaya",
+    "description": "Da đầu Yeti, dấu chân 1951 và nghiên cứu DNA năm 2017 của Đại học Buffalo.",
+    "tags": [
+      "yeti",
+      "người tuyết",
+      "himalaya",
+      "DNA",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "YETI LÀ GẤU?",
+      "prompt": "giant white-furred yeti silhouette on a Himalayan ridge with a DNA helix glowing in the sky"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "video_subject": "Mothman: điềm báo của cây cầu sập",
+  "video_script": "Đêm 15 tháng 11 năm 1966, hai cặp vợ chồng phóng xe trong hoảng loạn. Thứ đuổi theo họ có cánh, và đôi mắt đỏ rực. Họ đang ở khu TNT, một kho thuốc nổ bỏ hoang từ Thế chiến II gần Point Pleasant, West Virginia. Trong những tháng sau, hàng chục người kể đã thấy nó. Báo chí đặt tên nó là Mothman, người bướm, theo trào lưu phim Batman trên truyền hình lúc đó. Ngày 15 tháng 12 năm 1967, cầu Silver Bridge sập trong giờ cao điểm. 46 người chết. Từ đó, người ta tin Mothman là điềm báo. Nguyên nhân sập cầu là một thanh liên kết thép bị nứt. Còn Mothman? Nhà sinh học Robert Smith cho rằng đó là sếu đồi cát, cao gần bằng người, quanh mắt có mảng đỏ. Ngày nay Point Pleasant có tượng Mothman và lễ hội hằng năm. Điềm báo, hay chỉ là trùng hợp?",
+  "video_terms": [
+    "abandoned factory night",
+    "bridge river night",
+    "car headlights forest road",
+    "sandhill crane",
+    "small town night"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

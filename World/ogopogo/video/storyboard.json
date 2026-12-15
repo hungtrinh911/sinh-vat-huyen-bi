@@ -1,0 +1,102 @@
+{
+  "slug": "ogopogo",
+  "title_vi": "Ogopogo: thủy quái hồ Okanagan",
+  "channel": "World",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "serpentine lake creature up to 15 meters long, smooth dark skin, moving in vertical undulations with several humps above water",
+  "image_search": [
+    "Okanagan Lake",
+    "Ogopogo statue Kelowna",
+    "White sturgeon"
+  ],
+  "stock_terms": [
+    "okanagan lake",
+    "canadian lake summer",
+    "calm lake waves",
+    "sturgeon",
+    "otters swimming"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Năm 1968, Art Folden đang lái xe trên đường 97 thì thấy một thứ to lớn chuyển động trên mặt hồ. Ông rút máy quay ra.",
+      "visual": "Người đàn ông thập niên 60 quay phim bên đường ven hồ.",
+      "image_prompt": "1960s man filming with a home movie camera from a roadside above a large calm lake",
+      "video_prompt": "camera over his shoulder reveals a wake on the lake"
+    },
+    {
+      "id": 2,
+      "section": "Truyền thuyết",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Từ rất lâu trước đó, người Syilx đã kể về N'ha-a-itk, linh thể của hồ, và dâng lễ vật khi chèo thuyền qua.",
+      "visual": "Thuyền độc mộc trên hồ, lễ vật thả xuống nước.",
+      "image_prompt": "Indigenous canoe on a calm mountain lake at dawn, an offering being placed on the water",
+      "video_prompt": "ripples spread, something stirs below"
+    },
+    {
+      "id": 3,
+      "section": "Cái tên",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Còn cái tên Ogopogo? Nó lấy từ một bài hát vui ở hội trường âm nhạc Anh, hát ở Vernon năm 1924. Đọc xuôi hay ngược đều giống nhau.",
+      "visual": "Chữ OGOPOGO xoay ngược.",
+      "image_prompt": "vintage 1920s music hall stage with a singer, sheet music titled OGOPOGO",
+      "video_prompt": "letters flip and read the same backwards"
+    },
+    {
+      "id": 4,
+      "section": "Mô tả",
+      "duration_s": 13,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Nhân chứng tả thân rắn, da sẫm trơn, dài tới 15 mét, uốn lượn lên xuống như nhiều cái bướu nối tiếp.",
+      "visual": "Nhiều bướu nhô trên mặt hồ.",
+      "image_prompt": "several dark humps of a serpentine creature breaking the surface of a sunlit lake",
+      "video_prompt": "humps undulate forward"
+    },
+    {
+      "id": 5,
+      "section": "Khoa học",
+      "duration_s": 16,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Các nhà nghiên cứu hoài nghi cho rằng đó có thể là sóng, khúc gỗ trôi, đàn rái cá bơi nối đuôi nhau, hoặc một con cá tầm trắng lớn.",
+      "visual": "Đàn rái cá bơi thành hàng.",
+      "image_prompt": "line of otters swimming one behind another on a lake, looking like a serpent from far away",
+      "video_prompt": "camera zooms out, otters merge into a serpent shape"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 13,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Ngày nay Ogopogo là linh vật của cả vùng Okanagan. Có thật hay không, nó vẫn bơi trong trí tưởng tượng của mọi người.",
+      "visual": "Hồ Okanagan hoàng hôn.",
+      "image_prompt": "Okanagan Lake at sunset with vineyards on the hills, a faint wake on the water",
+      "video_prompt": "wake fades as the sun sets"
+    }
+  ],
+  "youtube": {
+    "title": "Ogopogo: thủy quái Canada có tên từ một bài hát #ogopogo",
+    "description": "Truyền thuyết N'ha-a-itk của người Syilx, đoạn phim 1968 và các giải thích khoa học.",
+    "tags": [
+      "ogopogo",
+      "thủy quái",
+      "canada",
+      "okanagan",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "NESSIE CỦA CANADA",
+      "prompt": "serpent humps rising from a sunny Canadian lake with mountains behind"
+    }
+  }
+}

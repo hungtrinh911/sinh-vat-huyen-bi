@@ -1,0 +1,101 @@
+{
+  "slug": "jersey-devil",
+  "title_vi": "Jersey Devil: tuần lễ cả bang sợ một con quỷ",
+  "channel": "World",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "creature with a horse-like head, large bat wings, hooves, forked tail, about 1.5 meters tall, Pine Barrens",
+  "image_search": [
+    "Jersey Devil 1909 Philadelphia Bulletin",
+    "Pine Barrens New Jersey",
+    "Leeds Point"
+  ],
+  "stock_terms": [
+    "pine forest",
+    "snowy rooftops",
+    "colonial house",
+    "foggy marsh",
+    "old newspaper"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Năm 1735, ở rừng thông New Jersey, người mẹ thứ mười ba lần sinh nở nguyền rủa đứa con trong bụng. Và đứa trẻ ấy biến thành quỷ.",
+      "visual": "Nhà gỗ thời thuộc địa trong đêm bão.",
+      "image_prompt": "colonial-era wooden house in a pine forest during a storm, candle in the window",
+      "video_prompt": "lightning flashes, a winged shape bursts out of the chimney"
+    },
+    {
+      "id": 2,
+      "section": "Truyền thuyết",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Theo truyện kể, nó có đầu như ngựa, cánh dơi, móng guốc và đuôi chẻ, bay qua ống khói vào rừng Pine Barrens.",
+      "visual": "Thiết kế quái vật cận cảnh.",
+      "image_prompt": "horse-headed creature with bat wings and hooves perched on a pine branch, glowing eyes",
+      "video_prompt": "wings unfurl, it screeches"
+    },
+    {
+      "id": 3,
+      "section": "Tháng 1/1909",
+      "duration_s": 16,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Tháng 1 năm 1909, hàng nghìn người khắp New Jersey và Philadelphia báo thấy dấu móng lạ trên tuyết, kể cả trên mái nhà. Trường học đóng cửa, nhà máy cho nghỉ.",
+      "visual": "Dấu móng trên mái nhà phủ tuyết.",
+      "image_prompt": "hoof prints on snow-covered rooftops of an early 1900s town, morning light",
+      "video_prompt": "camera pans across rooftops following the prints"
+    },
+    {
+      "id": 4,
+      "section": "Trò lừa",
+      "duration_s": 10,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Có kẻ còn tận dụng cơn sốt: sơn cánh cho một con kangaroo để triển lãm như Jersey Devil.",
+      "visual": "Gian triển lãm kỳ quái đầu thế kỷ 20.",
+      "image_prompt": "early 1900s dime museum stage with a curtain, a kangaroo with painted wings behind bars",
+      "video_prompt": "curtain opens, crowd gasps"
+    },
+    {
+      "id": 5,
+      "section": "Nguồn gốc thật",
+      "duration_s": 17,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Sử gia Brian Regal cho rằng con quỷ bắt đầu từ một cuộc công kích chính trị: đối thủ gọi gia đình Leeds, nhà xuất bản niên lịch, là tay sai của quỷ.",
+      "visual": "Cuốn niên lịch cổ, bàn in thế kỷ 18.",
+      "image_prompt": "18th century printing press and an old almanac with a devil illustration on the cover",
+      "video_prompt": "pages turn, ink devil drawing comes alive"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Ba trăm năm sau, con quỷ ấy vẫn sống, trong tên của đội khúc côn cầu New Jersey Devils.",
+      "visual": "Rừng thông lúc chạng vạng.",
+      "image_prompt": "Pine Barrens forest at twilight with a winged silhouette crossing the moon",
+      "video_prompt": "silhouette flies across the moon"
+    }
+  ],
+  "youtube": {
+    "title": "Jersey Devil: tuần lễ cả bang New Jersey sợ một con quỷ #jerseydevil",
+    "description": "Truyền thuyết Mẹ Leeds 1735, đợt hoảng loạn tháng 1/1909 và giả thuyết châm biếm chính trị.",
+    "tags": [
+      "jersey devil",
+      "quỷ",
+      "pine barrens",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "QUỶ NEW JERSEY",
+      "prompt": "horse-headed bat-winged devil over snowy rooftops at night, full moon"
+    }
+  }
+}

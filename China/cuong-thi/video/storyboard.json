@@ -1,0 +1,102 @@
+{
+  "slug": "cuong-thi",
+  "title_vi": "Cương thi: bí mật nghề đưa xác đêm",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "jiangshi: stiff corpse in a Qing dynasty official robe and hat, pale greenish skin, long nails, arms stretched forward, a yellow talisman on its forehead",
+  "image_search": [
+    "Jiangshi",
+    "Qing dynasty official robe",
+    "Xiangxi Hunan mountains"
+  ],
+  "stock_terms": [
+    "foggy mountain path night",
+    "chinese temple",
+    "lanterns night",
+    "paper talisman",
+    "old hong kong film"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Nửa đêm, một đoàn xác chết nhảy qua làng. Đi trước là một đạo sĩ rung chuông. Ai thấy đều đóng chặt cửa.",
+      "visual": "Đoàn xác nhảy trên đường núi sương.",
+      "image_prompt": "line of corpses in Qing dynasty robes hopping along a foggy mountain path at night, a Taoist priest ringing a bell in front",
+      "video_prompt": "corpses hop in unison, bell rings"
+    },
+    {
+      "id": 2,
+      "section": "Cương thi",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Đó là cương thi, xác chết cứng đờ sống lại, hút sinh khí người sống. Nó sợ bùa vàng, gạo nếp, gương bát quái và kiếm gỗ đào.",
+      "visual": "Cương thi cận cảnh với bùa vàng.",
+      "image_prompt": "close-up of a pale jiangshi face with a yellow paper talisman on its forehead, Qing hat",
+      "video_prompt": "talisman flutters, eyes snap open"
+    },
+    {
+      "id": 3,
+      "section": "Cản thi",
+      "duration_s": 16,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Hình ảnh xác nhảy có thể bắt nguồn từ nghề cản thi ở Tương Tây, Hồ Nam: thợ đưa thi thể người chết xa quê về an táng, buộc xác vào cây tre dài, đi ban đêm.",
+      "visual": "Hai người khiêng xác buộc vào sào tre.",
+      "image_prompt": "two men carrying bodies tied to long bamboo poles on their shoulders through a night forest, bodies bouncing",
+      "video_prompt": "bodies bob up and down, looking like hopping"
+    },
+    {
+      "id": 4,
+      "section": "Nỗi sợ",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nhà Hán học de Groot cho rằng niềm tin này đến từ nỗi sợ trước xác chết chưa được chôn cất, vốn rất phổ biến ở Trung Hoa thời đế chế.",
+      "visual": "Nghĩa địa hoang, quan tài chưa chôn.",
+      "image_prompt": "abandoned unburied coffins in a misty field at dusk, crows on them",
+      "video_prompt": "crows take off"
+    },
+    {
+      "id": 5,
+      "section": "Màn ảnh",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Năm 1985, phim Hồng Kông Cương thi tiên sinh gây sốt khắp châu Á. Từ đó, cương thi luôn mặc quan phục nhà Thanh.",
+      "visual": "Rạp phim Hồng Kông thập niên 80.",
+      "image_prompt": "1980s Hong Kong cinema with neon lights and a crowd watching a horror film",
+      "video_prompt": "audience jumps in fright"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Cương thi không có thật. Nhưng những người thợ đi đêm đưa người chết về quê thì có thật.",
+      "visual": "Bóng thợ cản thi khuất dần.",
+      "image_prompt": "silhouette of a corpse-carrier walking into the fog with a lantern",
+      "video_prompt": "lantern light fades"
+    }
+  ],
+  "youtube": {
+    "title": "Cương thi có thật? Bí mật nghề đưa xác đêm ở Tương Tây #cươngthi #jiangshi",
+    "description": "Nguồn gốc cương thi: nghề cản thi Tương Tây, nỗi sợ xác chưa chôn, và phim Hồng Kông 1985.",
+    "tags": [
+      "cương thi",
+      "jiangshi",
+      "ma nhảy",
+      "tương tây",
+      "phim hồng kông"
+    ],
+    "thumbnail": {
+      "text": "CƯƠNG THI CÓ THẬT?",
+      "prompt": "jiangshi in Qing robes with yellow talisman leaping toward camera on a foggy night"
+    }
+  }
+}

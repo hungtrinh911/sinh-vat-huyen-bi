@@ -1,0 +1,16 @@
+{
+  "video_subject": "Jersey Devil: tuần lễ cả bang sợ một con quỷ",
+  "video_script": "Năm 1735, ở rừng thông New Jersey, người mẹ thứ mười ba lần sinh nở nguyền rủa đứa con trong bụng. Và đứa trẻ ấy biến thành quỷ. Theo truyện kể, nó có đầu như ngựa, cánh dơi, móng guốc và đuôi chẻ, bay qua ống khói vào rừng Pine Barrens. Tháng 1 năm 1909, hàng nghìn người khắp New Jersey và Philadelphia báo thấy dấu móng lạ trên tuyết, kể cả trên mái nhà. Trường học đóng cửa, nhà máy cho nghỉ. Có kẻ còn tận dụng cơn sốt: sơn cánh cho một con kangaroo để triển lãm như Jersey Devil. Sử gia Brian Regal cho rằng con quỷ bắt đầu từ một cuộc công kích chính trị: đối thủ gọi gia đình Leeds, nhà xuất bản niên lịch, là tay sai của quỷ. Ba trăm năm sau, con quỷ ấy vẫn sống, trong tên của đội khúc côn cầu New Jersey Devils.",
+  "video_terms": [
+    "pine forest",
+    "snowy rooftops",
+    "colonial house",
+    "foggy marsh",
+    "old newspaper"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

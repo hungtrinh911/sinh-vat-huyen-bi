@@ -1,0 +1,16 @@
+{
+  "video_subject": "Quái vật Flatwoods: đêm 12/9/1952",
+  "video_script": "Tối 12 tháng 9 năm 1952, ba cậu bé ở Flatwoods, West Virginia, thấy một vật sáng bay qua bầu trời rồi rơi xuống ngọn đồi. Bảy người, gồm bà Kathleen May và lính Vệ binh Eugene Lemon, leo lên đồi với một chiếc đèn pin. Họ thấy một ánh đỏ nhấp nháy. Đèn pin chiếu vào một hình người cao 3 mét, mặt đỏ, quanh đầu là khung nhọn như quân bích. Nó rít lên và lướt về phía họ. Cả nhóm bỏ chạy. Họ kể ngửi thấy làn sương cay nồng, vài người buồn nôn. Câu chuyện lên báo khắp nước Mỹ. Năm 2000, nhà điều tra Joe Nickell giải thích: vệt sáng là sao băng, ánh đỏ là đèn hiệu máy bay, còn quái vật là một con cú lợn đậu trên cành. Cú lợn có mặt tròn, rít lên và có móng vuốt. Ngày nay Flatwoods có ghế khổng lồ hình quái vật và cả một bảo tàng. Một con cú đã làm nên huyền thoại.",
+  "video_terms": [
+    "night hill forest",
+    "meteor night sky",
+    "flashlight dark",
+    "barn owl",
+    "small town 1950s"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

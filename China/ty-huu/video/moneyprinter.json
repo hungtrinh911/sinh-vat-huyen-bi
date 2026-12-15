@@ -1,0 +1,16 @@
+{
+  "video_subject": "Tỳ Hưu: thần thú chỉ ăn vàng",
+  "video_script": "Có một loài thần thú chỉ ăn vàng bạc châu báu, mà không bao giờ thải ra. Người ta đặt nó trong nhà để giữ của. Tỳ Hưu có hai loại theo số sừng: Thiên Lộc một sừng giữ tài lộc, Tịch Tà hai sừng xua đuổi tà ma. Trong văn bản cổ, chữ Tỳ chỉ một loài mèo lớn giống báo. Thần thú có lẽ bắt đầu từ một con thú săn mồi có thật. Quanh Nam Kinh vẫn còn những tượng đá thú có cánh khổng lồ canh lăng mộ từ thời Nam triều, hơn 1500 năm tuổi. Ngày nay, Tỳ Hưu là món đồ phong thủy phổ biến nhất châu Á. Còn có mang lại tiền hay không, đó là chuyện niềm tin. Từ con báo, thành thần thú canh mộ, rồi thành bùa chiêu tài. Bạn có đang đeo một con không?",
+  "video_terms": [
+    "gold coins",
+    "jade carving",
+    "stone statue",
+    "chinese tomb",
+    "feng shui"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

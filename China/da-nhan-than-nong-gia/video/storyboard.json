@@ -1,0 +1,102 @@
+{
+  "slug": "da-nhan-than-nong-gia",
+  "title_vi": "Dã nhân Thần Nông Giá: Bigfoot Trung Quốc",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "tall reddish-brown haired wild man about 2 meters, walking upright, long arms, in dense mountain forest of central China",
+  "image_search": [
+    "Shennongjia",
+    "Golden snub-nosed monkey",
+    "Gigantopithecus"
+  ],
+  "stock_terms": [
+    "chinese mountain forest",
+    "golden snub-nosed monkey",
+    "bear forest",
+    "expedition",
+    "fog forest"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Năm 1976, sáu cán bộ địa phương ở Thần Nông Giá báo gặp một sinh vật lạ trên đường. Cả Trung Quốc phát sốt vì dã nhân.",
+      "visual": "Xe jeep thập niên 70 trên đường núi, bóng lông đỏ.",
+      "image_prompt": "1970s jeep on a mountain road in central China at dawn, a reddish hairy figure crossing ahead",
+      "video_prompt": "figure turns and vanishes into forest"
+    },
+    {
+      "id": 2,
+      "section": "Cổ thư",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Người ta tìm lại cổ thư: bài Sơn Quỷ của Khuất Nguyên, những ghi chép thời Đường về người lông sống trong núi.",
+      "visual": "Thẻ tre cổ, tranh sơn quỷ.",
+      "image_prompt": "ancient bamboo slips and an ink painting of a mountain spirit riding a red leopard",
+      "video_prompt": "ink figure turns its head"
+    },
+    {
+      "id": 3,
+      "section": "Thám hiểm",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Năm 1977, Viện Khoa học Trung Quốc tổ chức đoàn khảo sát lớn. Hàng chục năm sau đó, người ta thu được lông, dấu chân, thậm chí cả xác.",
+      "visual": "Đoàn khảo sát trong rừng.",
+      "image_prompt": "large 1970s Chinese scientific expedition with backpacks and plaster casts in a misty forest",
+      "video_prompt": "team examines a footprint"
+    },
+    {
+      "id": 4,
+      "section": "Kết quả",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Kết quả: tất cả bằng chứng đều thuộc động vật đã biết, gấu, khỉ và vượn. Đến cuối thập niên 1980, giới khoa học gần như từ bỏ.",
+      "visual": "Khỉ vàng mũi hếch trên cây.",
+      "image_prompt": "golden snub-nosed monkey with reddish-golden fur on a snowy branch in Shennongjia",
+      "video_prompt": "monkey leaps between branches"
+    },
+    {
+      "id": 5,
+      "section": "Khả năng",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nam Trung Quốc từng có vượn khổng lồ Gigantopithecus, nhưng nó tuyệt chủng từ hàng trăm nghìn năm trước.",
+      "visual": "Vượn khổng lồ cổ đại trong rừng tre.",
+      "image_prompt": "Gigantopithecus, a huge prehistoric ape, in an ancient bamboo forest",
+      "video_prompt": "ape fades into mist"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Thần Nông Giá nay là di sản thế giới. Dã nhân có thể không có thật, nhưng khu rừng ấy đáng được bảo vệ.",
+      "visual": "Toàn cảnh rừng Thần Nông Giá.",
+      "image_prompt": "aerial view of Shennongjia forested mountains with clouds",
+      "video_prompt": "drone glides over peaks"
+    }
+  ],
+  "youtube": {
+    "title": "Đi tìm dã nhân Thần Nông Giá: Bigfoot của Trung Quốc #dãnhân",
+    "description": "Cơn sốt dã nhân sau 1976, các đoàn khảo sát của Viện Khoa học Trung Quốc và kết quả.",
+    "tags": [
+      "dã nhân",
+      "thần nông giá",
+      "yeren",
+      "bigfoot trung quốc",
+      "cryptid"
+    ],
+    "thumbnail": {
+      "text": "BIGFOOT TRUNG QUỐC",
+      "prompt": "red-haired wild man silhouette in misty Chinese mountain forest"
+    }
+  }
+}

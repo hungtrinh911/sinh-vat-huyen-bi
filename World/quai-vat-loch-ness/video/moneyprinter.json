@@ -1,0 +1,16 @@
+{
+  "video_subject": "Quái vật hồ Loch Ness: khoa học lên tiếng",
+  "video_script": "Bức ảnh nổi tiếng nhất về quái vật hồ Loch Ness là đồ giả. Vậy những gì còn lại? Tiểu sử Thánh Columba kể ông đuổi một thủy quái ở sông Ness năm 565. Năm 1933, khi có đường ven hồ, các vụ nhìn thấy bùng nổ. Năm 1994, sự thật được tiết lộ: cái cổ dài trong ảnh 1934 là mô hình gắn trên một chiếc tàu ngầm đồ chơi. Năm 2018, nhóm của Neil Gemmell lấy khoảng 250 mẫu nước để tìm DNA mọi sinh vật trong hồ. Không có DNA bò sát. Nhưng có rất, rất nhiều DNA lươn. Hồ Loch Ness chỉ hình thành khoảng 10 nghìn năm trước, khi băng tan. Thằn lằn cổ rắn thì tuyệt chủng từ 66 triệu năm trước. Nessie có thể là một con lươn rất lớn, hoặc chỉ là sóng và khúc gỗ. Nhưng mỗi năm vẫn có người nhìn thấy nó. Bạn nghĩ sao?",
+  "video_terms": [
+    "loch ness",
+    "scottish highlands lake",
+    "misty lake",
+    "urquhart castle",
+    "eel underwater"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

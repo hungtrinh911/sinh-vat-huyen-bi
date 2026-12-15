@@ -1,0 +1,101 @@
+{
+  "slug": "thuy-quai-thien-tri",
+  "title_vi": "Thủy quái hồ Thiên Trì",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "lake creature with a human-like head on a 1.5 meter neck, white ring at the base of the neck, smooth grey skin, seal-like fins, volcanic crater lake",
+  "image_search": [
+    "Heaven Lake Changbai",
+    "Tianchi Lake Baekdu",
+    "Changbai Mountain"
+  ],
+  "stock_terms": [
+    "volcanic crater lake",
+    "mountain lake winter",
+    "seal swimming",
+    "tourists mountain",
+    "volcano"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Trên đỉnh một ngọn núi lửa, ở độ cao hơn 2000 mét, có một hồ nước xanh thẳm. Người ta nói trong đó có quái vật.",
+      "visual": "Hồ miệng núi lửa Thiên Trì.",
+      "image_prompt": "deep blue volcanic crater lake surrounded by jagged peaks, clouds rolling in",
+      "video_prompt": "clouds part revealing the lake, a ripple appears"
+    },
+    {
+      "id": 2,
+      "section": "1903",
+      "duration_s": 12,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Lời kể đầu tiên năm 1903: một sinh vật như con trâu tấn công ba người, bị bắn sáu phát, rồi lặn mất.",
+      "visual": "Ba người cổ trang trên bờ hồ, sinh vật lao lên.",
+      "image_prompt": "three men in early 1900s clothes on a volcanic lake shore as a buffalo-like creature surges from the water",
+      "video_prompt": "creature splashes back under after gunshots"
+    },
+    {
+      "id": 3,
+      "section": "1962",
+      "duration_s": 12,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Tháng 8 năm 1962, một người dùng ống nhòm thấy hai con đuổi nhau dưới hồ. Hơn một trăm người khác cũng nói đã thấy.",
+      "visual": "Đám đông trên bờ chỉ tay.",
+      "image_prompt": "crowd on a mountain lake shore pointing at two wakes chasing each other, 1960s",
+      "video_prompt": "two wakes cross"
+    },
+    {
+      "id": 4,
+      "section": "2007",
+      "duration_s": 15,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Năm 2007, một phóng viên truyền hình nói đã quay 20 phút video sáu sinh vật giống hải cẩu bơi theo từng cặp, nhanh như du thuyền.",
+      "visual": "Sáu đầu đen bơi song song.",
+      "image_prompt": "six dark seal-like heads swimming in parallel pairs across a calm crater lake at dawn",
+      "video_prompt": "creatures dive simultaneously"
+    },
+    {
+      "id": 5,
+      "section": "Khoa học",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Các nhà khoa học hoài nghi: hồ lạnh, nghèo thức ăn, và núi lửa từng phun trào dữ dội. Thứ trôi trên mặt hồ có thể chỉ là đá bọt núi lửa.",
+      "visual": "Đá bọt núi lửa trôi trên hồ.",
+      "image_prompt": "chunks of floating volcanic pumice on a dark lake, steam vents on the crater wall",
+      "video_prompt": "pumice bobs and drifts"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Trung Quốc có Thiên Trì, Scotland có Loch Ness. Bạn muốn xem tập về Nessie không?",
+      "visual": "Hồ Thiên Trì lúc hoàng hôn.",
+      "image_prompt": "Heaven Lake at sunset with a single mysterious wake on the surface",
+      "video_prompt": "wake fades out"
+    }
+  ],
+  "youtube": {
+    "title": "Thủy quái trên miệng núi lửa: bí ẩn hồ Thiên Trì #thiêntrì",
+    "description": "Các lần nhìn thấy năm 1903, 1962, 2007 và quan điểm của giới khoa học.",
+    "tags": [
+      "thiên trì",
+      "thủy quái",
+      "trường bạch sơn",
+      "cryptid"
+    ],
+    "thumbnail": {
+      "text": "QUÁI VẬT NÚI LỬA",
+      "prompt": "long-necked creature rising from a blue crater lake ringed by volcanic peaks"
+    }
+  }
+}

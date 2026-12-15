@@ -1,0 +1,101 @@
+{
+  "slug": "rong",
+  "title_vi": "Rồng Trung Hoa đến từ đâu?",
+  "channel": "China",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "Chinese long dragon: long serpentine scaled body, four legs with eagle claws, deer antlers, flowing whiskers, holding a flaming pearl, no wings",
+  "image_search": [
+    "Nine Dragons scroll Chen Rong",
+    "Xishuipo dragon shell mosaic",
+    "Qing dynasty dragon robe"
+  ],
+  "stock_terms": [
+    "chinese dragon dance",
+    "misty mountains china",
+    "yangtze river",
+    "thunderstorm",
+    "forbidden city"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Rồng phương Tây phun lửa, giết người. Rồng phương Đông lại làm mưa, ban phúc. Vì sao cùng là rồng mà khác nhau đến thế?",
+      "visual": "Rồng phương Tây và rồng Trung Hoa đối diện.",
+      "image_prompt": "a winged European fire-breathing dragon facing a long serpentine Chinese dragon among clouds, split composition",
+      "video_prompt": "the Chinese dragon coils and rain begins to fall"
+    },
+    {
+      "id": 2,
+      "section": "Hình dáng",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Rồng Trung Hoa là tổng hợp của nhiều loài: thân rắn, vảy cá, móng chim ưng, sừng hươu, thường ôm một viên ngọc minh châu.",
+      "visual": "Cận cảnh từng bộ phận rồng.",
+      "image_prompt": "close-up of a Chinese dragon head with deer antlers, long whiskers and a glowing pearl in its claw",
+      "video_prompt": "camera travels along the scaled body"
+    },
+    {
+      "id": 3,
+      "section": "Khảo cổ",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Ở Bộc Dương, Hà Nam, các nhà khảo cổ tìm thấy hình rồng xếp bằng vỏ trai trong một ngôi mộ khoảng 6000 năm tuổi.",
+      "visual": "Hình rồng bằng vỏ trai trong mộ cổ.",
+      "image_prompt": "ancient Neolithic burial with a dragon figure made of arranged clam shells beside a skeleton, archaeological dig",
+      "video_prompt": "brush sweeps away soil revealing shells"
+    },
+    {
+      "id": 4,
+      "section": "Nguồn gốc",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Giới học giả đưa ra bốn giả thuyết: rồng sinh ra từ con rắn, từ cá sấu Dương Tử, từ tín ngưỡng thờ sấm sét, và từ thờ thiên nhiên.",
+      "visual": "Cá sấu Dương Tử, rắn, tia sét ghép thành rồng.",
+      "image_prompt": "Chinese alligator, a snake and a lightning bolt merging into the shape of a dragon in ink",
+      "video_prompt": "elements swirl together into a dragon"
+    },
+    {
+      "id": 5,
+      "section": "Hoàng quyền",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Rồng trở thành biểu tượng của hoàng đế. Thời Minh và Thanh, rồng năm móng chỉ hoàng đế mới được dùng.",
+      "visual": "Long bào năm móng trên ngai vàng.",
+      "image_prompt": "Qing dynasty emperor's yellow dragon robe with five-clawed dragons displayed on a throne",
+      "video_prompt": "slow push-in to the five claws"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Từ vỏ trai đến ngai vàng, rồng là giấc mơ của người xưa về sức mạnh của mưa và trời.",
+      "visual": "Rồng bay qua núi mây.",
+      "image_prompt": "Chinese dragon flying over misty karst mountains at sunrise",
+      "video_prompt": "dragon soars into clouds"
+    }
+  ],
+  "youtube": {
+    "title": "Rồng Trung Hoa đến từ đâu? Bí mật 6000 năm #rồng #thầnthoại",
+    "description": "Hình tượng rồng: khảo cổ Tây Thủy Pha, 4 giả thuyết nguồn gốc và biểu tượng hoàng quyền.",
+    "tags": [
+      "rồng",
+      "chinese dragon",
+      "thần thoại trung hoa",
+      "sơn hải kinh"
+    ],
+    "thumbnail": {
+      "text": "RỒNG TỪ ĐÂU RA?",
+      "prompt": "majestic Chinese dragon coiled around a pearl above misty mountains, ink and gold"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "video_subject": "Mokele-mbembe: khủng long còn sống ở Congo?",
+  "video_script": "Năm 1980, một giáo sư Đại học Chicago lên đường vào đầm lầy Congo. Mục tiêu: tìm một con khủng long còn sống. Người dân vùng Likouala kể về Mokele-mbembe, tiếng Lingala thường dịch là kẻ chặn dòng sông, một sinh vật lớn sống dưới nước. Roy Mackal dẫn hai đoàn năm 1980 và 1981. Hàng chục đoàn khác theo sau. Không ai mang về được bằng chứng. Lời kể khớp với hình khủng long kéo đuôi, ngâm mình trong đầm, một quan niệm khoa học cũ đã bị bác bỏ. Có thể người ta chỉ kể lại tranh minh họa được cho xem. Khủng long chân thằn lằn tuyệt chủng 66 triệu năm trước. Nhiều lời kể có thể là voi rừng, hà mã hoặc linh vật trong tín ngưỡng địa phương. Đầm lầy Congo vẫn chưa được khám phá hết. Nhưng có lẽ khủng long chỉ sống trong trí tưởng tượng của chúng ta.",
+  "video_terms": [
+    "congo river",
+    "jungle swamp",
+    "african forest elephant",
+    "dugout canoe",
+    "rainforest aerial"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

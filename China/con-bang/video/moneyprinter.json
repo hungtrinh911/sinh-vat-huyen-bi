@@ -1,0 +1,16 @@
+{
+  "video_subject": "Côn Bằng: cá nghìn dặm hóa chim che trời",
+  "video_script": "Biển Bắc có một con cá tên là Côn. Côn lớn không biết mấy nghìn dặm. Đó là câu mở đầu sách Trang Tử. Côn hóa thành chim, tên là Bằng. Lưng Bằng cũng không biết mấy nghìn dặm, cánh như mây rủ xuống che kín bầu trời. Khi biển động, chim Bằng vỗ cánh trên mặt nước ba nghìn dặm, cưỡi gió xoáy bay lên chín vạn dặm, sang biển Nam. Nhưng đây là ngụ ngôn. Con ve và chim cưu cười chim Bằng: bay cao thế làm gì? Trang Tử muốn nói về sự hạn hẹp của tầm nhìn nhỏ. Tên Côn Bằng ngày nay được đặt cho máy bay vận tải Y-20, chip máy chủ, và cả một loài thằn lằn bay hóa thạch. Côn Bằng là thần thoại lớn nhất Trung Hoa, và cũng là bài học về tự do: muốn bay xa, phải chờ được gió lớn.",
+  "video_terms": [
+    "ocean aerial",
+    "giant whale",
+    "clouds timelapse",
+    "eagle soaring",
+    "stormy ocean"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

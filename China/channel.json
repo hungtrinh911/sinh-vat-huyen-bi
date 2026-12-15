@@ -1,0 +1,12 @@
+{
+  "channel": "China",
+  "ten_kenh_goi_y": "Sơn Hải Kỳ Thú",
+  "mo_ta": "Kênh về sinh vật huyền bí và thần thú Trung Hoa: Sơn Hải Kinh, Liêu Trai, dân gian và các cryptid hiện đại.",
+  "visual_style": "traditional Chinese ink wash painting blended with cinematic realism, gongbi details, misty mountains, red and gold accents, rice paper texture, epic lighting, ultra detailed",
+  "negative_prompt": "western fantasy dragon, wings on Chinese dragon, cartoon, anime, text, watermark, logo, deformed, blurry, low quality, gore",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "nhac_nen": "guzheng, dizi, trống trầm (tìm 'Chinese traditional' trong YouTube Audio Library hoặc nhạc có giấy phép)",
+  "intro": "Logo 2s: cuộn giấy Sơn Hải Kinh mở ra, mực loang thành hình thần thú. Câu chào: 'Sơn Hải Kỳ Thú xin chào.'",
+  "outro": "Trích một câu cổ văn liên quan + câu hỏi cho người xem.",
+  "font_phu_de": "Be Vietnam Pro Bold, viền đen 4px; tên Hán tự dùng font Noto Serif SC"
+}

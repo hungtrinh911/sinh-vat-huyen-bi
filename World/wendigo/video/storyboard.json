@@ -1,0 +1,102 @@
+{
+  "slug": "wendigo",
+  "title_vi": "Wendigo: cơn đói của mùa đông phương Bắc",
+  "channel": "World",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "gaunt emaciated humanoid spirit, ash-grey skin stretched over bones, sunken eyes, frost on its body, snowy northern forest (no deer skull, which is a modern invention)",
+  "image_search": [
+    "Wendigo",
+    "Boreal forest winter Canada",
+    "Ojibwe"
+  ],
+  "stock_terms": [
+    "snowy forest night",
+    "blizzard",
+    "campfire winter",
+    "frozen lake",
+    "northern lights"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Giữa mùa đông phương Bắc, khi thức ăn cạn kiệt, người Ojibwe và Cree sợ một thứ còn tệ hơn cái đói. Họ gọi nó là Wendigo.",
+      "visual": "Rừng tuyết, bão, lửa trại leo lét.",
+      "image_prompt": "small campfire struggling in a blizzard in a dark boreal forest, footprints leading away",
+      "video_prompt": "fire flickers, wind howls, a gaunt shape between trees"
+    },
+    {
+      "id": 2,
+      "section": "Mô tả",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Theo học giả Ojibwe Basil Johnston, Wendigo gầy trơ xương, da xám tro như người chết, mắt lõm sâu. Ăn bao nhiêu cũng không bao giờ no.",
+      "visual": "Sinh vật gầy guộc trong bão tuyết.",
+      "image_prompt": "gaunt skeletal humanoid with ash-grey skin and sunken eyes standing in falling snow, frost on its skin",
+      "video_prompt": "it turns its head slowly toward the camera"
+    },
+    {
+      "id": 3,
+      "section": "Lưu ý",
+      "duration_s": 10,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Hình ảnh Wendigo đầu hươu có gạc mà bạn hay thấy trên mạng là sáng tạo của phim và game hiện đại, không có trong truyền thống bản địa.",
+      "visual": "Đầu lâu hươu mờ đi, gạch chéo.",
+      "image_prompt": "deer skull with antlers fading away into smoke on a dark background",
+      "video_prompt": "skull dissolves into snowflakes"
+    },
+    {
+      "id": 4,
+      "section": "Bi kịch thật",
+      "duration_s": 16,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Năm 1879, một người Cree tên Swift Runner đã giết và ăn thịt chính gia đình mình trong mùa đông đói. Vụ án thường được gắn với cái gọi là Wendigo psychosis.",
+      "visual": "Cabin cô độc trong tuyết.",
+      "image_prompt": "lonely log cabin buried in deep snow under a grey sky, no smoke from the chimney",
+      "video_prompt": "slow push-in on the dark window"
+    },
+    {
+      "id": 5,
+      "section": "Ý nghĩa",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Ngày nay, nhiều cộng đồng bản địa dùng Wendigo để nói về lòng tham: thứ càng ăn càng đói, càng lấy càng muốn lấy thêm, kể cả tàn phá thiên nhiên.",
+      "visual": "Rừng bị chặt, bóng Wendigo khổng lồ trên nền trời.",
+      "image_prompt": "giant faint silhouette of a gaunt spirit looming over a clear-cut forest at dusk",
+      "video_prompt": "silhouette dissolves into clouds"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Wendigo không sống trong rừng. Nó sống trong cơn đói không bao giờ được thỏa mãn.",
+      "visual": "Cực quang trên hồ băng.",
+      "image_prompt": "northern lights over a frozen lake, a single set of footprints in the snow",
+      "video_prompt": "aurora ripples, camera tilts down to footprints"
+    }
+  ],
+  "youtube": {
+    "title": "Wendigo: quái vật của cơn đói không bao giờ no #wendigo",
+    "description": "Tín ngưỡng của người Algonquian, vụ Swift Runner 1879 và ý nghĩa hiện đại của Wendigo.",
+    "tags": [
+      "wendigo",
+      "ojibwe",
+      "cree",
+      "truyền thuyết",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "ĐÓI MÃI KHÔNG NO",
+      "prompt": "gaunt grey spirit with sunken eyes in a blizzard behind a lone campfire"
+    }
+  }
+}
