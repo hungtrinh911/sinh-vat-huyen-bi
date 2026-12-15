@@ -65,6 +65,8 @@ python3 tools/render_video.py China/ky-lan     # một loài
 python3 tools/fetch_images.py                 # tải ảnh có giấy phép tự do từ Wikimedia Commons theo image_search
 ```
 
+**Ảnh:** hiện mới có ảnh cho vài loài vì Wikimedia giới hạn tốc độ máy chủ dùng để soạn repo. Chạy `python3 tools/fetch_images.py` trên máy của bạn để tải đủ ảnh cho mọi loài (mất khoảng 15–30 phút, chạy lại nhiều lần được, ảnh đã có sẽ bỏ qua), rồi commit thư mục `images/`.
+
 Sửa nội dung thì sửa `storyboard.json` rồi chạy `render_video.py`; không sửa tay các file sinh ra.
 
 Quy trình từ nghiên cứu đến đăng video: xem [QUY-TRINH.md](QUY-TRINH.md). Thêm loài mới: copy `templates/sinh-vat-template.md` và một `storyboard.json` mẫu.

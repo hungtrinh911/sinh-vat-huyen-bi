@@ -98,14 +98,15 @@ def process(folder, per_query, max_total):
                 continue
             fname = safe_name(c["title"])
             data = None
-            for u in dict.fromkeys([c["url"], c.pop("orig")]):
+            c.pop("orig", None)
+            for attempt in range(3):  # chỉ tải ảnh thu nhỏ: Wikimedia chặn tải ảnh gốc hàng loạt (HTTP 429)
                 try:
-                    with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=60) as r:
+                    with urllib.request.urlopen(urllib.request.Request(c["url"], headers={"User-Agent": UA}), timeout=60) as r:
                         data = r.read()
-                    c["url"] = u
                     break
                 except Exception as e:
                     print(f"  ! {c['title']}: {e}")
+                    time.sleep(10 * (attempt + 1))
             if not data:
                 continue
             (img_dir / fname).write_bytes(data)
@@ -113,7 +114,7 @@ def process(folder, per_query, max_total):
             credits.append(c)
             have.add(c["title"])
             got += 1
-            time.sleep(1)
+            time.sleep(3)
     cred_path.write_text(json.dumps(credits, ensure_ascii=False, indent=2), encoding="utf-8")
     lines = [f"# Nguồn ảnh: {sb.get('title_vi', folder.name)}", "",
              "Ảnh tải từ Wikimedia Commons, chỉ giữ giấy phép public domain / CC0 / CC BY / CC BY-SA.",
