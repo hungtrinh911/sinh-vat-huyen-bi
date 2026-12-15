@@ -1,0 +1,156 @@
+{
+  "slug": "trao-phong",
+  "title_vi": "Trào Phong: con rồng trên góc mái",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Chaofeng: small slender wingless dragon-beast with a crest of flame-like mane and a long curling tail, perched boldly on the upturned tip of a palace roof corner, yellow glazed ceramic sheen mixed with living scales, wind streaming around it",
+  "image_search": [
+    "Imperial roof decoration",
+    "Hall of Supreme Harmony roof",
+    "Forbidden City roof figures"
+  ],
+  "stock_terms": [
+    "forbidden city",
+    "chinese roof",
+    "palace corner",
+    "glazed tiles",
+    "beijing aerial"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Trên góc mái Thái Hòa điện có mười con thú nhỏ. Không con nào tên là Trào Phong.",
+      "visual": "Hàng thú lưu ly vàng trên góc mái, nền trời xanh.",
+      "image_prompt": "row of ten small yellow glazed roof figurines on the upturned corner ridge of the Hall of Supreme Harmony, Forbidden City, deep blue sky",
+      "video_prompt": "camera rises along the ridge past each figurine"
+    },
+    {
+      "id": 2,
+      "section": "Con thích chỗ hiểm",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Thế nhưng sách thời Minh chép: con thứ ba của rồng là Trào Phong, thích chỗ cao hiểm, nên được đặt ở góc điện.",
+      "visual": "Con rồng nhỏ chồm trên mép mái giữa gió.",
+      "image_prompt": "Chaofeng, small slender wingless dragon-beast perched on the very tip of a curved palace roof corner, wind streaming, clouds below",
+      "video_prompt": "wind gusts, its mane flows, it leans forward fearlessly"
+    },
+    {
+      "id": 3,
+      "section": "Danh sách Cố Cung",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Theo Cố Cung, thứ tự là rồng, phượng, sư tử, thiên mã, hải mã, toan nghê, áp ngư, giải trãi, đẩu ngưu và hành thập. Mười con, chỉ Thái Hòa điện mới có.",
+      "visual": "Từng con thú hiện tên khi máy quay lướt qua.",
+      "image_prompt": "macro shot of individual yellow glazed roof beasts on a Forbidden City ridge, dragon, phoenix, lion, heavenly horse, sea horse, lion-like suanni",
+      "video_prompt": "rack focus moving from one figurine to the next"
+    },
+    {
+      "id": 4,
+      "section": "Đếm thú biết đẳng cấp",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Số thú trên mái cho biết công trình quan trọng đến đâu: thường là số lẻ, càng nhiều con càng cao cấp.",
+      "visual": "So sánh mái nhỏ một con thú với mái lớn nhiều con.",
+      "image_prompt": "two Chinese palace roofs side by side, a small gate roof with one roof beast and a grand hall roof with a long row of beasts",
+      "video_prompt": "split screen, figurines light up one by one"
+    },
+    {
+      "id": 5,
+      "section": "Người cưỡi chim",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Đứng đầu hàng là một người cưỡi chim. Có truyện kể đó là kẻ phản nghịch bị treo ở đầu mái, các con thú phía sau canh để vồ lấy nếu hắn làm sai.",
+      "visual": "Tượng người cưỡi chim ở đầu mái, phía sau là hàng thú.",
+      "image_prompt": "glazed figurine of a man riding a bird at the tip of a palace roof ridge, a line of mythical beasts behind him watching, dusk",
+      "video_prompt": "the beasts' eyes glow faintly as the sun sets"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 12,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Vậy Trào Phong là con nào? Có lẽ không phải con nào cả, mà là cái tên văn nhân đặt cho cả hàng thú. Lần tới đến Tử Cấm Thành, bạn thử đếm xem.",
+      "visual": "Bóng con rồng nhỏ đứng trên mái giữa hoàng hôn.",
+      "image_prompt": "silhouette of a small wingless dragon-beast standing on the tip of a Forbidden City roof at sunset, golden roofs stretching into the distance",
+      "video_prompt": "the silhouette fades into the roof line"
+    }
+  ],
+  "youtube": {
+    "title": "Trào Phong: con rồng trên mái Tử Cấm Thành mà không ai gọi tên #longsinhcuutu #tửcấmthành",
+    "description": "Trào Phong (嘲風), con thứ ba của rồng theo Lý Đông Dương, và mười con thú trên mái Thái Hòa điện theo Cố Cung.",
+    "tags": [
+      "trào phong",
+      "chaofeng",
+      "long sinh cửu tử",
+      "tử cấm thành",
+      "thú trên mái"
+    ],
+    "thumbnail": {
+      "text": "CON NÀO LÀ NÓ?",
+      "prompt": "row of glazed roof beasts on a Forbidden City roof corner with one small dragon-beast glowing, question mark mood"
+    }
+  },
+  "reel": {
+    "music": "sáo trúc gió thổi, trống nhỏ gõ theo nhịp đếm từng con thú",
+    "caption": "Mười con thú trên mái Thái Hòa điện, không con nào tên Trào Phong. Vậy \"con của rồng thích chỗ hiểm\" ở đâu?",
+    "hashtags": [
+      "#tràophong",
+      "#tửcấmthành",
+      "#longsinhcuutu",
+      "#kiếntrúctrunghoa",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Đếm thử mái chùa gần nhà bạn có mấy con thú rồi bình luận nhé. Theo dõi Sơn Hải Kỳ Thú.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "ĐẾM ĐI: MƯỜI CON",
+        "voiceover": "Mười con thú. Đếm thử đi.",
+        "label": "✅",
+        "image_prompt": "tight shot of yellow glazed roof beast figurines in a row on a Forbidden City roof corner against blue sky",
+        "video_prompt": "fast whip pan along the row"
+      },
+      {
+        "duration_s": 10,
+        "on_screen_text": "DANH SÁCH CỐ CUNG",
+        "voiceover": "Rồng, phượng, sư tử, thiên mã, hải mã, toan nghê, áp ngư, giải trãi, đẩu ngưu, hành thập. Đó là danh sách của Cố Cung.",
+        "label": "✅",
+        "image_prompt": "each yellow glazed roof beast on the Hall of Supreme Harmony ridge lit one by one, golden hour",
+        "video_prompt": "figurines light up in sequence"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "KHÔNG CÓ TRÀO PHONG",
+        "voiceover": "Không có con nào tên Trào Phong, dù sách thời Minh nói con của rồng thích chỗ hiểm đứng ở góc điện.",
+        "label": "✅",
+        "image_prompt": "small slender wingless dragon-beast peeking from behind the roof figurines, mischievous, wind streaming",
+        "video_prompt": "it ducks out of sight"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "TÊN CHO CẢ HÀNG?",
+        "voiceover": "Có lẽ Trào Phong chỉ là cái tên văn nhân đặt cho cả hàng thú ở góc mái.",
+        "label": "❓",
+        "image_prompt": "Ming scholar writing on a scroll while looking up at palace roof beasts, ink painting",
+        "video_prompt": "the roof beasts faintly turn their heads toward him"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "MÁI NHÀ BẠN MẤY CON?",
+        "voiceover": "Mái chùa gần nhà bạn có mấy con thú?",
+        "label": "",
+        "image_prompt": "small dragon-beast perched on a temple roof corner at sunset, looking at the viewer",
+        "video_prompt": "it tilts its head curiously"
+      }
+    ]
+  }
+}

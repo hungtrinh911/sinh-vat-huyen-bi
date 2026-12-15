@@ -1,0 +1,16 @@
+{
+  "video_subject": "Toan Nghê: sư tử được nhận làm con của rồng",
+  "video_script": "Trong chín con của rồng có một con vốn là động vật có thật. Nó không phải rồng, mà là sư tử. Từ điển cổ Nhĩ Nhã đã nhắc tới toan nghê, một con thú ăn thịt hổ báo. Về sau, nhà sư Huệ Lâm đời Đường viết: toan nghê chính là sư tử, đến từ Tây Vực. Trung Quốc không có sư tử hoang dã. Sư tử được sứ thần Trung Á và An Tức đem tới triều Hán làm cống phẩm. Lý Đông Dương nói Toan Nghê thích ngồi, chính là con sư tử dưới tòa Phật. Dương Thận lại gọi là Kim Nghê, thích khói lửa, đặt trên lư hương. Ngày nay hai con được gộp làm một. Bạn còn có thể thấy toan nghê trên mái Thái Hòa điện: nó là con thứ sáu trong hàng mười con thú ở góc mái. Từ con sư tử phương xa, thành tọa kỵ của Bồ Tát, rồi thành con của rồng. Lần tới thắp hương, bạn thử xem lư hương có hình sư tử không nhé.",
+  "video_terms": [
+    "incense smoke",
+    "stone lion",
+    "buddhist temple",
+    "lion",
+    "silk road"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

@@ -1,0 +1,158 @@
+{
+  "slug": "amphiptere",
+  "title_vi": "Amphiptere: con rắn có cánh của huy hiệu châu Âu",
+  "channel": "World",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "amphiptere: legless winged serpent with a long sinuous body of iridescent green scales, one pair of bat-like wings whose forearms are covered in sunrise-gold feathers, a small feathered crest, spiked tail tip, no legs at all",
+  "image_search": [
+    "Amphiptere heraldry",
+    "Aberdeen Bestiary jaculus",
+    "Winged serpent woodcut"
+  ],
+  "stock_terms": [
+    "flying snake",
+    "tropical rainforest canopy",
+    "desert sunrise",
+    "medieval manuscript",
+    "ibis flock"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "✅",
+      "source": "stock",
+      "voiceover": "Rắn không thể bay. Ấy vậy mà ở Đông Nam Á, có loài rắn phóng mình từ ngọn cây và lượn qua không trung.",
+      "visual": "Rắn lượn Chrysopelea phóng từ cành cây (video stock, ghi nguồn).",
+      "image_prompt": "a slender green and black patterned snake launching itself from a rainforest branch, body flattened in mid-air glide, misty canopy",
+      "video_prompt": "the snake leaps and undulates through the air in slow motion, leaves drift past"
+    },
+    {
+      "id": 2,
+      "section": "Tên gọi",
+      "duration_s": 11,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Người châu Âu tưởng tượng ra một con rắn có cánh thật sự và gọi nó là amphiptere, theo tiếng Hy Lạp nghĩa là hai cánh. Không chân, chỉ có thân rắn và đôi cánh.",
+      "visual": "Amphiptere uốn lượn giữa bầu trời bình minh.",
+      "image_prompt": "a legless winged serpent with iridescent green scales and bat-like wings with sunrise-gold feathers on the forearms, gliding over misty hills at sunrise",
+      "video_prompt": "the serpent's body ripples like a ribbon as its wings beat slowly, sunrise flares behind it"
+    },
+    {
+      "id": 3,
+      "section": "Herodotus",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Hơn hai nghìn năm trước, sử gia Herodotus kể rằng mỗi mùa xuân, rắn có cánh từ Ả Rập bay sang Ai Cập, và đàn cò quăm chờ sẵn ở hẻm núi để chặn chúng lại.",
+      "visual": "Hẻm núi sa mạc, đàn cò quăm trắng đen, bóng rắn có cánh trên trời.",
+      "image_prompt": "a desert mountain pass at sunrise in ancient Egypt, a flock of sacred ibises on the rocks looking up at small winged serpents approaching in the sky",
+      "video_prompt": "the ibises spread their wings and take off toward the approaching serpents, dust swirls"
+    },
+    {
+      "id": 4,
+      "section": "Rắn lao",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "archive",
+      "voiceover": "Sách thú vật thời Trung cổ còn kể về jaculus, con rắn lao: theo lời kể, nó nấp trên cây rồi phóng xuống như một mũi lao. Bestiary Aberdeen ở Scotland, viết khoảng năm 1200, có hẳn một trang về nó.",
+      "visual": "Trang bestiary Aberdeen (ảnh thư viện Đại học Aberdeen, kiểm tra quyền dùng).",
+      "image_prompt": "illuminated medieval bestiary page with a small winged serpent darting from a tree like a javelin, gold leaf, faded blue and red pigments",
+      "video_prompt": "slow parallax over the page, gold leaf catches candle light, the painted serpent seems to dart forward"
+    },
+    {
+      "id": 5,
+      "section": "Huy hiệu",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Trong huy hiệu học, amphiptere rất hiếm. Một ví dụ là dòng họ Potier ở Pháp, có hai con amphiptere trên khiên. Fantasy hiện đại sau đó mới biến nó thành một loài rồng riêng.",
+      "visual": "Khiên huy hiệu Pháp với dải chéo tím giữa hai rắn có cánh.",
+      "image_prompt": "French heraldic shield with a purple diagonal band between two small green winged serpents without legs, gold background, carved stone frame",
+      "video_prompt": "light sweeps across the shield, the two winged serpents shimmer"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 12,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Rắn có cánh có thể chỉ là tưởng tượng. Nhưng thiên nhiên đã tạo ra rắn lượn và thằn lằn bay. Bạn nghĩ người xưa có từng nghe kể về chúng không?",
+      "visual": "Amphiptere bay qua tán rừng, cạnh đó một con thằn lằn bay đang lượn.",
+      "image_prompt": "a legless green winged serpent with golden feathered wings soaring over a rainforest canopy, a tiny real flying lizard gliding in the foreground",
+      "video_prompt": "the flying lizard glides past the lens, the winged serpent disappears into the mist"
+    }
+  ],
+  "youtube": {
+    "title": "Amphiptere: con rồng không chân hiếm nhất châu Âu #amphiptere #rong",
+    "description": "Amphiptere là rắn có cánh trong huy hiệu châu Âu. Từ rắn có cánh của Herodotus, rắn lao jaculus trong sách bestiary đến rắn lượn có thật ở Đông Nam Á.",
+    "tags": [
+      "amphiptere",
+      "rắn có cánh",
+      "winged serpent",
+      "rắn bay",
+      "huy hiệu",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "RẮN BIẾT BAY?",
+      "prompt": "a legless green winged serpent with golden feathered wings bursting out of a rainforest canopy toward the viewer, dramatic backlight, space on the left for big text"
+    }
+  },
+  "reel": {
+    "music": "mysterious world ambient, sáo trầm và tiếng gió (YouTube Audio Library: World / Ambient)",
+    "caption": "Rắn bay có thật đấy, chỉ là không có cánh 🐍🌿",
+    "hashtags": [
+      "#amphiptere",
+      "#flyingsnake",
+      "#ranbay",
+      "#thiennhien",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để xem thêm các nhánh rồng phương Tây.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "✅",
+        "on_screen_text": "RẮN NÀY ĐANG BAY",
+        "voiceover": "Con rắn này đang bay thật.",
+        "image_prompt": "a slender patterned snake in mid-air between two rainforest trees, body flattened, sunlight through leaves",
+        "video_prompt": "freeze frame then the snake continues its glide in slow motion"
+      },
+      {
+        "duration_s": 9,
+        "label": "✅",
+        "on_screen_text": "BANH SƯỜN THÀNH CÁNH",
+        "voiceover": "Rắn lượn ở Đông Nam Á phóng mình từ cành cây, banh xương sườn cho thân dẹt ra như một cái cánh, rồi uốn lượn để giữ hướng.",
+        "image_prompt": "close-up of a gliding snake's flattened body and spread ribs in mid-air, rainforest background softly blurred",
+        "video_prompt": "the snake's body undulates side to side as it glides, camera tracks alongside"
+      },
+      {
+        "duration_s": 9,
+        "label": "📜",
+        "on_screen_text": "CHÂU ÂU: THÊM CÁNH",
+        "voiceover": "Còn người châu Âu xưa thì tưởng tượng ra rắn có cánh thật, gọi là amphiptere, nghĩa là hai cánh.",
+        "image_prompt": "a legless winged serpent with iridescent green scales and golden feathered bat-like wings flying over a medieval European forest",
+        "video_prompt": "the winged serpent beats its wings and ripples forward through the mist"
+      },
+      {
+        "duration_s": 9,
+        "label": "✅",
+        "on_screen_text": "HIẾM NHƯ HUY HIỆU POTIER",
+        "voiceover": "Nó hiếm đến mức chỉ vài dòng họ quý tộc Pháp, như họ Potier, đặt amphiptere lên khiên huy hiệu.",
+        "image_prompt": "French noble coat of arms carved in stone with two legless winged serpents on either side of a diagonal band, candle light in a chateau hall",
+        "video_prompt": "slow push-in on the carving, candle light flickers"
+      },
+      {
+        "duration_s": 6,
+        "label": "",
+        "on_screen_text": "RẮN CÓ CÁNH: BẠN TIN?",
+        "voiceover": "Nếu rắn có cánh thật, bạn có dám vào rừng không?",
+        "image_prompt": "a dark rainforest path at dusk, a legless golden-winged green serpent silhouette gliding between the trees ahead",
+        "video_prompt": "the silhouette slips between trees, leaves rustle, camera slowly moves forward"
+      }
+    ]
+  }
+}

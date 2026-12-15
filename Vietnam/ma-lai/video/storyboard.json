@@ -1,0 +1,154 @@
+{
+  "slug": "ma-lai",
+  "title_vi": "Ma lai: khi nỗi sợ ma gây hại người thật",
+  "channel": "Vietnam",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "folk horror spirit: a floating disembodied head with long black hair and faint glowing trail, shown only as shadow and silhouette, never gore",
+  "image_search": [
+    "Central Highlands Vietnam village",
+    "Krasue",
+    "Vietnamese stilt house"
+  ],
+  "stock_terms": [
+    "highland village night",
+    "stilt house",
+    "oil lamp",
+    "jungle night",
+    "medical clinic"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Chưa từng có con ma lai nào gây hại ai. Nhưng niềm tin vào ma lai thì đã khiến người thật phải chịu nạn.",
+      "visual": "Nhà sàn trong đêm, đèn dầu leo lét.",
+      "image_prompt": "traditional stilt house in a highland village at night, single oil lamp glowing, mist",
+      "video_prompt": "lamp flickers, a shadow passes the window"
+    },
+    {
+      "id": 2,
+      "section": "Tín ngưỡng",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Ở một số vùng Tây Nguyên và Tây Bắc, người ta tin ma lai là người sống mà ban đêm cái đầu tách khỏi thân bay đi hại người ốm.",
+      "visual": "Bóng đầu người bay trên mái nhà, chỉ là bóng.",
+      "image_prompt": "silhouette of a floating head with long hair drifting over thatched roofs under a full moon, no gore",
+      "video_prompt": "silhouette drifts across the moon"
+    },
+    {
+      "id": 3,
+      "section": "Họ hàng",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Đông Nam Á có nhiều bóng ma tương tự: Krasue ở Thái Lan, Campuchia, Penanggalan ở Malaysia.",
+      "visual": "Bản đồ Đông Nam Á với các điểm sáng.",
+      "image_prompt": "stylized map of Southeast Asia with glowing points in Vietnam, Thailand, Cambodia and Malaysia",
+      "video_prompt": "points light up one by one"
+    },
+    {
+      "id": 4,
+      "section": "Hậu quả",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Báo chí từng ghi lại những thảm án: người bị nghi là ma lai bị xua đuổi, đánh đập, thậm chí bị sát hại, chỉ vì một lời đồn.",
+      "visual": "Ngôi nhà bỏ hoang ở rìa làng.",
+      "image_prompt": "abandoned stilt house at the edge of a forest village, overgrown, grey morning",
+      "video_prompt": "slow push-in on the empty doorway"
+    },
+    {
+      "id": 5,
+      "section": "Khoa học",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Không có cách nào để một cái đầu người tách ra và sống. Niềm tin thường bùng lên khi có bệnh tật, cái chết bất thường mà làng thiếu y tế để giải thích.",
+      "visual": "Trạm y tế bản sáng đèn.",
+      "image_prompt": "small rural health clinic in a highland village with a nurse caring for a patient, warm light",
+      "video_prompt": "camera pulls back to reveal the village"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Ma lai không có thật. Thứ đáng sợ là khi lời đồn mạnh hơn sự hiểu biết.",
+      "visual": "Bình minh trên bản làng.",
+      "image_prompt": "sunrise over a highland village with morning mist, peaceful",
+      "video_prompt": "sun rises, mist lifts"
+    }
+  ],
+  "youtube": {
+    "title": "Ma lai: khi nỗi sợ ma gây hại người thật #malai",
+    "description": "Tín ngưỡng ma lai, các bóng ma tương tự ở Đông Nam Á, và bài học về mê tín.",
+    "tags": [
+      "ma lai",
+      "tây nguyên",
+      "krasue",
+      "tín ngưỡng dân gian"
+    ],
+    "thumbnail": {
+      "text": "LỜI ĐỒN GIẾT NGƯỜI",
+      "prompt": "silhouette of a floating head over a moonlit highland village, ominous but no gore"
+    }
+  },
+  "reel": {
+    "music": "đàn bầu, trống trầm, nhịp dồn",
+    "caption": "Ma lai không có thật, nhưng nỗi sợ thì có 🌙",
+    "hashtags": [
+      "#malai",
+      "#tâynguyên",
+      "#mêtín",
+      "#kỳbíđấtviệt"
+    ],
+    "cta": "Chia sẻ để nhiều người hiểu hơn.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "ĐẦU BAY LÚC NỬA ĐÊM?",
+        "voiceover": "Một cái đầu bay lúc nửa đêm?",
+        "label": "📜",
+        "image_prompt": "silhouette of a floating head with long hair against a full moon, no gore",
+        "video_prompt": "silhouette drifts"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "MA LAI",
+        "voiceover": "Đó là ma lai, theo tín ngưỡng ở một số vùng Tây Nguyên và Tây Bắc.",
+        "label": "📜",
+        "image_prompt": "highland stilt houses at night under the moon",
+        "video_prompt": "camera pans across the village"
+      },
+      {
+        "duration_s": 10,
+        "on_screen_text": "NẠN NHÂN LÀ NGƯỜI THẬT",
+        "voiceover": "Nhưng nạn nhân thật lại là con người: người bị nghi là ma lai từng bị xua đuổi, thậm chí bị sát hại.",
+        "label": "✅",
+        "image_prompt": "empty abandoned stilt house at dawn, door ajar",
+        "video_prompt": "door creaks slowly"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "VÌ THIẾU Y TẾ",
+        "voiceover": "Niềm tin thường bùng lên khi có bệnh tật mà làng không giải thích được.",
+        "label": "✅",
+        "image_prompt": "health worker arriving in a highland village with a medical bag",
+        "video_prompt": "worker walks toward camera"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "ĐỪNG ĐỂ LỜI ĐỒN THẮNG",
+        "voiceover": "Đừng để lời đồn mạnh hơn sự hiểu biết.",
+        "label": "",
+        "image_prompt": "sunrise over a peaceful highland village",
+        "video_prompt": "mist lifts"
+      }
+    ]
+  }
+}

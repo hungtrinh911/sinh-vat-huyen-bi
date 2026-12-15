@@ -1,0 +1,156 @@
+{
+  "slug": "bo-lao",
+  "title_vi": "Bồ Lao: con rồng hét trên quả chuông",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Pulao: small coiled wingless Chinese dragon with arched back, head raised high, mouth wide open as if roaring, holding a pearl, bronze-green patina scales that come alive, forming the hanging loop on top of a large temple bell",
+  "image_search": [
+    "Pulao",
+    "Chinese temple bell dragon",
+    "Yongle bell"
+  ],
+  "stock_terms": [
+    "temple bell",
+    "bronze bell",
+    "whale",
+    "buddhist temple",
+    "ocean waves"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Theo truyền thuyết, mỗi tiếng chuông chùa là tiếng hét của một con rồng nhỏ đang bị cá voi đánh.",
+      "visual": "Chuông chùa rung, con rồng nhỏ trên đỉnh há miệng.",
+      "image_prompt": "large bronze temple bell ringing in a misty mountain temple, a small coiled wingless dragon on top with its mouth wide open",
+      "video_prompt": "the bell swings, sound waves ripple like ink"
+    },
+    {
+      "id": 2,
+      "section": "Bồ Lao",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Con rồng ấy tên là Bồ Lao. Sách thời Minh tả nó như rồng mà nhỏ, tính thích gầm thét, nên được treo trên chuông.",
+      "visual": "Cận cảnh quai chuông hình rồng cuộn.",
+      "image_prompt": "close-up of a bronze bell loop shaped like a small coiled dragon with arched back and raised head, green patina",
+      "video_prompt": "slow orbit around the dragon loop"
+    },
+    {
+      "id": 3,
+      "section": "Sợ cá kình",
+      "duration_s": 14,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Lời chú đời Đường kể: ngoài biển có cá kình, bên bờ có Bồ Lao. Bồ Lao sợ cá kình, hễ bị đánh là kêu thật to.",
+      "visual": "Cá voi khổng lồ trồi lên, rồng nhỏ trên bờ đá hét lên.",
+      "image_prompt": "giant whale breaching from stormy sea waves, a small wingless dragon on a rocky shore recoiling and crying out, ink wash style",
+      "video_prompt": "the whale's tail slaps the water, spray flies, the dragon roars"
+    },
+    {
+      "id": 4,
+      "section": "Chày hình cá kình",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Vì thế, muốn chuông kêu to thì đúc Bồ Lao ở trên, còn vật đánh chuông thì làm hình cá kình.",
+      "visual": "Chày gỗ hình cá voi đánh vào chuông.",
+      "image_prompt": "a wooden striking log carved like a whale swinging toward a temple bell with a dragon loop, monk pulling the rope",
+      "video_prompt": "the log strikes the bell, the dragon on top seems to shout"
+    },
+    {
+      "id": 5,
+      "section": "Chuông có trước",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Thực ra, quai chuông hình thú đã có trên chuông đồng khoảng hai nghìn rưỡi năm trước. Ở Việt Nam, chuông thời Trần cũng có quai là hai đầu bồ lao đấu lưng.",
+      "visual": "Chuông đồng cổ trong tủ kính, rồi chuông chùa Việt.",
+      "image_prompt": "ancient Chinese bronze bell from the Spring and Autumn period in a museum case, suspension loop made of two beasts, soft spotlight",
+      "video_prompt": "slow push in on the loop"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Lần tới nghe tiếng chuông chùa, bạn nhìn lên đỉnh chuông nhé: con rồng nhỏ vẫn đang há miệng ở đó.",
+      "visual": "Chuông chùa lúc bình minh, rồng nhỏ trên đỉnh.",
+      "image_prompt": "temple bell at dawn in a Vietnamese-Chinese style pagoda, small dragon loop on top catching the first sunlight",
+      "video_prompt": "light rises over the bell, birds fly"
+    }
+  ],
+  "youtube": {
+    "title": "Bồ Lao: con rồng hét trên mọi quả chuông chùa #longsinhcuutu #bồlao",
+    "description": "Bồ Lao (蒲牢), con rồng nhỏ làm quai chuông; truyện sợ cá kình đời Đường; quai chuông bồ lao thời Trần ở Việt Nam.",
+    "tags": [
+      "bồ lao",
+      "pulao",
+      "chuông chùa",
+      "long sinh cửu tử",
+      "cá kình"
+    ],
+    "thumbnail": {
+      "text": "RỒNG SỢ CÁ VOI",
+      "prompt": "small wingless dragon on top of a temple bell roaring at a giant whale rising from the sea behind"
+    }
+  },
+  "reel": {
+    "music": "một tiếng chuông lớn mở đầu, tiếng sóng biển và trống trầm, kết bằng tiếng chuông ngân dài",
+    "caption": "Rồng mà lại sợ cá voi? Đó là lý do chuông chùa có rồng ở trên và chày ở dưới.",
+    "hashtags": [
+      "#bồlao",
+      "#chuôngchùa",
+      "#longsinhcuutu",
+      "#thầnthoạitrunghoa",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Lần tới đi chùa, bạn chụp quai chuông gửi cho kênh nhé. Theo dõi Sơn Hải Kỳ Thú.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "RỒNG SỢ CÁ VOI?",
+        "voiceover": "Có một con rồng sợ cá voi.",
+        "label": "📜",
+        "image_prompt": "small wingless dragon cowering on a rock as a giant whale rises from the waves above it, dramatic ink wash",
+        "video_prompt": "fast push in as the whale looms"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "BỊ ĐÁNH LÀ HÉT",
+        "voiceover": "Lời chú đời Đường kể Bồ Lao sợ cá kình, hễ bị cá kình đánh là kêu thật to.",
+        "label": "📜",
+        "image_prompt": "whale tail striking the sea next to a small dragon on the shore, the dragon roaring with sound waves drawn in ink",
+        "video_prompt": "water splashes, ink sound rings expand"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "NÊN NÓ Ở TRÊN CHUÔNG",
+        "voiceover": "Nên người ta đúc Bồ Lao lên đỉnh chuông, và làm chày đánh chuông hình cá kình.",
+        "label": "📜",
+        "image_prompt": "temple bell with a coiled dragon loop on top and a whale-shaped wooden striker swinging toward it",
+        "video_prompt": "the striker hits, the bell vibrates"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "CÓ CẢ Ở VIỆT NAM",
+        "voiceover": "Ở Việt Nam, chuông đồng thời Trần cũng có quai là hai đầu bồ lao đấu lưng vào nhau.",
+        "label": "✅",
+        "image_prompt": "ancient Vietnamese bronze pagoda bell with a handle of two dragon heads back to back, temple interior, incense haze",
+        "video_prompt": "slow tilt up to the handle"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "NHÌN LÊN ĐỈNH CHUÔNG",
+        "voiceover": "Lần tới đi chùa, bạn nhìn lên đỉnh chuông nhé.",
+        "label": "",
+        "image_prompt": "looking up at a temple bell from below, the small dragon loop silhouetted against morning light",
+        "video_prompt": "the bell rings softly, dust in the light"
+      }
+    ]
+  }
+}

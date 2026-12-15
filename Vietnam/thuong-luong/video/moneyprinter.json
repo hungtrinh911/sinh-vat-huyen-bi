@@ -1,0 +1,16 @@
+{
+  "video_subject": "Thuồng luồng: vì sao người Việt cổ xăm mình?",
+  "video_script": "Hàng nghìn năm trước, người Lạc Việt vẽ lên da mình hình thủy quái. Họ đang trốn ai? Theo dân gian, thuồng luồng là thủy quái hình rắn khổng lồ, ẩn ở vực sâu, khúc sông xoáy, hay lật thuyền và kéo người xuống nước. Truyền thuyết kể người Việt cổ xăm mình hình thủy quái để thuồng luồng tưởng là đồng loại mà không hại. Tục xăm mình của người Lạc Việt được nhắc trong các thư tịch cổ. Truyền thuyết còn kể Lạc Long Quân diệt Ngư Tinh, yêu quái dưới biển, để bảo vệ dân lành. Thuồng luồng không có thật. Nhưng Việt Nam từng có cá sấu nước ngọt và cá sấu nước mặn, cùng trăn và rắn nước lớn. Đó có thể là gốc gác của thủy quái. Có lẽ thuồng luồng là ký ức của tổ tiên về những hiểm họa thật dưới dòng sông.",
+  "video_terms": [
+    "red river vietnam",
+    "river whirlpool",
+    "crocodile",
+    "bronze drum",
+    "traditional tattoo"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-HoaiMyNeural-Female",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

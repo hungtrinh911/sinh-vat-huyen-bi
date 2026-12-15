@@ -1,0 +1,155 @@
+{
+  "slug": "nguoi-rung",
+  "title_vi": "Người rừng Việt Nam: Bigfoot trên dãy Ngọc Linh?",
+  "channel": "Vietnam",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "reddish-brown haired humanoid about 1.6 meters tall, walking upright, long arms, in dense Central Highlands rainforest of Vietnam",
+  "image_search": [
+    "Ngoc Linh mountain",
+    "Rhesus macaque Vietnam",
+    "Central Highlands Vietnam forest"
+  ],
+  "stock_terms": [
+    "vietnam jungle",
+    "central highlands",
+    "macaque monkey",
+    "misty mountain forest",
+    "footprint mud"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Năm 1970, một đoàn khảo sát được cho là mang về từ núi Ngọc Linh những khuôn thạch cao in dấu chân lạ.",
+      "visual": "Khuôn thạch cao dấu chân trong rừng.",
+      "image_prompt": "plaster cast of a large humanlike footprint on a moss-covered rock in a Vietnamese rainforest, 1970",
+      "video_prompt": "camera pushes in on the cast, fog drifting"
+    },
+    {
+      "id": 2,
+      "section": "Lời kể",
+      "duration_s": 12,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Người dân Tây Nguyên kể về người rừng: đi hai chân, lông nâu đỏ, sống tách biệt trong rừng sâu, tránh mặt con người.",
+      "visual": "Bóng người lông đỏ sau tán lá.",
+      "image_prompt": "reddish-brown hairy humanoid half hidden behind giant ferns in a misty Central Highlands forest",
+      "video_prompt": "figure turns away into the forest"
+    },
+    {
+      "id": 3,
+      "section": "Rock ape",
+      "duration_s": 13,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Trong chiến tranh, lính Mỹ ở Sơn Trà, Đà Nẵng, kể bị một loài khỉ lớn ném đá. Họ gọi nó là rock ape.",
+      "visual": "Lô cốt trên núi, đá bay từ rừng.",
+      "image_prompt": "1960s military outpost on a jungle mountain near the sea, stones flying from the treeline",
+      "video_prompt": "stones clatter, soldiers duck"
+    },
+    {
+      "id": 4,
+      "section": "Truy tìm",
+      "duration_s": 13,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Có tài liệu kể năm 1974 một đoàn do Đại tướng Hoàng Minh Thảo chỉ đạo đã vào rừng tìm kiếm, nhưng không thu được gì.",
+      "visual": "Đoàn người mang balo xuyên rừng.",
+      "image_prompt": "1970s Vietnamese expedition team with backpacks crossing a jungle stream",
+      "video_prompt": "team wades across, rain begins"
+    },
+    {
+      "id": 5,
+      "section": "Khoa học",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Chưa từng có xương, mẫu DNA hay ảnh xác thực. Khuôn dấu chân chỉ hơi lớn hơn chân người. Vụ ném đá có thể do khỉ vàng, còn rừng tối dễ khiến ta nhìn nhầm gấu hay voọc.",
+      "visual": "Khỉ vàng ngồi trên đá.",
+      "image_prompt": "rhesus macaque sitting on a rock holding a stone in a Vietnamese forest",
+      "video_prompt": "macaque throws the stone and runs"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Người rừng có thể không có thật. Nhưng những cánh rừng Ngọc Linh vẫn còn rất nhiều điều chưa được khám phá.",
+      "visual": "Toàn cảnh núi Ngọc Linh mây phủ.",
+      "image_prompt": "aerial view of cloud-covered Ngoc Linh mountains at sunrise",
+      "video_prompt": "slow aerial glide"
+    }
+  ],
+  "youtube": {
+    "title": "Người rừng Việt Nam: Bigfoot có thật trên dãy Ngọc Linh? #ngườirừng",
+    "description": "Lời kể về người rừng ở Tây Nguyên, rock ape thời chiến và góc nhìn khoa học.",
+    "tags": [
+      "người rừng",
+      "batutut",
+      "ngọc linh",
+      "bigfoot việt nam",
+      "cryptid"
+    ],
+    "thumbnail": {
+      "text": "BIGFOOT VIỆT NAM?",
+      "prompt": "reddish hairy figure in misty Vietnamese mountain jungle beside a plaster footprint"
+    }
+  },
+  "reel": {
+    "music": "đàn bầu, trống trầm, nhịp dồn",
+    "caption": "Bigfoot ở Việt Nam? 👣",
+    "hashtags": [
+      "#ngườirừng",
+      "#bigfoot",
+      "#tâynguyên",
+      "#kỳbíđấtviệt"
+    ],
+    "cta": "Bạn tin có người rừng không? Bình luận nhé.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "BIGFOOT Ở VIỆT NAM?",
+        "voiceover": "Việt Nam cũng có Bigfoot của riêng mình.",
+        "label": "❓",
+        "image_prompt": "giant hairy figure silhouette in a Vietnamese jungle at dusk",
+        "video_prompt": "figure steps out of the fog"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "KHUÔN DẤU CHÂN 1970",
+        "voiceover": "Năm 1970, một đoàn khảo sát được cho là lấy được khuôn dấu chân lạ ở núi Ngọc Linh.",
+        "label": "❓",
+        "image_prompt": "plaster footprint cast held by hands in a forest",
+        "video_prompt": "hands turn the cast"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "28 CM",
+        "voiceover": "Nhưng khuôn dài khoảng 28 phân, chỉ hơi lớn hơn chân một người đàn ông.",
+        "label": "✅",
+        "image_prompt": "plaster footprint beside a human foot for scale",
+        "video_prompt": "camera compares the two"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "KẺ NÉM ĐÁ",
+        "voiceover": "Còn rock ape ném đá lính Mỹ ở Sơn Trà? Rất có thể là khỉ vàng.",
+        "label": "❓",
+        "image_prompt": "macaque on a rock throwing a pebble, jungle mountain",
+        "video_prompt": "pebble flies toward camera"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "BẠN TIN KHÔNG?",
+        "voiceover": "Không xương, không DNA, chỉ có lời kể. Bạn tin không?",
+        "label": "",
+        "image_prompt": "misty Ngoc Linh peak at dawn",
+        "video_prompt": "clouds roll"
+      }
+    ]
+  }
+}

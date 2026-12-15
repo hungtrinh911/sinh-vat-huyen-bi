@@ -1,0 +1,158 @@
+{
+  "slug": "wyvern",
+  "title_vi": "Wyvern: con rồng chỉ có hai chân",
+  "channel": "World",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "two-legged wyvern with large bat-like leathery wings that double as forelimbs, two powerful clawed hind legs, long slender neck, long tail ending in a barbed arrow tip, dark emerald-green scales with a pale belly, amber eyes, no fire",
+  "image_search": [
+    "Wyvern heraldry",
+    "Wyvern coat of arms",
+    "Vinycomb wyvern"
+  ],
+  "stock_terms": [
+    "coat of arms",
+    "medieval castle",
+    "old parchment",
+    "steam train",
+    "storm clouds"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 9,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Ở nước Anh, con rồng này sẽ không được gọi là rồng. Vì nó chỉ có hai chân. Người ta gọi nó là wyvern.",
+      "visual": "Wyvern đáp xuống tường thành, hai chân sau bám đá, cánh xếp lại.",
+      "image_prompt": "a two-legged emerald-green wyvern with bat-like wings as forelimbs landing on a medieval castle wall, barbed tail curling, misty dawn",
+      "video_prompt": "the wyvern lands heavily, wings fold, stone dust rises, camera slowly circles"
+    },
+    {
+      "id": 2,
+      "section": "Tên gọi",
+      "duration_s": 11,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Chữ wyvern đi từ tiếng Pháp cổ wivre, gốc Latin vipera, nghĩa là rắn độc. Tức là về gốc, wyvern là một con rắn biết bay.",
+      "visual": "Rắn lục cuộn trên trang sách cổ, chữ VIPERA nét mực.",
+      "image_prompt": "a viper coiled on an open medieval manuscript page, ink illustrations of winged serpents in the margins, candle light",
+      "video_prompt": "the viper's shadow stretches across the page and sprouts the outline of wings"
+    },
+    {
+      "id": 3,
+      "section": "Huy hiệu",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "archive",
+      "voiceover": "Năm 1312, chữ wyver đã xuất hiện trong một cuộn huy hiệu Anh. Đến thế kỷ 16, sách huy hiệu Anh chốt luật: rồng có bốn chân, wyvern có hai. Ở Đức hay Pháp, luật này gần như không có.",
+      "visual": "Tranh huy hiệu wyvern (public domain, Wikimedia Commons), cuộn giấy da.",
+      "image_prompt": "medieval heraldic roll of arms on parchment with several shields, one bearing a green two-legged wyvern, gold leaf and faded paint",
+      "video_prompt": "the roll slowly unrolls, camera tracks along the shields and stops on the wyvern"
+    },
+    {
+      "id": 4,
+      "section": "Truyền thuyết",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Theo truyền thuyết thành Terni ở Ý, một con wyvern tên Thyrus từng vây hãm thành phố cho đến khi một hiệp sĩ trẻ hạ được nó. Từ đó con vật nằm luôn trên huy hiệu thành phố.",
+      "visual": "Hiệp sĩ đối mặt wyvern trước cổng thành Ý thời Trung cổ.",
+      "image_prompt": "a young medieval Italian knight with a lance facing an emerald-green two-legged wyvern before the gates of a hill town, dramatic overcast sky",
+      "video_prompt": "the wyvern rears up and spreads its wings, the knight raises his shield, banners whip in the wind"
+    },
+    {
+      "id": 5,
+      "section": "Bằng chứng giả",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Năm 1845, công ty đường sắt Midland lấy wyvern làm biểu tượng và nói nó là cờ của vương quốc Mercia cổ. Năm 1897, chính tạp chí Railway Magazine nhận xét điều đó không có cơ sở.",
+      "visual": "Đầu máy hơi nước thế kỷ 19, huy hiệu wyvern trên thân tàu.",
+      "image_prompt": "19th-century steam locomotive in a Victorian station, a painted crest with a silver wyvern on its side, steam and soft gas lamp light",
+      "video_prompt": "steam billows, the locomotive slowly moves past, camera holds on the wyvern crest"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Wyvern có lẽ chưa từng là một loài riêng trong thần thoại. Nó sinh ra từ cây bút của thợ vẽ huy hiệu. Bạn thấy rồng hai chân hay bốn chân ngầu hơn?",
+      "visual": "Wyvern cất cánh khỏi tấm khiên, bay vào mây.",
+      "image_prompt": "an emerald-green wyvern breaking free from a painted shield and flying into storm clouds, heraldic gold fragments falling",
+      "video_prompt": "the wyvern bursts from the shield, wings beat, it rises into the clouds"
+    }
+  ],
+  "youtube": {
+    "title": "Wyvern: vì sao con rồng này chỉ có hai chân? #wyvern #rong",
+    "description": "Wyvern là rồng hai chân của huy hiệu học Anh. Từ chữ Latin vipera, cuộn huy hiệu năm 1312, truyền thuyết Thyrus thành Terni đến lời tuyên bố sai của một công ty đường sắt.",
+    "tags": [
+      "wyvern",
+      "rồng hai chân",
+      "huy hiệu",
+      "heraldry",
+      "rồng châu âu",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "RỒNG 2 CHÂN?",
+      "prompt": "emerald-green two-legged wyvern perched on a shield with wings spread, barbed tail, stormy sky, strong rim light, space on the left for big text"
+    }
+  },
+  "reel": {
+    "music": "dark medieval drums, nhịp nhanh, dừng đột ngột ở shot cuối (YouTube Audio Library: Cinematic)",
+    "caption": "Công ty đường sắt nói con wyvern là cờ của vương quốc cổ. 52 năm sau: không có cơ sở 🚂🐉",
+    "hashtags": [
+      "#wyvern",
+      "#rong",
+      "#heraldry",
+      "#lichsu",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để biết thêm về các nhánh rồng phương Tây.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "✅",
+        "on_screen_text": "TÀU HỎA CÓ RỒNG?",
+        "voiceover": "Vì sao đoàn tàu này có con rồng?",
+        "image_prompt": "close-up of a silver wyvern crest painted on the side of a Victorian steam locomotive, steam swirling",
+        "video_prompt": "steam clears to reveal the crest, a whistle blast shakes the frame"
+      },
+      {
+        "duration_s": 9,
+        "label": "✅",
+        "on_screen_text": "MIDLAND RAILWAY 1845",
+        "voiceover": "Năm 1845, công ty đường sắt Midland ở Anh chọn con wyvern làm biểu tượng, và tuyên bố nó là cờ của vương quốc Mercia cổ.",
+        "image_prompt": "Victorian railway station with a steam locomotive bearing a wyvern crest, crowds in 1840s clothing, gas lamps",
+        "video_prompt": "train pulls slowly into the station, passengers turn to look, camera pans to the crest"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "1897: KHÔNG CÓ CƠ SỞ",
+        "voiceover": "Năm 1897, tạp chí Railway Magazine nhận xét: không có cơ sở nào cho thấy wyvern gắn với Mercia.",
+        "image_prompt": "an 1890s magazine page on a wooden desk with a small engraving of a wyvern, a magnifying glass and a pocket watch",
+        "video_prompt": "the magnifying glass slides over the engraving, page edge flutters"
+      },
+      {
+        "duration_s": 10,
+        "label": "✅",
+        "on_screen_text": "GỐC THẬT: LEICESTER",
+        "voiceover": "Wyvern thật ra gắn với Leicester, từ thời Bá tước Thomas xứ Lancaster đầu thế kỷ 14, người dùng nó làm huy hiệu riêng.",
+        "image_prompt": "medieval English earl in a surcoat holding a shield with a silver wyvern, Gothic hall, torch light",
+        "video_prompt": "the earl turns the shield toward the camera, torch light ripples on the silver wyvern"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "2 CHÂN = WYVERN",
+        "voiceover": "Và luật của huy hiệu Anh rất đơn giản: bốn chân là rồng, hai chân là wyvern. Bạn đã đếm đúng chưa?",
+        "image_prompt": "a two-legged emerald-green wyvern with bat-like wings as forelimbs perched on castle battlements, barbed tail, sunset",
+        "video_prompt": "the wyvern spreads its wings and screeches silently, camera pushes in on its two clawed feet"
+      }
+    ]
+  }
+}

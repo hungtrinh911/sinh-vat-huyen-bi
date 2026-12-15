@@ -1,0 +1,156 @@
+{
+  "slug": "be-ngan",
+  "title_vi": "Bệ Ngạn: con của rồng canh cửa nhà ngục",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Bi'an: tiger-like dragon son with a broad fierce tiger face, small dragon horns and flowing whiskers, striped body with faint dragon scales on the back, powerful paws, stern judging eyes, carved bronze-and-stone look when on a gate, no wings",
+  "image_search": [
+    "Bi'an mythology",
+    "Pingyao county government office",
+    "Chinese yamen gate"
+  ],
+  "stock_terms": [
+    "prison gate",
+    "ancient courthouse",
+    "tiger statue",
+    "old wooden door",
+    "chinese ancient town"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Có một con của rồng không canh cung điện, cũng không canh kho báu. Nó canh cửa nhà ngục.",
+      "visual": "Đầu hổ tạc trên cửa gỗ tối.",
+      "image_prompt": "a fierce tiger-faced dragon head carved above a heavy dark wooden prison door, torchlight, ancient Chinese yamen",
+      "video_prompt": "torch flickers, the carved eyes seem to follow the camera"
+    },
+    {
+      "id": 2,
+      "section": "Tên gọi",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Tên nó là Bệ Ngạn. Dương Thận thời Minh chép: hình giống hổ, có uy lực, nên đặt ở cửa ngục. Lý Đông Dương nói nó cả đời thích kiện tụng.",
+      "visual": "Chữ 狴犴 hiện trên giấy, bóng hổ sau lưng.",
+      "image_prompt": "Chinese calligraphy on rice paper with the faint ink shadow of a tiger-like dragon behind it",
+      "video_prompt": "ink bleeds and forms the tiger silhouette"
+    },
+    {
+      "id": 3,
+      "section": "Bí mật cái tên",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nhưng hai chữ ấy có trước con thú rất lâu. Sách Khổng Tử gia ngữ kể Khổng Tử giam hai cha con kiện nhau vào cùng một chữ bệ, tức là cùng một nhà ngục.",
+      "visual": "Khổng Tử trên công đường, hai cha con quỳ.",
+      "image_prompt": "Confucius as a magistrate in a simple ancient hall, an old father and his son kneeling apart, calm solemn mood",
+      "video_prompt": "slow push in on Confucius, dust floats in light beams"
+    },
+    {
+      "id": 4,
+      "section": "Dị bản",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Ngay thời Minh đã có ba cách nói. Lý Đông Dương thấy đầu sư tử, Dương Thận thấy hổ, còn Lục Dung gọi con thú ở cửa ngục là Hiến Chương, thích giam giữ.",
+      "visual": "Ba cuộn sách, ba con thú khác nhau.",
+      "image_prompt": "three open Ming dynasty books side by side, each with an ink drawing of a different guardian beast: a lion head, a tiger, a horned beast",
+      "video_prompt": "pages turn one after another"
+    },
+    {
+      "id": 5,
+      "section": "Dấu vết",
+      "duration_s": 13,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Ở các huyện nha cổ như Bình Dao, Sơn Tây, người ta giới thiệu hình Bệ Ngạn ở lối vào ngục. Chi tiết này mới thấy trong lời kể du lịch, bạn nên tự kiểm tra khi đến.",
+      "visual": "Sân huyện nha cổ, lối vào ngục thấp.",
+      "image_prompt": "courtyard of an ancient Chinese county government office with grey brick walls, a low prison entrance with a tiger-faced carving",
+      "video_prompt": "slow walk-in shot toward the low entrance"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Một chữ nghĩa là nhà tù, qua nhiều thế kỷ, thành con của rồng. Nếu được chọn, bạn muốn Bệ Ngạn canh cửa nhà mình không?",
+      "visual": "Bệ Ngạn ngồi trên mây, mắt nghiêm.",
+      "image_prompt": "a tiger-like dragon son with small horns sitting on a cloud above a misty ancient city, stern but just expression",
+      "video_prompt": "clouds drift, its whiskers move in the wind"
+    }
+  ],
+  "youtube": {
+    "title": "Bệ Ngạn: con của rồng canh nhà ngục #longsinhcuutu #thầnthú",
+    "description": "Bệ Ngạn (狴犴), con giống hổ trong chín con của rồng thời Minh, và chuyện cái tên vốn có nghĩa là nhà ngục.",
+    "tags": [
+      "bệ ngạn",
+      "long sinh cửu tử",
+      "chín con của rồng",
+      "thần thú",
+      "khổng tử"
+    ],
+    "thumbnail": {
+      "text": "CANH NHÀ NGỤC",
+      "prompt": "a fierce tiger-faced dragon son carved above a prison gate, glowing eyes, dark dramatic light"
+    }
+  },
+  "reel": {
+    "music": "trống nha môn gõ chậm, tiếng xích sắt nhẹ, guzheng trầm",
+    "caption": "Bệ Ngạn không sinh ra từ trứng rồng, mà từ một chữ có nghĩa là nhà tù.",
+    "hashtags": [
+      "#bệngạn",
+      "#longsinhcuutu",
+      "#khổngtử",
+      "#thầnthú",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để gặp đủ chín con của rồng.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "TÊN NÀY NGHĨA LÀ TÙ",
+        "voiceover": "Tên của con rồng này có nghĩa là nhà tù.",
+        "label": "✅",
+        "image_prompt": "the characters of an ancient name carved in stone above a dark prison door, a tiger-like dragon face emerging from the shadows",
+        "video_prompt": "quick zoom from the characters to the glowing eyes"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "KHỔNG TỬ XỬ ÁN",
+        "voiceover": "Sách Khổng Tử gia ngữ kể Khổng Tử giam hai cha con kiện nhau vào cùng một bệ. Bệ ở đây là nhà ngục.",
+        "label": "✅",
+        "image_prompt": "Confucius as a magistrate in a simple hall, a father and son kneeling, a wooden cell door behind",
+        "video_prompt": "Confucius raises a hand, the cell door slowly closes"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "HỔ HAY SƯ TỬ?",
+        "voiceover": "Đến thời Minh, chữ ấy thành con thú canh ngục. Lý Đông Dương thấy đầu sư tử, Dương Thận nói giống hổ.",
+        "label": "✅",
+        "image_prompt": "split image: a stone lion head and a tiger-faced dragon head, both carved on old wooden gates",
+        "video_prompt": "the two halves slide and merge into one tiger-like dragon face"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "THÍCH KIỆN TỤNG",
+        "voiceover": "Sách chép nó cả đời thích kiện tụng. Dân gian hiện đại thêm rằng nó ghét kẻ gian và giữ công bằng.",
+        "label": "📜",
+        "image_prompt": "a tiger-like dragon son with small horns and whiskers perched above a magistrate's bench in an ancient courtroom",
+        "video_prompt": "it narrows its eyes as the gavel block strikes"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "BẠN CÓ DÁM NHÌN?",
+        "voiceover": "Lần tới đi qua một cửa nha môn cổ, bạn thử nhìn lên xem.",
+        "label": "",
+        "image_prompt": "looking up at a weathered tiger-faced carving above an old gate, dramatic sky",
+        "video_prompt": "slow tilt up, clouds race behind"
+      }
+    ]
+  }
+}

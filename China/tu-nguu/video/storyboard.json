@@ -1,0 +1,155 @@
+{
+  "slug": "tu-nguu",
+  "title_vi": "Tù Ngưu: con rồng mê âm nhạc",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Qiuniu: small gentle wingless yellow Chinese dragon, slender scaly body, soft whiskers, short antler-like horns, calm half-closed eyes, often curled around the carved head of a two-string huqin fiddle, musical notes drawn as ink swirls",
+  "image_search": [
+    "Nine sons of the dragon",
+    "Huqin dragon head",
+    "Sanxian dragon head"
+  ],
+  "stock_terms": [
+    "erhu",
+    "chinese musician",
+    "traditional instrument",
+    "ming dynasty painting",
+    "temple music"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Trong chín con của rồng, có một con không thích đánh nhau. Nó chỉ thích nghe đàn.",
+      "visual": "Rồng vàng nhỏ cuộn quanh đầu cây đàn hồ, nhắm mắt nghe nhạc.",
+      "image_prompt": "small gentle wingless yellow Chinese dragon curled around the carved head of a huqin fiddle, eyes half closed, listening",
+      "video_prompt": "the bow moves across the strings, the dragon sways softly"
+    },
+    {
+      "id": 2,
+      "section": "Tên gọi",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Tên nó là Tù Ngưu, nghĩa đen là con trâu bị giam. Vì sao một con rồng mê nhạc lại mang tên ấy, đến nay vẫn chưa rõ.",
+      "visual": "Hai chữ Hán 囚牛 viết bằng bút lông, mực loang thành hình rồng.",
+      "image_prompt": "two large Chinese calligraphy characters brushed on rice paper, ink spreading into the shape of a small gentle dragon",
+      "video_prompt": "ink bleeds and forms the dragon silhouette"
+    },
+    {
+      "id": 3,
+      "section": "Lý Đông Dương",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Tù Ngưu đứng đầu danh sách chín con của Lý Đông Dương, một đại thần nhà Minh. Nhưng danh sách phổ biến của Dương Thận lại không có nó.",
+      "visual": "Quan văn nhà Minh viết danh sách, một cuộn khác bên cạnh thiếu tên Tù Ngưu.",
+      "image_prompt": "Ming dynasty scholar-official writing a list on a scroll by lamplight, a small yellow dragon peeking at the first line",
+      "video_prompt": "brush writes, the dragon nods happily"
+    },
+    {
+      "id": 4,
+      "section": "Đầu cây đàn",
+      "duration_s": 14,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Tương truyền con thú chạm trên đầu cần đàn hồ cầm chính là hình bóng của Tù Ngưu, ngồi đó để được nghe nhạc mãi mãi.",
+      "visual": "Cận cảnh đầu cần đàn chạm hình rồng.",
+      "image_prompt": "close-up of a carved wooden dragon head on the neck of a traditional Chinese string instrument, warm lamplight, musician's hand",
+      "video_prompt": "slow orbit around the carved head as the string vibrates"
+    },
+    {
+      "id": 5,
+      "section": "Đồ vật trước, truyện sau",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Thật ra, đàn chạm đầu thú đã có từ trước. Tù Ngưu chỉ xuất hiện trong sách thời Minh, như một cái tên đặt cho phần trang trí ấy.",
+      "visual": "Xưởng làm đàn xưa, nghệ nhân đục đầu cần đàn.",
+      "image_prompt": "old Chinese instrument workshop, craftsman carving a dragon head on a fiddle neck, wood shavings, sunbeams",
+      "video_prompt": "chisel strikes, dust floats in the light"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Rồng sinh chín con, mỗi con một tính. Nếu là con của rồng, bạn sẽ chọn làm Tù Ngưu hay một người anh em hung dữ hơn?",
+      "visual": "Tù Ngưu ngồi trên đầu đàn giữa sương núi.",
+      "image_prompt": "small yellow dragon sitting on top of a huqin fiddle on a misty mountain cliff at dawn, music notes as ink swirls",
+      "video_prompt": "ink notes drift into the mist"
+    }
+  ],
+  "youtube": {
+    "title": "Tù Ngưu: con rồng không thích đánh nhau #longsinhcuutu #tùngưu",
+    "description": "Tù Ngưu (囚牛), con đầu trong danh sách chín con của rồng theo Lý Đông Dương, mê âm nhạc, được chạm trên đầu đàn.",
+    "tags": [
+      "tù ngưu",
+      "qiuniu",
+      "long sinh cửu tử",
+      "chín con của rồng"
+    ],
+    "thumbnail": {
+      "text": "RỒNG MÊ ĐÀN",
+      "prompt": "gentle yellow wingless Chinese dragon wrapped around a huqin fiddle, glowing music notes"
+    }
+  },
+  "reel": {
+    "music": "đàn nhị độc tấu, mở bằng một nốt kéo dài, vào nhịp nhẹ ở shot 2",
+    "caption": "Con rồng hiền nhất trong chín con của rồng: không đánh nhau, chỉ nghe đàn. Bạn biết tên nó chưa?",
+    "hashtags": [
+      "#tùngưu",
+      "#longsinhcuutu",
+      "#đànnhị",
+      "#thầnthoạitrunghoa",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để gặp tám người anh em còn lại của Tù Ngưu.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "RỒNG KHÔNG ĐÁNH NHAU?",
+        "voiceover": "Có một con rồng không thích đánh nhau.",
+        "label": "📜",
+        "image_prompt": "small yellow wingless Chinese dragon covering its ears while larger fierce dragons fight in the background clouds, it holds a tiny fiddle",
+        "video_prompt": "quick push in on the small dragon's calm face"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "NÓ CHỈ MÊ NHẠC",
+        "voiceover": "Nó tên là Tù Ngưu, theo Lý Đông Dương là con đầu trong chín con của rồng, chỉ thích âm nhạc.",
+        "label": "✅",
+        "image_prompt": "the small yellow dragon curled on a musician's lap listening to a huqin fiddle in a Ming courtyard",
+        "video_prompt": "the bow moves, petals fall"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "NHÌN ĐẦU CÂY ĐÀN",
+        "voiceover": "Lần tới thấy cây đàn có đầu cần chạm hình rồng, người ta bảo đó chính là Tù Ngưu ngồi nghe nhạc.",
+        "label": "📜",
+        "image_prompt": "carved dragon head at the top of a traditional Chinese fiddle neck, slowly coming alive with soft glowing eyes",
+        "video_prompt": "the carved head blinks and smiles"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "TÊN LẠ: TRÂU BỊ GIAM",
+        "voiceover": "Kỳ lạ là cái tên Tù Ngưu nghĩa đen là con trâu bị giam, và chưa ai giải thích được vì sao.",
+        "label": "❓",
+        "image_prompt": "Chinese calligraphy of two characters on rice paper with a small confused yellow dragon scratching its head beside them",
+        "video_prompt": "a question mark of ink forms above the dragon"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "BẠN SẼ CHỌN CON NÀO?",
+        "voiceover": "Nếu là con của rồng, bạn chọn làm Tù Ngưu hay một con hung dữ hơn?",
+        "label": "",
+        "image_prompt": "small yellow dragon playing a fiddle alone on a cliff above a sea of clouds at sunset",
+        "video_prompt": "camera pulls back into the clouds"
+      }
+    ]
+  }
+}

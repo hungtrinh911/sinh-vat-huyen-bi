@@ -1,0 +1,16 @@
+{
+  "video_subject": "Ma lai: khi nỗi sợ ma gây hại người thật",
+  "video_script": "Chưa từng có con ma lai nào gây hại ai. Nhưng niềm tin vào ma lai thì đã khiến người thật phải chịu nạn. Ở một số vùng Tây Nguyên và Tây Bắc, người ta tin ma lai là người sống mà ban đêm cái đầu tách khỏi thân bay đi hại người ốm. Đông Nam Á có nhiều bóng ma tương tự: Krasue ở Thái Lan, Campuchia, Penanggalan ở Malaysia. Báo chí từng ghi lại những thảm án: người bị nghi là ma lai bị xua đuổi, đánh đập, thậm chí bị sát hại, chỉ vì một lời đồn. Không có cách nào để một cái đầu người tách ra và sống. Niềm tin thường bùng lên khi có bệnh tật, cái chết bất thường mà làng thiếu y tế để giải thích. Ma lai không có thật. Thứ đáng sợ là khi lời đồn mạnh hơn sự hiểu biết.",
+  "video_terms": [
+    "highland village night",
+    "stilt house",
+    "oil lamp",
+    "jungle night",
+    "medical clinic"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-HoaiMyNeural-Female",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

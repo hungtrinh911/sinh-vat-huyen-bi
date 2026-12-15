@@ -1,0 +1,159 @@
+{
+  "slug": "drake",
+  "title_vi": "Firedrake: con rồng lửa hay ngôi sao băng?",
+  "channel": "World",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "firedrake: wingless limbless serpent made of living fire, a long glowing golden-orange body like a meteor streak, trailing sparks and embers, small horned head with ember-red eyes, flying across the night sky",
+  "image_search": [
+    "Beowulf dragon",
+    "Meteor woodcut",
+    "Viking dragon ship figurehead"
+  ],
+  "stock_terms": [
+    "shooting star",
+    "night sky timelapse",
+    "fireball meteor",
+    "swamp at night",
+    "old farmhouse"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 9,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Ở Thụy Điển xưa, khi một vệt lửa bay ngang trời đêm, người ta nói: con rồng đang bay về kho báu của nó.",
+      "visual": "Làng quê Bắc Âu ban đêm, vệt lửa vàng bay ngang trời.",
+      "image_prompt": "a glowing golden firedrake streak flying across a starry night sky above a snowy Swedish farm village, villagers pointing from a doorway",
+      "video_prompt": "the fiery streak crosses the sky trailing sparks, a dog barks, a lantern swings"
+    },
+    {
+      "id": 2,
+      "section": "Từ nguyên",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Drake là chữ rồng của người Anh cổ, từ draca, gốc Latin draco. Trong bài thơ Beowulf, con rồng cuối cùng được gọi là fýrdraca, nghĩa là rồng lửa.",
+      "visual": "Trang bản thảo tiếng Anh cổ, chữ fyrdraca phát sáng.",
+      "image_prompt": "a fire-damaged Old English manuscript page on a dark table, one word glowing like an ember, scorched edges",
+      "video_prompt": "the glowing word pulses, embers rise from the scorched page edges, slow push-in"
+    },
+    {
+      "id": 3,
+      "section": "Rồng của Beowulf",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Theo bài thơ, khi kẻ trộm lấy mất chiếc cốc vàng trong gò mộ, con rồng lửa bay ra thiêu rụi nhà cửa xứ Geat.",
+      "visual": "Con rồng lửa bay trên làng gỗ thời Trung cổ, mái nhà bốc khói.",
+      "image_prompt": "a fiery serpent dragon flying low over a Dark Age wooden village at night, thatched roofs glowing orange, smoke rising, no people visible",
+      "video_prompt": "the firedrake sweeps over the roofs, sparks rain down, smoke drifts across the moon"
+    },
+    {
+      "id": 4,
+      "section": "Rồng giữ nhà",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Ở miền bắc nước Đức, dân gian lại kể về Drak: một tiểu yêu giữ nhà, có khi là con mèo đen, có khi là con gà mái đẻ trứng bạc, ban đêm bay qua ống khói như quả cầu lửa, mang của cải về cho chủ.",
+      "visual": "Ống khói nhà nông Đức, quả cầu lửa đuôi dài bay vào.",
+      "image_prompt": "a glowing fireball with a long tail diving into the chimney of a half-timbered German farmhouse at night, a black cat watching from the roof",
+      "video_prompt": "the fireball curves down into the chimney, sparks burst, the cat's eyes reflect the light"
+    },
+    {
+      "id": 5,
+      "section": "Khoa học",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "stock",
+      "voiceover": "Ngày nay, các nhà nghiên cứu dân gian cho rằng firedrake là cách người xưa giải thích sao băng, thiên thạch cháy sáng và ma trơi. Chữ firedrake trong tiếng Anh từng mang cả nghĩa sao băng.",
+      "visual": "Video sao băng thật (stock), cầu lửa thiên thạch.",
+      "image_prompt": "a bright fireball meteor streaking over a dark forest, a green and orange glowing trail, real astrophotography style",
+      "video_prompt": "the meteor streaks across the frame and breaks into fragments, stars wheel slowly"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Rồng lửa, sao băng hay tiểu yêu giữ nhà, tất cả cùng một chữ drake. Lần tới thấy sao băng, bạn sẽ ước điều gì?",
+      "visual": "Bầu trời đêm, vệt sáng mờ dần thành hình con rồng-rắn.",
+      "image_prompt": "a fading meteor trail over a quiet lake that briefly takes the shape of a wingless fire serpent, reflection on the water",
+      "video_prompt": "the trail curls into the serpent shape then dissolves into stars, water ripples"
+    }
+  ],
+  "youtube": {
+    "title": "Firedrake: con rồng lửa thật ra là sao băng? #drake #rong #saobang",
+    "description": "Drake là chữ rồng của người Anh cổ. Firedrake là rồng lửa trong Beowulf, là vệt sao băng trong dân gian Thụy Điển và Slav, và Drak là tiểu yêu giữ nhà của nước Đức.",
+    "tags": [
+      "drake",
+      "firedrake",
+      "rồng lửa",
+      "sao băng",
+      "beowulf",
+      "thần thoại",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "RỒNG HAY SAO BĂNG?",
+      "prompt": "a wingless fire serpent dragon streaking across a starry night sky like a meteor above a dark pine forest, sparks trailing, space on the left for big text"
+    }
+  },
+  "reel": {
+    "music": "dark folk ambient, tiếng chuông gió và tiếng lửa tí tách (YouTube Audio Library: Ambient)",
+    "caption": "Ở Đức xưa, có người tin con mèo đen nhà mình là một con rồng mang tiền về 🐈‍⬛🔥",
+    "hashtags": [
+      "#drake",
+      "#firedrake",
+      "#danggian",
+      "#germany",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để nghe thêm chuyện các nhánh rồng phương Tây.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "📜",
+        "on_screen_text": "MÈO NHÀ BẠN LÀ RỒNG?",
+        "voiceover": "Con mèo đen này có thể là một con rồng.",
+        "image_prompt": "a black cat sitting by a farmhouse hearth at night, its shadow on the wall shaped like a fiery serpent dragon",
+        "video_prompt": "the cat turns its head, the fire flares and the dragon shadow stretches up the wall"
+      },
+      {
+        "duration_s": 9,
+        "label": "📜",
+        "on_screen_text": "DRAK: RỒNG GIỮ NHÀ",
+        "voiceover": "Theo dân gian miền bắc nước Đức, Drak là tiểu yêu giữ nhà, khi thì hiện thành mèo đen, khi thì gà mái đẻ trứng bạc.",
+        "image_prompt": "inside an old half-timbered German farmhouse, a black hen sitting on two shining silver eggs, a black cat beside the hearth, candle light",
+        "video_prompt": "the hen shifts, silver eggs gleam, candle flame bends as if in a draft"
+      },
+      {
+        "duration_s": 9,
+        "label": "📜",
+        "on_screen_text": "BAY QUA ỐNG KHÓI",
+        "voiceover": "Ban đêm nó bay ra ngoài như quả cầu lửa đuôi dài, rồi chui qua ống khói mang của cải về cho chủ, thường là của trộm từ nhà hàng xóm.",
+        "image_prompt": "a fireball with a long glowing tail diving into a farmhouse chimney under a starry sky, a neighbour's house dark in the background",
+        "video_prompt": "the fireball arcs across the sky and drops into the chimney, sparks shower"
+      },
+      {
+        "duration_s": 9,
+        "label": "✅",
+        "on_screen_text": "THẬT RA LÀ SAO BĂNG",
+        "voiceover": "Ở Westphalia, người ta còn gọi nó là Herbrand, tức sao băng. Các nhà nghiên cứu cho rằng niềm tin rồng lửa bắt nguồn từ sao băng và ma trơi.",
+        "image_prompt": "a bright meteor streaking over a sleeping German village, realistic astrophotography style, church tower silhouette",
+        "video_prompt": "the meteor flashes and fades, stars wheel slowly over the tower"
+      },
+      {
+        "duration_s": 6,
+        "label": "",
+        "on_screen_text": "BẠN TỪNG THẤY CHƯA?",
+        "voiceover": "Bạn đã bao giờ thấy một vệt lửa như vậy trên trời chưa?",
+        "image_prompt": "a person seen from behind on a hill at night looking up at a glowing golden fire serpent streak crossing the sky",
+        "video_prompt": "the streak crosses overhead, the person slowly raises a hand to point"
+      }
+    ]
+  }
+}

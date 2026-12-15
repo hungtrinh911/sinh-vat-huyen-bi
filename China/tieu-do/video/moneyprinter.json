@@ -1,0 +1,16 @@
+{
+  "video_subject": "Tiêu Đồ: con của rồng thích đóng cửa",
+  "video_script": "Có một con của rồng nhút nhát đến mức chỉ thích đóng cửa. Người thời Minh đặt nó lên cánh cổng. Dương Thận chép: con thứ chín là Tiêu Đồ, hình giống ốc, giống trai, tính thích đóng kín, nên đặt ở đế vòng cửa. Chuyện kể ông tổ nghề mộc Lỗ Ban thấy một con ốc dưới nước, lấy chân vẽ nó. Con ốc khép vỏ lại, không cách nào mở. Ông bèn theo đó làm cánh cửa đóng thật chặt. Nhưng nhìn đế vòng cửa thật thì bạn sẽ thấy mặt quái thú có sừng, mắt lồi, ngậm vòng. Bảo tàng Cleveland còn giữ một chiếc bằng đồng mạ vàng từ thế kỷ sáu. Lục Dung thời Minh đã tách hai con: Tiêu Đồ giống ốc trên cửa, và một con giống sư tử ở vòng cửa. Về sau, sách phổ thông gộp làm một. Nhút nhát mà lại là người gác cổng giỏi nhất. Bạn nghĩ cánh cửa nhà mình hợp với Tiêu Đồ, hay một con khác trong chín con của rồng?",
+  "video_terms": [
+    "door knocker",
+    "red chinese door",
+    "spiral shell",
+    "snail closing",
+    "ancient gate"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

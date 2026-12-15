@@ -1,0 +1,156 @@
+{
+  "slug": "phu-hi",
+  "title_vi": "Phụ Hí: con rồng mê văn chương trên đỉnh bia",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Fuxi: slender elegant hornless Chinese dragon with a long sinuous body, fine scales, delicate whiskers, curling around the top and sides of a stone stele as if reading the inscription, scholarly gentle gaze, stone-grey with faint gold ink accents, no wings",
+  "image_search": [
+    "Stele dragon head",
+    "Stele Forest Xi'an",
+    "Bixi stele top dragons"
+  ],
+  "stock_terms": [
+    "stone stele",
+    "chinese calligraphy",
+    "ink brush",
+    "stone carving dragon",
+    "museum of steles"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Trên đỉnh nhiều tấm bia cổ có những con rồng uốn mình, như đang cúi xuống đọc chữ. Người thời Minh nói đó là một con của rồng mê văn chương.",
+      "visual": "Rồng đá quấn đầu bia, nhìn xuống dòng chữ.",
+      "image_prompt": "a slender hornless stone dragon coiled around the top of an ancient stele, head bent toward the carved calligraphy",
+      "video_prompt": "the stone dragon's eyes slowly move along the characters"
+    },
+    {
+      "id": 2,
+      "section": "Nguyên văn",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Lý Đông Dương chép: con này cả đời thích văn chương, con rồng ở hai bên bia ngày nay là hình bóng của nó.",
+      "visual": "Trang sách Minh, nét bút vẽ rồng quanh khung bia.",
+      "image_prompt": "a Ming dynasty book page with an ink sketch of a stele framed by a coiling dragon, brush and inkstone beside it",
+      "video_prompt": "a brush stroke completes the dragon outline"
+    },
+    {
+      "id": 3,
+      "section": "Rối tên",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nhưng tên Lý Đông Dương dùng cho nó là Bị Hí, đúng cái tên mà Dương Thận dùng cho con rùa ở dưới chân bia. Một cái tên, hai con vật, một trên một dưới.",
+      "visual": "Bia đá: rồng trên đỉnh, rùa dưới chân, cùng một chữ.",
+      "image_prompt": "a full stone stele with a slender dragon coiled on top and a dragon-headed tortoise at its base, the same two characters glowing on both",
+      "video_prompt": "camera tilts from the dragon down to the tortoise"
+    },
+    {
+      "id": 4,
+      "section": "Tên mới",
+      "duration_s": 12,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Sách chép lại về sau ghi là Phụ Hí. Có người cho rằng cái tên phổ biến hôm nay sinh ra từ một lần chép nhầm chữ, nhưng điều này chưa được giới học thuật xác nhận.",
+      "visual": "Bút lông viết chữ, mực nhòe thành chữ khác.",
+      "image_prompt": "close-up of a brush writing classical characters, one character blurring and changing shape in the ink",
+      "video_prompt": "the ink smudges and morphs into a new character"
+    },
+    {
+      "id": 5,
+      "section": "Dấu vết",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Muốn gặp nó, bạn có thể đến Bi Lâm ở Tây An, nơi lưu giữ hàng loạt bia cổ, có cả bia Cảnh giáo dựng năm 781. Hãy nhìn lên đầu bia.",
+      "visual": "Hành lang bia đá trong bảo tàng.",
+      "image_prompt": "a long hall of ancient stone steles in a museum, warm light on carved dragon tops",
+      "video_prompt": "slow tracking shot along the hall, looking up at the stele tops"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Rồng thì canh của, canh ngục, canh nhà. Chỉ có đứa này ngồi đọc sách. Nếu là con của rồng, bạn muốn làm đứa nào?",
+      "visual": "Rồng mảnh mai đọc cuộn sách trên mây.",
+      "image_prompt": "a slender hornless dragon curled on a cloud reading an unrolled scroll, misty mountains, gentle light",
+      "video_prompt": "the scroll unrolls further, mist drifts"
+    }
+  ],
+  "youtube": {
+    "title": "Phụ Hí: con của rồng mê đọc chữ #longsinhcuutu #thưpháp",
+    "description": "Phụ Hí (負屓), con rồng thích văn chương trên đỉnh bia, và câu chuyện rối tên giữa các danh sách chín con của rồng thời Minh.",
+    "tags": [
+      "phụ hí",
+      "long sinh cửu tử",
+      "chín con của rồng",
+      "bia đá",
+      "bi lâm tây an"
+    ],
+    "thumbnail": {
+      "text": "RỒNG MÊ ĐỌC CHỮ",
+      "prompt": "a slender stone dragon coiled on top of an ancient stele, gazing at glowing calligraphy"
+    }
+  },
+  "reel": {
+    "music": "guqin chậm, tiếng mài mực, nhịp nhẹ nhàng rồi bất ngờ dừng ở shot 3",
+    "caption": "Con rồng trên đỉnh bia và con rùa dưới chân bia từng dùng chung một cái tên. Ai đã chép nhầm?",
+    "hashtags": [
+      "#phụhí",
+      "#longsinhcuutu",
+      "#thưpháp",
+      "#biđá",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để gặp đủ chín con của rồng.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "MỘT TÊN HAI CON",
+        "voiceover": "Hai con vật, dùng chung một cái tên.",
+        "label": "✅",
+        "image_prompt": "a stone stele with a slender dragon on top and a tortoise at its base, both glowing with the same golden characters",
+        "video_prompt": "fast tilt from top dragon to bottom tortoise"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "RỒNG THÍCH VĂN",
+        "voiceover": "Lý Đông Dương thời Minh gọi con rồng bò hai bên bia là Bị Hí, đứa con cả đời thích văn chương.",
+        "label": "✅",
+        "image_prompt": "a slender hornless dragon curling along the side of a stele, its head close to the carved calligraphy, scholarly expression",
+        "video_prompt": "the dragon slides along the edge of the stele"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "HAY CON RÙA?",
+        "voiceover": "Nhưng Dương Thận lại gọi con rùa đội bia là Bị Hí. Từ đó, cái tên cứ nhảy lên nhảy xuống tấm bia.",
+        "label": "✅",
+        "image_prompt": "a dragon-headed stone tortoise carrying a stele, looking up at a dragon on top, playful ink-wash style",
+        "video_prompt": "the tortoise and dragon look at each other, characters swap between them"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "CHÉP NHẦM CHỮ?",
+        "voiceover": "Cái tên Phụ Hí quen thuộc hôm nay có thể là một lần chép nhầm. Giả thuyết này chưa được xác nhận.",
+        "label": "❓",
+        "image_prompt": "a scribe's brush hovering over a character with a small ink blot, candlelight",
+        "video_prompt": "an ink drop falls and spreads"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "NHÌN LÊN ĐẦU BIA",
+        "voiceover": "Lần tới gặp bia cổ, bạn nhớ nhìn lên đầu bia nhé.",
+        "label": "",
+        "image_prompt": "looking up at the dragon-carved top of an ancient stele against a blue sky",
+        "video_prompt": "slow tilt up, sunlight flares"
+      }
+    ]
+  }
+}

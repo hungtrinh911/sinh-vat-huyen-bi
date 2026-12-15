@@ -1,0 +1,156 @@
+{
+  "slug": "nhai-ti",
+  "title_vi": "Nhai Tí: con rồng thù dai nhất",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Yazi: wingless Chinese dragon head with glaring eyes and swept-back horns on a lean jackal-like body with scaly legs and a long dragon tail, dark bronze and crimson tones, biting the base of a sword blade",
+  "image_search": [
+    "Nine sons of the dragon",
+    "Chinese sword guard dragon",
+    "Qing dynasty saber"
+  ],
+  "stock_terms": [
+    "chinese sword",
+    "ancient weapon",
+    "bronze",
+    "martial arts",
+    "museum armor"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Có một con của rồng mà chỉ cần bạn lườm nó một cái, nó sẽ nhớ suốt đời.",
+      "visual": "Đôi mắt rồng trợn lên trong bóng tối.",
+      "image_prompt": "extreme close-up of glaring dragon eyes in darkness, Yazi, dragon head on a jackal-like body, glowing crimson",
+      "video_prompt": "the eyes snap open, smoke drifts"
+    },
+    {
+      "id": 2,
+      "section": "Tên là một cái lườm",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Tên nó là Nhai Tí. Trong tiếng Hán cổ, nhai tí nghĩa là trợn mắt giận dữ, và từ này đã có trong sách sử từ thời Hán.",
+      "visual": "Thư pháp 睚眦, mực loang thành hình con thú.",
+      "image_prompt": "two Chinese calligraphy characters on rice paper, ink spreading into a glaring dragon-headed jackal",
+      "video_prompt": "ink spreads and the creature turns its head"
+    },
+    {
+      "id": 3,
+      "section": "Hai danh sách",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Lý Đông Dương xếp nó thứ hai, Dương Thận xếp thứ bảy, nhưng cả hai đều nói như nhau: nó thích sát phạt.",
+      "visual": "Hai cuộn giấy, tên Nhai Tí sáng lên ở hai vị trí khác nhau.",
+      "image_prompt": "two Ming dynasty scrolls side by side, one name glowing red on each at different positions, a jackal-like dragon silhouette behind",
+      "video_prompt": "the glowing names pulse"
+    },
+    {
+      "id": 4,
+      "section": "Trên chuôi kiếm",
+      "duration_s": 14,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Vì vậy người ta khắc nó ở chuôi kiếm, vòng đao: một cái đầu thú ngậm lấy lưỡi gươm, để binh khí thêm uy.",
+      "visual": "Cận cảnh chuôi kiếm có đầu thú ngậm lưỡi.",
+      "image_prompt": "close-up of an ornate Chinese sword hilt where a bronze dragon-headed beast bites the base of the blade, museum lighting",
+      "video_prompt": "slow slide along the blade to the beast's head"
+    },
+    {
+      "id": 5,
+      "section": "Thành ngữ",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Đến nay người Trung Quốc vẫn nói nhai tí tất báo, chỉ kẻ thù dai, một cái lườm cũng phải trả. Thành ngữ có trước, con rồng có sau.",
+      "visual": "Hai người trong chợ, một người lườm, người kia nhớ mãi.",
+      "image_prompt": "two men in a Ming dynasty market street, one giving a sideways glare, the other staring back with a grudge, ink painting style",
+      "video_prompt": "a ghostly jackal-dragon shadow rises behind the grudging man"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Con rồng hiếu chiến nhất được đặt tên theo một cái lườm. Bạn có quen ai giống Nhai Tí không?",
+      "visual": "Nhai Tí đứng trên vách đá, gió thổi.",
+      "image_prompt": "Yazi, wingless dragon-headed jackal beast standing on a cliff edge in the wind, sword stuck in the rock beside it, dusk",
+      "video_prompt": "wind blows its mane, it glances at the camera"
+    }
+  ],
+  "youtube": {
+    "title": "Nhai Tí: con rồng một cái lườm cũng trả thù #longsinhcuutu #nhaití",
+    "description": "Nhai Tí (睚眦), con rồng thích sát phạt trên chuôi kiếm, và thành ngữ 睚眦必报.",
+    "tags": [
+      "nhai tí",
+      "yazi",
+      "long sinh cửu tử",
+      "睚眦必报",
+      "thành ngữ trung quốc"
+    ],
+    "thumbnail": {
+      "text": "LƯỜM LÀ TRẢ THÙ",
+      "prompt": "glaring dragon-headed jackal beast biting a sword blade, dramatic red light"
+    }
+  },
+  "reel": {
+    "music": "trống trận dồn, một tiếng kiếm rút khỏi vỏ ở giây đầu, im bặt ở shot cuối",
+    "caption": "Thành ngữ \"nhai tí tất báo\" có trước, con rồng có sau. Nhai Tí là con rồng được đặt tên theo một cái lườm.",
+    "hashtags": [
+      "#nhaití",
+      "#longsinhcuutu",
+      "#thànhngữ",
+      "#thầnthoạitrunghoa",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Gắn tên người bạn thù dai nhất vào đây. Theo dõi Sơn Hải Kỳ Thú để xem tiếp chín con của rồng.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "ĐỪNG LƯỜM NÓ",
+        "voiceover": "Đừng bao giờ lườm con rồng này.",
+        "label": "📜",
+        "image_prompt": "glaring eyes of a dragon-headed jackal beast suddenly opening in the dark, crimson glow",
+        "video_prompt": "snap zoom into the eyes"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "TÊN NÓ LÀ CÁI LƯỜM",
+        "voiceover": "Tên nó là Nhai Tí, trong tiếng Hán cổ nghĩa là trợn mắt giận dữ.",
+        "label": "✅",
+        "image_prompt": "Chinese calligraphy brush writing two characters, the ink forming angry eyes",
+        "video_prompt": "brush strokes appear, eyes blink"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "SÁCH SỬ CÓ TRƯỚC",
+        "voiceover": "Từ ấy đã có trong sách sử thời Hán. Con rồng mang tên ấy chỉ xuất hiện trong sách thời Minh, hơn nghìn năm sau.",
+        "label": "✅",
+        "image_prompt": "Han dynasty bamboo slips on the left and a Ming dynasty printed book on the right, a small jackal-dragon walking from one to the other",
+        "video_prompt": "the creature crosses between the two books"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "NGẬM LƯỠI KIẾM",
+        "voiceover": "Vì thích sát phạt, nó được khắc ở chuôi kiếm, đầu thú ngậm lấy lưỡi gươm.",
+        "label": "📜",
+        "image_prompt": "ornate Chinese sword hilt with a bronze beast head biting the base of the blade, dramatic side light",
+        "video_prompt": "light slides along the blade"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "BẠN CÓ QUEN AI?",
+        "voiceover": "Bạn có quen ai một cái lườm cũng nhớ suốt đời không?",
+        "label": "",
+        "image_prompt": "Yazi beast sitting with front paws crossed on a temple roof, sulking, light comedic ink painting",
+        "video_prompt": "it turns away with a huff"
+      }
+    ]
+  }
+}

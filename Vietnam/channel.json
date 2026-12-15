@@ -1,0 +1,12 @@
+{
+  "channel": "Vietnam",
+  "ten_kenh_goi_y": "Kỳ Bí Đất Việt",
+  "mo_ta": "Sinh vật huyền bí và truyền thuyết Việt Nam: chuyện dân gian, sử liệu và khoa học.",
+  "visual_style": "Vietnamese folk art inspired, Dong Ho woodblock print textures blended with cinematic realism, misty rice fields and mountains, lacquer red and gold accents, soft volumetric light, ultra detailed",
+  "negative_prompt": "Chinese palace architecture, Japanese style, cartoon, anime, text, watermark, logo, deformed, blurry, low quality, gore",
+  "voice_name": "vi-VN-HoaiMyNeural-Female",
+  "nhac_nen": "đàn bầu, sáo trúc, trống cơm, nhịp chậm",
+  "intro": "Logo 2s: tranh Đông Hồ lật trang, tiếng mõ. Câu chào: 'Kỳ Bí Đất Việt xin chào.'",
+  "outro": "Câu hỏi cho người xem + gợi ý tập tiếp theo.",
+  "font_phu_de": "Be Vietnam Pro Bold, viền đen 4px"
+}

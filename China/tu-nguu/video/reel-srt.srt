@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:03,000
+Có một con rồng không thích đánh nhau.
+
+2
+00:00:03,000 --> 00:00:11,000
+Nó tên là Tù Ngưu, theo Lý Đông Dương là con đầu trong chín con của rồng, chỉ thích âm nhạc.
+
+3
+00:00:11,000 --> 00:00:20,000
+Lần tới thấy cây đàn có đầu cần chạm hình rồng, người ta bảo đó chính là Tù Ngưu ngồi nghe nhạc.
+
+4
+00:00:20,000 --> 00:00:29,000
+Kỳ lạ là cái tên Tù Ngưu nghĩa đen là con trâu bị giam, và chưa ai giải thích được vì sao.
+
+5
+00:00:29,000 --> 00:00:35,000
+Nếu là con của rồng, bạn chọn làm Tù Ngưu hay một con hung dữ hơn?

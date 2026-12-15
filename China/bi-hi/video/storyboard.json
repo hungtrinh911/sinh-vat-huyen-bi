@@ -1,0 +1,157 @@
+{
+  "slug": "bi-hi",
+  "title_vi": "Bị Hí: con rùa cõng bia, đứa con khỏe nhất của rồng",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Bixi: massive stone-grey tortoise with a dragon-like head, small ears and bared teeth, thick hexagon-patterned shell, four sturdy clawed legs, carrying a tall stone stele on its back, calm and enduring expression, no wings",
+  "image_search": [
+    "Bixi",
+    "Temple of Literature Hanoi stelae",
+    "Ming Xiaoling Shengong Shengde stele"
+  ],
+  "stock_terms": [
+    "stone tortoise",
+    "stone stele",
+    "temple of literature hanoi",
+    "ancient chinese tomb",
+    "stone carving"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Ở Văn Miếu Hà Nội, 82 con rùa đá đã cõng tên 1.304 tiến sĩ suốt hơn năm trăm năm. Người Trung Hoa thời Minh nói con rùa ấy là con của rồng.",
+      "visual": "Hàng bia tiến sĩ trên lưng rùa đá, nắng sớm.",
+      "image_prompt": "rows of stone steles standing on the backs of stone tortoises in a quiet temple courtyard, morning light through old trees",
+      "video_prompt": "slow dolly along the row of stone tortoises, leaves drift down"
+    },
+    {
+      "id": 2,
+      "section": "Tên gọi",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Dương Thận chép: con đầu tiên là Bị Hí, hình giống rùa, thích mang vật nặng, nay là bệ rùa dưới bia đá. Lý Đông Dương lại gọi nó là Bá Hạ.",
+      "visual": "Cuộn sách Minh mở ra, chữ 贔屭 và 霸下 hiện lên.",
+      "image_prompt": "a Ming dynasty scholar writing at a desk by candlelight, ink drawing of a tortoise carrying a stele appearing on the scroll",
+      "video_prompt": "ink spreads on the paper and forms the tortoise shape"
+    },
+    {
+      "id": 3,
+      "section": "Truyền thuyết",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Chuyện kể dân gian hiện đại nói nó từng giúp vua Vũ trị thủy, rồi được giao cõng bia ghi công. Câu chuyện này chưa thấy trong sách cổ.",
+      "visual": "Rùa khổng lồ đầu rồng rẽ sóng lũ.",
+      "image_prompt": "a giant tortoise with a dragon-like head pushing through flood waves beside a legendary king directing workers, misty river valley",
+      "video_prompt": "waves crash and recede, the tortoise strides forward"
+    },
+    {
+      "id": 4,
+      "section": "Dấu vết",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Bệ bia hình rùa có từ cuối thời Hán, khoảng năm 205. Năm 1405, Vĩnh Lạc cho đẽo một tấm bia cao khoảng 73 mét ở Nam Kinh, rồi phải bỏ dở vì không ai di chuyển nổi.",
+      "visual": "Khối đá khổng lồ bỏ dở trên sườn núi.",
+      "image_prompt": "enormous unfinished stone stele blocks still attached to a hillside quarry, tiny human figures for scale, green forest",
+      "video_prompt": "drone rises slowly to reveal the scale of the stones"
+    },
+    {
+      "id": 5,
+      "section": "Văn Miếu",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Tấm bia tiến sĩ đầu tiên ở Văn Miếu dựng năm 1484. Năm 2011, 82 tấm bia được UNESCO ghi vào danh mục Ký ức Thế giới. Ở Việt Nam, người ta chỉ gọi đơn giản là rùa đá.",
+      "visual": "Cận cảnh mặt rùa đá mòn nhẵn.",
+      "image_prompt": "close-up of a weathered stone tortoise head under a carved stele, smooth worn nose, soft daylight",
+      "video_prompt": "slow push in on the tortoise face"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 10,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Rùa đá có trước chuyện chín con của rồng cả nghìn năm. Bạn nghĩ con rùa ở Văn Miếu nên gọi là Bị Hí, hay cứ là rùa của người Việt?",
+      "visual": "Rùa đá dưới trăng, bia sáng chữ vàng.",
+      "image_prompt": "a stone tortoise carrying a stele under a full moon, faint golden glow on the inscription",
+      "video_prompt": "moonlight shifts, mist rolls past the stele"
+    }
+  ],
+  "youtube": {
+    "title": "Bị Hí: con rùa cõng bia là con của rồng? #longsinhcuutu #vănmiếu",
+    "description": "Bị Hí (Bá Hạ), con rùa đội bia trong danh sách chín con của rồng thời Minh; bia rùa từ thời Hán đến Văn Miếu Hà Nội.",
+    "tags": [
+      "bị hí",
+      "bá hạ",
+      "long sinh cửu tử",
+      "chín con của rồng",
+      "văn miếu",
+      "bia tiến sĩ"
+    ],
+    "thumbnail": {
+      "text": "CON CỦA RỒNG?",
+      "prompt": "a dragon-headed stone tortoise carrying a tall stele, a faint Chinese dragon in the clouds behind it"
+    }
+  },
+  "reel": {
+    "music": "trống trầm chậm, tiếng đá nặng, guzheng vào ở shot 3",
+    "caption": "Một tấm bia cao 73 mét bị bỏ lại trên núi suốt 600 năm. Con rùa được làm để cõng nó là đứa con khỏe nhất của rồng.",
+    "hashtags": [
+      "#bịhí",
+      "#longsinhcuutu",
+      "#namkinh",
+      "#vănmiếu",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để gặp đủ chín con của rồng.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "BIA CAO 73 MÉT?",
+        "voiceover": "Một tấm bia cao bằng tòa nhà hai mươi tầng.",
+        "label": "✅",
+        "image_prompt": "a colossal stone stele towering over a misty hillside, tiny human figures at its base",
+        "video_prompt": "fast tilt up from the base to the top of the stele"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "BỎ DỞ TỪ 1405",
+        "voiceover": "Năm 1405, hoàng đế Vĩnh Lạc cho đẽo nó ở núi Dương Sơn, Nam Kinh. Đá quá nặng, không ai chuyển nổi, nên nó nằm đó đến hôm nay.",
+        "label": "✅",
+        "image_prompt": "giant unfinished stone blocks carved into a quarry hillside, Ming dynasty workers with ropes looking up in dismay",
+        "video_prompt": "ropes strain and slacken, dust drifts in the air"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "ĐỨA CON KHỎE NHẤT",
+        "voiceover": "Người thời Minh nói con rùa dưới bia đá chính là Bị Hí, một con của rồng, hình giống rùa, thích mang vật nặng.",
+        "label": "📜",
+        "image_prompt": "a massive dragon-headed stone tortoise with thick hexagon-patterned shell carrying a tall stele, calm eyes, auspicious clouds",
+        "video_prompt": "the tortoise slowly lifts its head, clouds swirl"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "82 CON Ở HÀ NỘI",
+        "voiceover": "Ở Văn Miếu Hà Nội, 82 con rùa đá vẫn cõng tên 1.304 tiến sĩ. Người Việt gọi đơn giản là rùa đá.",
+        "label": "✅",
+        "image_prompt": "rows of stone steles on stone tortoises in a temple courtyard with red gates, soft morning light",
+        "video_prompt": "slow tracking shot along the steles"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "BẠN GỌI LÀ GÌ?",
+        "voiceover": "Bị Hí, Bá Hạ hay rùa đá, bạn gọi nó là gì?",
+        "label": "",
+        "image_prompt": "close-up of a stone tortoise face under a stele, warm sunset light",
+        "video_prompt": "light fades from gold to blue"
+      }
+    ]
+  }
+}

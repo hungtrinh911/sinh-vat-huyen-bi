@@ -1,7 +1,12 @@
 # Sinh vật huyền bí 🐉
 
-Kho tư liệu về các sinh vật huyền bí (cryptid) và sinh vật trong truyền thuyết, dùng làm nền cho loạt video.
-Mỗi sinh vật có một hồ sơ riêng gồm nguồn gốc, mô tả, truyền thuyết, các lần nhìn thấy, giải thích khoa học, nguồn tham khảo và ý tưởng kịch bản.
+Kho tư liệu và kịch bản dựng sẵn cho các kênh video về sinh vật huyền bí. Mỗi loài có hồ sơ đã kiểm chứng nguồn, kịch bản Shorts ~70 giây, kịch bản reel 30–45 giây, prompt ảnh/video AI, phụ đề và ảnh có giấy phép tự do.
+
+| Kênh | Nội dung | Số loài |
+|---|---|---|
+| [World](World/README.md) | Cryptid phương Tây và thế giới, các nhánh rồng châu Âu (wyvern, wyrm, drake, amphiptere, lindworm) | 18 |
+| [China](China/README.md) | Thần thú Trung Hoa, Sơn Hải Kinh, Long sinh cửu tử (chín con của rồng), cryptid hiện đại | 24 |
+| [Vietnam](Vietnam/README.md) | Truyền thuyết và sinh vật huyền bí Việt Nam | 4 |
 
 ## Làm video bằng giao diện web
 
@@ -9,54 +14,57 @@ Thư mục [`studio/`](studio/README.md) là web app chạy trên máy: chọn l
 
 ## Quy ước độ tin cậy
 
-Mỗi thông tin trong hồ sơ được gắn nhãn để không lẫn truyền thuyết với sự thật:
-
 | Nhãn | Ý nghĩa |
 |---|---|
 | ✅ **Đã kiểm chứng** | Có bằng chứng khoa học, tài liệu lịch sử hoặc báo chí uy tín xác nhận |
-| 📜 **Truyền thuyết** | Chuyện dân gian, thần thoại, lời kể truyền miệng |
-| ❓ **Chưa xác minh** | Lời khai nhân chứng, ảnh/video gây tranh cãi, nguồn yếu |
+| 📜 **Truyền thuyết** | Chuyện dân gian, thần thoại, văn học |
+| ❓ **Chưa xác minh** | Lời khai nhân chứng, nguồn mâu thuẫn hoặc nguồn yếu |
 
-Nguồn được xếp theo 3 cấp: **(A)** bài báo khoa học, bảo tàng, đại học, cơ quan nhà nước; **(B)** báo chí lớn, Wikipedia (dùng làm điểm khởi đầu); **(C)** blog, wiki cộng đồng, trang về cryptid (chỉ dùng để lấy lời kể, không dùng để khẳng định sự thật).
+Nguồn xếp 3 cấp: **(A)** bài học thuật, bảo tàng, đại học, thư viện, cơ quan nhà nước; **(B)** báo lớn, Wikipedia, Britannica; **(C)** blog, wiki cộng đồng, trang chuyên về cryptid. Mọi link đều được mở hoặc thấy trong kết quả tìm kiếm khi soạn; trước khi đăng video vẫn nên mở lại để kiểm tra.
 
-## Danh sách sinh vật
-
-### Việt Nam
-| Sinh vật | Loại | Trạng thái thực tế |
-|---|---|---|
-| [Người rừng (Batutut)](sinh-vat/viet-nam/nguoi-rung.md) | Cryptid | Chưa có bằng chứng |
-| [Thuồng luồng](sinh-vat/viet-nam/thuong-luong.md) | Thần thoại | Có thể bắt nguồn từ cá sấu, trăn, rắn nước |
-| [Rùa thần Hồ Gươm (Kim Quy)](sinh-vat/viet-nam/rua-ho-guom.md) | Truyền thuyết + loài có thật | Loài *Rafetus swinhoei* có thật, gần tuyệt chủng |
-| [Ma lai](sinh-vat/viet-nam/ma-lai.md) | Tín ngưỡng dân gian | Không có thật; từng gây ra án mạng do mê tín |
-
-### Thế giới
-| Sinh vật | Khu vực | Trạng thái thực tế |
-|---|---|---|
-| [Bigfoot (Sasquatch)](sinh-vat/the-gioi/bigfoot.md) | Bắc Mỹ | Chưa có bằng chứng; nhiều vụ giả mạo |
-| [Yeti (Người tuyết)](sinh-vat/the-gioi/yeti.md) | Himalaya | Mẫu DNA phần lớn là gấu |
-| [Quái vật hồ Loch Ness (Nessie)](sinh-vat/the-gioi/quai-vat-loch-ness.md) | Scotland | eDNA không thấy bò sát; nhiều DNA lươn |
-| [Chupacabra](sinh-vat/the-gioi/chupacabra.md) | Puerto Rico, châu Mỹ | Chó sói đồng bị ghẻ; nguồn gốc liên quan phim *Species* |
-| [Mothman (Người bướm)](sinh-vat/the-gioi/mothman.md) | West Virginia, Mỹ | Có thể là cú hoặc sếu |
-| [Kraken](sinh-vat/the-gioi/kraken.md) | Bắc Âu | Mực khổng lồ có thật, quay được năm 2012 |
-| [Jersey Devil](sinh-vat/the-gioi/jersey-devil.md) | New Jersey, Mỹ | Truyền thuyết; có thể từ châm biếm chính trị |
-| [Mokele-mbembe](sinh-vat/the-gioi/mokele-mbembe.md) | Congo | Không có bằng chứng |
-
-## Cấu trúc thư mục
+## Cấu trúc một loài
 
 ```
-README.md                 ← file này
-QUY-TRINH.md              ← quy trình từ nghiên cứu đến làm video
-templates/                ← mẫu hồ sơ để thêm sinh vật mới
-sinh-vat/viet-nam/        ← hồ sơ sinh vật Việt Nam
-sinh-vat/the-gioi/        ← hồ sơ sinh vật thế giới
-video/ke-hoach-video.md   ← kế hoạch các tập video, trạng thái sản xuất
+<Kênh>/<loai>/
+├── README.md                 hồ sơ: tên gọi, mô tả, truyền thuyết, mốc thời gian, khoa học, nguồn, ý tưởng video dài
+├── images/                   ảnh từ Wikimedia Commons (public domain / CC0 / CC BY / CC BY-SA) + CREDITS.md
+└── video/
+    ├── storyboard.json       NGUỒN DỮ LIỆU CHÍNH: cảnh, lời thoại, prompt, thông tin YouTube, khối "reel"
+    ├── kich-ban.md           kịch bản Shorts ~70s đọc được (sinh từ storyboard)
+    ├── prompts.md            prompt ảnh + chuyển động từng cảnh, thumbnail
+    ├── capcut-srt.srt        phụ đề theo cảnh
+    ├── moneyprinter.json     tham số cho MoneyPrinterTurbo
+    ├── reel.md               kịch bản reel 30–45s (chữ trên màn hình, lời thoại, prompt)
+    ├── reel-srt.srt
+    └── reel-moneyprinter.json
 ```
 
-## Thêm sinh vật mới
+Mỗi kênh có `channel.json`: tên kênh gợi ý, phong cách hình (`visual_style`), negative prompt, giọng đọc, nhạc nền, intro/outro.
 
-1. Copy `templates/sinh-vat-template.md` vào thư mục phù hợp, đặt tên file không dấu, nối bằng gạch ngang.
-2. Điền đủ các mục, gắn nhãn ✅ 📜 ❓ cho từng ý quan trọng.
-3. Mỗi khẳng định "đã kiểm chứng" phải có ít nhất một nguồn cấp A hoặc B.
-4. Thêm dòng vào bảng ở trên và vào `video/ke-hoach-video.md`.
+### Định dạng storyboard.json (cho web app đọc)
 
-> Lưu ý: nội dung được tổng hợp đến tháng 12/2026. Trước khi làm video, hãy mở lại các link nguồn để kiểm tra thông tin mới.
+```jsonc
+{
+  "slug": "kraken", "title_vi": "...", "channel": "World",
+  "creature_design": "mô tả ngoại hình cố định, tiếng Anh",
+  "style_override": "tùy chọn, ghi đè visual_style của kênh",
+  "image_search": ["từ khóa Wikimedia Commons"], "stock_terms": ["từ khóa footage"],
+  "scenes": [{"id": 1, "section": "Hook", "duration_s": 8, "label": "📜", "source": "ai|archive|stock",
+              "voiceover": "lời thoại tiếng Việt", "visual": "mô tả cảnh", "image_prompt": "...", "video_prompt": "..."}],
+  "youtube": {"title": "...", "description": "...", "tags": [], "thumbnail": {"text": "...", "prompt": "..."}},
+  "reel": {"music": "...", "caption": "...", "hashtags": [], "cta": "...",
+           "shots": [{"duration_s": 3, "on_screen_text": "...", "voiceover": "...", "label": "", "image_prompt": "...", "video_prompt": "..."}]}
+}
+```
+
+## Công cụ
+
+```bash
+python3 tools/render_video.py                 # sinh lại kich-ban.md, prompts.md, reel.md, SRT, JSON cho mọi loài
+python3 tools/render_video.py China/ky-lan     # một loài
+python3 tools/fetch_images.py                 # tải ảnh có giấy phép tự do từ Wikimedia Commons theo image_search
+```
+
+Sửa nội dung thì sửa `storyboard.json` rồi chạy `render_video.py`; không sửa tay các file sinh ra.
+
+Quy trình từ nghiên cứu đến đăng video: xem [QUY-TRINH.md](QUY-TRINH.md). Thêm loài mới: copy `templates/sinh-vat-template.md` và một `storyboard.json` mẫu.

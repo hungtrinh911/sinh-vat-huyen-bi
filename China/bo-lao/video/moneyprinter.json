@@ -1,0 +1,16 @@
+{
+  "video_subject": "Bồ Lao: con rồng hét trên quả chuông",
+  "video_script": "Theo truyền thuyết, mỗi tiếng chuông chùa là tiếng hét của một con rồng nhỏ đang bị cá voi đánh. Con rồng ấy tên là Bồ Lao. Sách thời Minh tả nó như rồng mà nhỏ, tính thích gầm thét, nên được treo trên chuông. Lời chú đời Đường kể: ngoài biển có cá kình, bên bờ có Bồ Lao. Bồ Lao sợ cá kình, hễ bị đánh là kêu thật to. Vì thế, muốn chuông kêu to thì đúc Bồ Lao ở trên, còn vật đánh chuông thì làm hình cá kình. Thực ra, quai chuông hình thú đã có trên chuông đồng khoảng hai nghìn rưỡi năm trước. Ở Việt Nam, chuông thời Trần cũng có quai là hai đầu bồ lao đấu lưng. Lần tới nghe tiếng chuông chùa, bạn nhìn lên đỉnh chuông nhé: con rồng nhỏ vẫn đang há miệng ở đó.",
+  "video_terms": [
+    "temple bell",
+    "bronze bell",
+    "whale",
+    "buddhist temple",
+    "ocean waves"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

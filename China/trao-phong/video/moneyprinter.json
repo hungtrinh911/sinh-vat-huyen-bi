@@ -1,0 +1,16 @@
+{
+  "video_subject": "Trào Phong: con rồng trên góc mái",
+  "video_script": "Trên góc mái Thái Hòa điện có mười con thú nhỏ. Không con nào tên là Trào Phong. Thế nhưng sách thời Minh chép: con thứ ba của rồng là Trào Phong, thích chỗ cao hiểm, nên được đặt ở góc điện. Theo Cố Cung, thứ tự là rồng, phượng, sư tử, thiên mã, hải mã, toan nghê, áp ngư, giải trãi, đẩu ngưu và hành thập. Mười con, chỉ Thái Hòa điện mới có. Số thú trên mái cho biết công trình quan trọng đến đâu: thường là số lẻ, càng nhiều con càng cao cấp. Đứng đầu hàng là một người cưỡi chim. Có truyện kể đó là kẻ phản nghịch bị treo ở đầu mái, các con thú phía sau canh để vồ lấy nếu hắn làm sai. Vậy Trào Phong là con nào? Có lẽ không phải con nào cả, mà là cái tên văn nhân đặt cho cả hàng thú. Lần tới đến Tử Cấm Thành, bạn thử đếm xem.",
+  "video_terms": [
+    "forbidden city",
+    "chinese roof",
+    "palace corner",
+    "glazed tiles",
+    "beijing aerial"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

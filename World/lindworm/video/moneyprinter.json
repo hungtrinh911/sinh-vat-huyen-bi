@@ -1,0 +1,16 @@
+{
+  "video_subject": "Lindworm: hộp sọ rồng ở Klagenfurt",
+  "video_script": "Năm 1335, trong một hố sỏi gần Klagenfurt ở Áo, người ta đào lên một hộp sọ to, có sừng. Ai cũng tin đó là sọ rồng. Theo truyền thuyết, một con Lindwurm sống trong đầm lầy, bị đổ lỗi cho những trận lụt làm chết người. Người ta buộc một con bò đực vào sợi xích có móc sắt làm mồi. Con rồng nuốt mồi và mắc câu như một con cá. Năm 1590, Klagenfurt dựng một bức tượng Lindwurm bằng đá nặng khoảng 9 tấn ở giữa thành phố. Nó vẫn đứng đó cho đến hôm nay. Có giả thuyết cho rằng người tạc tượng đã dựng đầu con rồng theo đúng hộp sọ năm 1335. Nếu đúng, đây có thể là một trong những lần đầu tiên con người phục dựng một con vật đã tuyệt chủng. Thật ra, hộp sọ ấy là của tê giác lông mượt, loài sống ở châu Âu thời Băng hà. Ngày nay nó vẫn được trưng bày trong bảo tàng bang Kärnten. Một con tê giác thời Băng hà đã trở thành con rồng của cả một thành phố. Bạn nghĩ còn bao nhiêu con rồng trong truyền thuyết thật ra là hóa thạch?",
+  "video_terms": [
+    "swamp fog",
+    "gravel quarry",
+    "Klagenfurt old town",
+    "museum fossil skull",
+    "pine forest rocks"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

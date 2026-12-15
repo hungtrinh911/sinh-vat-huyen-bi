@@ -1,0 +1,160 @@
+{
+  "slug": "rong-chau-au",
+  "title_vi": "Rồng phương Tây: bao nhiêu nhánh, ai đặt tên?",
+  "channel": "World",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "classic European dragon with four clawed legs and large bat-like leathery wings, long neck and tail, dark bronze-green scales, amber eyes, shown beside its kin in the same style: a two-legged wyvern, a limbless serpent wyrm, a feathered winged serpent and a many-headed hydra",
+  "image_search": [
+    "Wyvern heraldry",
+    "Medieval bestiary dragon",
+    "Lindwurmbrunnen Klagenfurt"
+  ],
+  "stock_terms": [
+    "medieval manuscript",
+    "coat of arms",
+    "castle fog",
+    "rune stone",
+    "old book pages"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 9,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Đếm số chân của một con rồng, bạn có thể đoán nó được vẽ ở nước Anh hay ở nước khác. Bốn chân là dragon, hai chân là wyvern.",
+      "visual": "Hai con rồng đứng đối diện trên tấm khiên huy hiệu: một con bốn chân, một con hai chân.",
+      "image_prompt": "two heraldic beasts facing each other on an antique shield: a four-legged bat-winged European dragon with bronze-green scales and a two-legged wyvern of the same colour, painted parchment, gold leaf",
+      "video_prompt": "slow push-in on the shield, candle light flickers across the gold leaf, the two beasts' eyes catch the light"
+    },
+    {
+      "id": 2,
+      "section": "Rồng là rắn",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Ban đầu, rồng là rắn. Chữ drákōn của Hy Lạp vừa nghĩa là rồng vừa nghĩa là rắn. Theo thần thoại, Hydra ở hồ Lerna là con rắn nhiều đầu, chặt một đầu mọc ra hai.",
+      "visual": "Bình gốm Hy Lạp, Hydra nhiều đầu trong đầm lầy.",
+      "image_prompt": "ancient Greek black-figure vase painting style scene of a many-headed serpent hydra rising from a misty marsh, terracotta and black colours",
+      "video_prompt": "slow rotation around the vase, the hydra heads seem to sway in the flickering light"
+    },
+    {
+      "id": 3,
+      "section": "Worm phương Bắc",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "archive",
+      "voiceover": "Ở phương Bắc, rồng được gọi là worm, nghĩa là sinh vật dài không chân. Theo truyền thuyết, Fáfnir và con rồng giết Beowulf là những con rắn khổng lồ nằm ngủ trên vàng.",
+      "visual": "Đá khắc Ramsund ở Thụy Điển (ảnh public domain), rồng dạng rắn quấn quanh.",
+      "image_prompt": "Viking age rune stone carving of a long limbless serpent dragon encircling runes, a hero thrusting a sword from below, weathered granite, moss",
+      "video_prompt": "slow pan along the carved serpent band, light raking across the stone surface, mist drifting"
+    },
+    {
+      "id": 4,
+      "section": "Huy hiệu đếm chân",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "archive",
+      "voiceover": "Từ thế kỷ 16, huy hiệu học Anh tách rồng bốn chân khỏi wyvern hai chân. Nhưng ở Đức, rồng bốn chân lại hay được gọi là Lindwurm. Không có một bảng phân loại chung nào cả.",
+      "visual": "Trang sách huy hiệu cổ, các con rồng nhiều kiểu xếp hàng.",
+      "image_prompt": "page of an old heraldry book showing a row of dragon variants side by side: four-legged dragon, two-legged wyvern, wingless lindworm, feathered winged serpent, ink and watercolor on aged paper",
+      "video_prompt": "camera glides along the row of drawings, page corners curl, dust motes in a shaft of light"
+    },
+    {
+      "id": 5,
+      "section": "Game đặt luật",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Những cái tên như wyrm, drake hay wyvern trở thành các loài riêng biệt chủ yếu nhờ fantasy hiện đại, nhất là trò chơi Dungeons and Dragons, nơi rồng lớn dần từ wyrmling đến great wyrm.",
+      "visual": "Bàn chơi nhập vai: xúc xắc, bản đồ, mô hình rồng.",
+      "image_prompt": "tabletop role-playing scene with polyhedral dice, a hand-drawn fantasy map and small painted dragon miniatures of different types, warm lamp light, shallow depth of field",
+      "video_prompt": "a twenty-sided die rolls across the map and stops, camera racks focus to the dragon miniatures"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Rắn khổng lồ, hóa thạch, sao băng, và cây bút của thợ vẽ huy hiệu đã tạo nên rồng phương Tây. Bạn muốn nghe về nhánh rồng nào trước?",
+      "visual": "Bóng các loại rồng bay qua bầu trời hoàng hôn trên lâu đài.",
+      "image_prompt": "silhouettes of a four-legged dragon, a wyvern and a winged serpent flying over a medieval castle at dusk, a meteor streak in the sky",
+      "video_prompt": "silhouettes glide across the sky, the meteor streak fades, camera tilts down to the castle"
+    }
+  ],
+  "youtube": {
+    "title": "Wyvern, Wyrm, Drake… Rồng phương Tây có bao nhiêu loại? #rong #dragon",
+    "description": "Rồng bốn chân, wyvern hai chân, wyrm không chân, amphiptere có cánh lông vũ, lindworm, hydra… Cách phân loại này đến từ đâu: thần thoại, huy hiệu học hay Dungeons & Dragons?",
+    "tags": [
+      "rồng châu âu",
+      "european dragon",
+      "wyvern",
+      "wyrm",
+      "drake",
+      "lindworm",
+      "sinh vật huyền bí",
+      "thần thoại"
+    ],
+    "thumbnail": {
+      "text": "BAO NHIÊU LOẠI RỒNG?",
+      "prompt": "lineup of western dragon types in one consistent dark bronze-green style, four-legged dragon, two-legged wyvern, limbless serpent wyrm, feathered winged serpent, against a stormy sky, space on the left for big text"
+    }
+  },
+  "reel": {
+    "music": "epic dark ambient, trống nhịp đều, tăng dần ở shot đếm chân (YouTube Audio Library: Cinematic)",
+    "caption": "Wyvern, wyrm, drake… phần lớn tên gọi này không đến từ thần thoại mà từ thợ vẽ huy hiệu và luật chơi game 🐉",
+    "hashtags": [
+      "#rong",
+      "#dragon",
+      "#wyvern",
+      "#thanthoai",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để xem từng nhánh rồng: wyvern, wyrm, drake, amphiptere, lindworm.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "✅",
+        "on_screen_text": "ĐẾM CHÂN CON RỒNG",
+        "voiceover": "Đếm chân con rồng này đi.",
+        "image_prompt": "extreme close-up of a dragon's clawed foot gripping the edge of a gilded heraldic shield, bronze-green scales, dramatic side light",
+        "video_prompt": "camera pulls back fast to reveal the shield, a second clawed foot lands beside the first"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "4 CHÂN HAY 2 CHÂN",
+        "voiceover": "Theo huy hiệu học Anh từ thế kỷ 16, bốn chân là dragon, hai chân là wyvern. Nhưng sang Đức hay Pháp, người ta thường gọi chung là rồng.",
+        "image_prompt": "split composition: left a four-legged bat-winged dragon on an English coat of arms, right a two-legged wyvern on a similar shield, both dark bronze-green, aged parchment",
+        "video_prompt": "the two halves slide together, gold leaf glints, slow zoom on the legs"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "RỒNG TỪNG LÀ RẮN",
+        "voiceover": "Còn trong thơ ca Bắc Âu cổ, rồng thường được gọi là worm: một con rắn khổng lồ không chân, không cánh.",
+        "image_prompt": "colossal limbless serpent dragon coiled on a hoard of gold inside a dark burial mound, scales glinting, torch light",
+        "video_prompt": "the serpent slowly tightens its coil, gold coins slide, torch flame flickers"
+      },
+      {
+        "duration_s": 9,
+        "label": "✅",
+        "on_screen_text": "GAME CHUẨN HÓA RỒNG",
+        "voiceover": "Việc chia rồng thành wyvern, wyrm, drake rõ ràng như các loài sinh vật phần lớn là công của fantasy hiện đại, nhất là Dungeons and Dragons.",
+        "image_prompt": "tabletop role-playing table with dice, character sheets and painted dragon miniatures labeled by type, cozy lamp light",
+        "video_prompt": "a die tumbles and stops, miniatures are moved one by one into a neat row"
+      },
+      {
+        "duration_s": 6,
+        "label": "",
+        "on_screen_text": "BẠN CHỌN LOẠI NÀO?",
+        "voiceover": "Nếu được nuôi một con, bạn chọn wyvern, wyrm hay lindworm? Bình luận cho mình biết nhé.",
+        "image_prompt": "three dragon silhouettes, a wyvern, a serpent wyrm and a lindworm with two forelegs, perched on castle battlements at sunset",
+        "video_prompt": "each silhouette turns its head toward the camera in turn, sunset light flares"
+      }
+    ]
+  }
+}

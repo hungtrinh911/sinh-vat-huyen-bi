@@ -1,0 +1,154 @@
+{
+  "slug": "thuong-luong",
+  "title_vi": "Thuồng luồng: vì sao người Việt cổ xăm mình?",
+  "channel": "Vietnam",
+  "format": "Shorts 9:16, ~75s",
+  "creature_design": "Vietnamese thuong luong: huge dark serpentine water monster with scales, small legs, whiskers, lurking in a deep river whirlpool",
+  "image_search": [
+    "Dong Son drum",
+    "Siamese crocodile",
+    "Red River Vietnam"
+  ],
+  "stock_terms": [
+    "red river vietnam",
+    "river whirlpool",
+    "crocodile",
+    "bronze drum",
+    "traditional tattoo"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Hàng nghìn năm trước, người Lạc Việt vẽ lên da mình hình thủy quái. Họ đang trốn ai?",
+      "visual": "Người Lạc Việt xăm mình bên sông.",
+      "image_prompt": "ancient Lac Viet people with body tattoos standing at a river edge at dawn, Dong Son era",
+      "video_prompt": "camera moves across tattooed backs"
+    },
+    {
+      "id": 2,
+      "section": "Thuồng luồng",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Theo dân gian, thuồng luồng là thủy quái hình rắn khổng lồ, ẩn ở vực sâu, khúc sông xoáy, hay lật thuyền và kéo người xuống nước.",
+      "visual": "Bóng thủy quái dưới xoáy nước.",
+      "image_prompt": "huge serpentine shadow coiling under a dark river whirlpool beside a small wooden boat",
+      "video_prompt": "whirlpool spins, boat rocks"
+    },
+    {
+      "id": 3,
+      "section": "Xăm mình",
+      "duration_s": 14,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Truyền thuyết kể người Việt cổ xăm mình hình thủy quái để thuồng luồng tưởng là đồng loại mà không hại. Tục xăm mình của người Lạc Việt được nhắc trong các thư tịch cổ.",
+      "visual": "Hoa văn xăm trên da và hoa văn trống đồng.",
+      "image_prompt": "close-up of ancient Vietnamese serpent tattoo on skin matching patterns on a Dong Son bronze drum",
+      "video_prompt": "pattern glows and moves like water"
+    },
+    {
+      "id": 4,
+      "section": "Lạc Long Quân",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Truyền thuyết còn kể Lạc Long Quân diệt Ngư Tinh, yêu quái dưới biển, để bảo vệ dân lành.",
+      "visual": "Lạc Long Quân chiến đấu với thủy quái.",
+      "image_prompt": "Lac Long Quan, a dragon lord in ancient Vietnamese attire, fighting a giant sea monster in waves",
+      "video_prompt": "waves crash as they clash"
+    },
+    {
+      "id": 5,
+      "section": "Khoa học",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Thuồng luồng không có thật. Nhưng Việt Nam từng có cá sấu nước ngọt và cá sấu nước mặn, cùng trăn và rắn nước lớn. Đó có thể là gốc gác của thủy quái.",
+      "visual": "Cá sấu Xiêm trên bờ sông.",
+      "image_prompt": "Siamese crocodile resting on a muddy Vietnamese riverbank",
+      "video_prompt": "crocodile slides into water"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 9,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Có lẽ thuồng luồng là ký ức của tổ tiên về những hiểm họa thật dưới dòng sông.",
+      "visual": "Sông Hồng lúc hoàng hôn.",
+      "image_prompt": "Red River at sunset with fishing boats, calm but deep water",
+      "video_prompt": "slow pan along the river"
+    }
+  ],
+  "youtube": {
+    "title": "Thuồng luồng: vì sao người Việt cổ xăm mình? #thuồngluồng",
+    "description": "Thuồng luồng trong dân gian, tục xăm mình của người Lạc Việt và nguồn gốc thực tế.",
+    "tags": [
+      "thuồng luồng",
+      "lạc việt",
+      "xăm mình",
+      "truyền thuyết việt nam"
+    ],
+    "thumbnail": {
+      "text": "XĂM ĐỂ SỐNG SÓT?",
+      "prompt": "tattooed ancient Vietnamese warrior facing a giant serpent rising from a river"
+    }
+  },
+  "reel": {
+    "music": "đàn bầu, trống trầm, nhịp dồn",
+    "caption": "Người Việt cổ xăm mình để làm gì? 🐉",
+    "hashtags": [
+      "#thuồngluồng",
+      "#lạcviệt",
+      "#truyềnthuyết",
+      "#kỳbíđấtviệt"
+    ],
+    "cta": "Theo dõi để nghe thêm truyền thuyết Việt.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "XĂM ĐỂ SỐNG SÓT?",
+        "voiceover": "Người Việt cổ xăm mình để sống sót.",
+        "label": "📜",
+        "image_prompt": "ancient tattooed Vietnamese man diving into a dark river",
+        "video_prompt": "splash in slow motion"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "THỦY QUÁI DƯỚI SÔNG",
+        "voiceover": "Theo truyền thuyết, dưới vực sâu có thuồng luồng, thủy quái chuyên lật thuyền.",
+        "label": "📜",
+        "image_prompt": "giant serpent coiling beneath a small boat in a whirlpool",
+        "video_prompt": "serpent circles the boat"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "GIẢ LÀM ĐỒNG LOẠI",
+        "voiceover": "Họ xăm hình thủy quái lên người để thuồng luồng tưởng là đồng loại.",
+        "label": "📜",
+        "image_prompt": "serpent tattoo on a swimmer's back glowing underwater, monster passing by",
+        "video_prompt": "monster swims past peacefully"
+      },
+      {
+        "duration_s": 10,
+        "on_screen_text": "THỦ PHẠM THẬT?",
+        "voiceover": "Còn thủ phạm thật có thể là cá sấu. Việt Nam từng có cả cá sấu nước ngọt lẫn nước mặn.",
+        "label": "✅",
+        "image_prompt": "Siamese crocodile eyes above the water of a Vietnamese river",
+        "video_prompt": "crocodile submerges"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "BẠN NGHĨ SAO?",
+        "voiceover": "Thuồng luồng hay cá sấu? Bạn nghĩ sao?",
+        "label": "",
+        "image_prompt": "river at dusk with a dark shape below",
+        "video_prompt": "shape fades"
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "slug": "long-sinh-cuu-tu",
+  "title_vi": "Long sinh cửu tử: chín con của rồng",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Nine wingless Chinese dragon offspring, each a different hybrid: small yellow dragon with a lute, dragon-headed jackal with a sword, slender beast on a roof corner, small coiled dragon on a bell, calm lion-like beast in incense smoke, turtle carrying a stele, tiger-like guardian, scaly fish-tailed roof dragon, coiled dragon on a stele top; an elegant serpentine wingless father dragon above them",
+  "image_search": [
+    "Nine sons of the dragon",
+    "Hall of Supreme Harmony roof decoration",
+    "Pulao bell"
+  ],
+  "stock_terms": [
+    "forbidden city roof",
+    "temple bell",
+    "stone turtle stele",
+    "incense burner",
+    "chinese palace"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Người ta nói rồng sinh chín con, nhưng không con nào thành rồng, mỗi con một tính.",
+      "visual": "Rồng cha uốn lượn trên mây, chín bóng con thú khác nhau hiện dưới chân.",
+      "image_prompt": "a majestic wingless Chinese dragon coiling through clouds above nine small different dragon-born creatures lined up on a palace roof",
+      "video_prompt": "camera tilts down from the father dragon to the nine creatures"
+    },
+    {
+      "id": 2,
+      "section": "Câu hỏi của hoàng đế",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Tương truyền vua Minh Hiếu Tông hỏi Lý Đông Dương: chín con của rồng là những con gì? Ông không trả lời ngay được, về sau mới chép ra một danh sách.",
+      "visual": "Hoàng đế nhà Minh hỏi một vị quan trong điện.",
+      "image_prompt": "Ming dynasty emperor on a throne questioning a scholar-official holding a tablet, painted dragon scroll behind them",
+      "video_prompt": "the official bows, brush writes nine names on a scroll"
+    },
+    {
+      "id": 3,
+      "section": "Chỉ là tên đồ cổ",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nhưng bản liệt kê sớm nhất, của Lục Dung, có tới mười bốn cái tên, và chính ông nói đó chỉ là tên gọi các loại đồ cổ, không phải con của rồng.",
+      "visual": "Bàn đầy đồ cổ: chuông, lư hương, chuôi kiếm, ngói mái.",
+      "image_prompt": "Ming scholar's desk covered with antiques: a small bronze bell with a dragon loop, a lion incense burner, a sword hilt, a roof tile ornament, ink and scroll",
+      "video_prompt": "slow pan across the antiques, candle flickers"
+    },
+    {
+      "id": 4,
+      "section": "Hai danh sách",
+      "duration_s": 15,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Lý Đông Dương mở đầu bằng Tù Ngưu thích nhạc, Nhai Tí thích sát phạt, Trào Phong thích chỗ hiểm. Dương Thận lại mở đầu bằng con rùa đội bia, và thêm cả Thao Thiết tham ăn.",
+      "visual": "Hai cuộn giấy mở song song, các con thú hiện lên từng con một.",
+      "image_prompt": "two long Chinese scrolls unrolled side by side, ink paintings of different dragon-born creatures appearing on each, a lute dragon, a sword beast, a stone turtle",
+      "video_prompt": "creatures fade in one by one along the scrolls"
+    },
+    {
+      "id": 5,
+      "section": "Trên mái Tử Cấm Thành",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Bạn có thể gặp chúng thật: góc mái Thái Hòa điện có mười con thú, trong đó có Toan Nghê; trên quai chuông chùa là Bồ Lao.",
+      "visual": "Hàng thú lưu ly vàng trên góc mái Thái Hòa điện, rồi quai chuông đồng.",
+      "image_prompt": "row of small yellow glazed roof beast figurines on the corner ridge of the Hall of Supreme Harmony, Forbidden City, blue sky",
+      "video_prompt": "camera glides along the row of figurines"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 10,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Còn Tỳ Hưu, con hay bị gọi là con thứ chín? Không danh sách thời Minh nào có nó. Lần tới thấy mái chùa, bạn thử đếm xem nhé.",
+      "visual": "Tỳ Hưu đứng ngoài vòng chín con, có dấu hỏi.",
+      "image_prompt": "nine dragon-born creatures in a circle of clouds, a small winged lion-like Pixiu standing outside the circle looking in, playful mood",
+      "video_prompt": "the Pixiu tilts its head, clouds swirl"
+    }
+  ],
+  "youtube": {
+    "title": "Chín con của rồng là ai? Mỗi sách kể một kiểu #longsinhcuutu #thầnthoạitrunghoa",
+    "description": "So sánh danh sách Long sinh cửu tử của Lục Dung, Lý Đông Dương, Dương Thận; tìm chín con của rồng trên mái Tử Cấm Thành, quai chuông, chân bia.",
+    "tags": [
+      "long sinh cửu tử",
+      "chín con của rồng",
+      "nine sons of the dragon",
+      "tử cấm thành",
+      "thần thú trung hoa"
+    ],
+    "thumbnail": {
+      "text": "9 CON CỦA RỒNG",
+      "prompt": "a wingless Chinese golden dragon surrounded by nine different small dragon-born creatures, dramatic ink and gold"
+    }
+  },
+  "reel": {
+    "music": "trống trầm gõ chậm, guzheng vào dồn dập từ shot 2, dừng ở shot cuối",
+    "caption": "Rồng sinh chín con, nhưng sách nào cũng kể một danh sách khác. Bạn đã gặp con nào ngoài đời?",
+    "hashtags": [
+      "#longsinhcuutu",
+      "#chíncon",
+      "#tửcấmthành",
+      "#thầnthoạitrunghoa",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Bạn đã thấy con nào trong chín con này ngoài đời? Theo dõi Sơn Hải Kỳ Thú để gặp từng con.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "BẠN ĐÃ GẶP CHÚNG",
+        "voiceover": "Bạn đã gặp các con của rồng rồi đấy.",
+        "label": "✅",
+        "image_prompt": "extreme close-up of a small dragon-shaped bronze loop on top of a temple bell, mist, dramatic light",
+        "video_prompt": "fast zoom out reveals the whole bell"
+    },
+      {
+        "duration_s": 8,
+        "on_screen_text": "TRÊN QUAI CHUÔNG",
+        "voiceover": "Con rồng nhỏ trên quai chuông chùa tên là Bồ Lao, tương truyền thích kêu thật to.",
+        "label": "📜",
+        "image_prompt": "small coiled wingless dragon forming the hanging loop of a large bronze temple bell, its mouth open as if roaring",
+        "video_prompt": "the bell is struck, ripples of sound spread like ink"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "TRÊN MÁI TỬ CẤM THÀNH",
+        "voiceover": "Hàng thú nhỏ trên góc mái Thái Hòa điện có cả Toan Nghê, con thú giống sư tử.",
+        "label": "✅",
+        "image_prompt": "yellow glazed roof beast figurines in a row on a Forbidden City roof corner, a lion-like suanni figure in focus",
+        "video_prompt": "rack focus from figurine to figurine"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "DƯỚI CHÂN BIA",
+        "voiceover": "Con rùa đội bia đá là Bị Hí, thích mang vật nặng.",
+        "label": "📜",
+        "image_prompt": "giant stone dragon-headed turtle carrying a tall stone stele in a temple courtyard, mossy, morning light",
+        "video_prompt": "slow push in on the stone turtle's face"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "MỖI SÁCH MỘT KIỂU",
+        "voiceover": "Nhưng mỗi sách thời Minh kể một danh sách khác, và người ghi sớm nhất còn nói đó chỉ là tên đồ cổ.",
+        "label": "✅",
+        "image_prompt": "Ming scholar frowning at two different scrolls listing dragon-born creatures, ink sketches of the creatures arguing in the margins",
+        "video_prompt": "the ink creatures swap places between the scrolls, light comedic tone"
+      }
+    ]
+  }
+}

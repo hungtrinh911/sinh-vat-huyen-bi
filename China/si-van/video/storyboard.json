@@ -1,0 +1,157 @@
+{
+  "slug": "si-van",
+  "title_vi": "Si Vẫn: con rồng ngoạm nóc cung điện để chống cháy",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Chiwen: fish-bodied hornless Chinese dragon with a huge wide-open mouth biting the end of a roof ridge, short thick body, tail curling upward and inward like a fish tail, glazed golden-yellow and green ceramic texture, a sword hilt on its back, no wings",
+  "image_search": [
+    "Chiwen",
+    "Chiwei roof ornament",
+    "Hall of Supreme Harmony roof"
+  ],
+  "stock_terms": [
+    "forbidden city roof",
+    "glazed roof tiles",
+    "palace fire",
+    "lightning storm",
+    "chinese temple roof"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Trên nóc điện Thái Hòa ở Tử Cấm Thành, có một con quái vật cao 3,4 mét đang ngoạm chặt mái nhà.",
+      "visual": "Cận cảnh đại vẫn vàng trên nóc, trời xanh.",
+      "image_prompt": "a massive golden glazed fish-dragon roof ornament biting the end of the main ridge of a grand imperial hall, blue sky, low angle",
+      "video_prompt": "slow crane up revealing the full ridge and the ornament"
+    },
+    {
+      "id": 2,
+      "section": "Tên gọi",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Đó là Si Vẫn, con của rồng mình cá. Lý Đông Dương nói nó cả đời thích nuốt. Dương Thận lại nói nó thích nhìn xa.",
+      "visual": "Si Vẫn há miệng, mắt nhìn về chân trời.",
+      "image_prompt": "a fish-bodied hornless dragon with an enormous open mouth perched on a palace roof ridge, gazing at distant misty mountains",
+      "video_prompt": "its eyes shift toward the horizon, wind moves the clouds"
+    },
+    {
+      "id": 3,
+      "section": "Nguồn gốc",
+      "duration_s": 14,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Sách đời Đường kể: điện Bách Lương nhà Hán bị cháy, một thầy pháp phương nam nói biển Đông có loài cá đuôi như chim cú, phun sóng là trời mưa. Thế là người ta đặt hình nó lên nóc nhà để trấn lửa.",
+      "visual": "Cung điện Hán bốc cháy, con cá khổng lồ phun sóng.",
+      "image_prompt": "an ancient Han dynasty wooden palace with distant flames at night, a giant sea fish with an owl-like tail leaping from waves and spraying water toward the sky",
+      "video_prompt": "the fish sprays a wave, rain begins to fall and the glow fades"
+    },
+    {
+      "id": 4,
+      "section": "Từ chim đến rồng",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Thời Hán, nó chỉ là cái đuôi chim trên nóc. Đời Đường thành con cá há miệng. Đời Tống thì giống rồng hẳn. Ngay đời Đường đã có người phàn nàn rằng gọi là si vẫn là sai tên.",
+      "visual": "Ba hình trang trí nóc biến đổi nối tiếp.",
+      "image_prompt": "three roof ridge ornaments side by side on a scroll: a bird-tail shaped tile, a fish with open mouth, an ornate dragon, ink wash style",
+      "video_prompt": "morph transition from bird tail to fish to dragon"
+    },
+    {
+      "id": 5,
+      "section": "Thanh kiếm",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Nhìn kỹ lưng nó, bạn sẽ thấy một cái chuôi kiếm. Dân gian kể người ta cắm kiếm để nó không bỏ đi. Chuyện này chưa thấy trong sách cổ.",
+      "visual": "Chuôi kiếm trên lưng đại vẫn.",
+      "image_prompt": "close-up of a sword hilt sticking out of the back of a golden glazed roof dragon ornament, sunset light",
+      "video_prompt": "light glints along the sword hilt"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Một miếng ngói che khe mái, qua hai nghìn năm, thành con của rồng giữ lửa. Lần tới đi chùa, bạn thử nhìn lên hai đầu nóc xem.",
+      "visual": "Si Vẫn trên nóc dưới mưa, chớp xa.",
+      "image_prompt": "a fish-dragon roof ornament on a temple ridge in the rain, distant lightning, calm and protective",
+      "video_prompt": "rain streams off its mouth, lightning flashes far away"
+    }
+  ],
+  "youtube": {
+    "title": "Si Vẫn: con rồng ngoạm nóc Tử Cấm Thành #longsinhcuutu #tửcấmthành",
+    "description": "Si Vẫn (螭吻) và Si Vĩ (鴟尾): từ đuôi chim thời Hán đến con rồng giữ lửa trên nóc điện Thái Hòa.",
+    "tags": [
+      "si vẫn",
+      "si vĩ",
+      "long sinh cửu tử",
+      "chín con của rồng",
+      "tử cấm thành",
+      "điện thái hòa"
+    ],
+    "thumbnail": {
+      "text": "NGOẠM NÓC CUNG ĐIỆN",
+      "prompt": "giant golden fish-dragon biting the roof ridge of a red imperial palace, dramatic sky with lightning"
+    }
+  },
+  "reel": {
+    "music": "tiếng mưa và sấm, trống dồn, guzheng vào khi lửa tắt",
+    "caption": "Năm 727, sét đánh trúng hai con rồng trên nóc một cổng cung Đường. Chúng được đặt lên đó chính là để chống lửa.",
+    "hashtags": [
+      "#sivẫn",
+      "#longsinhcuutu",
+      "#tửcấmthành",
+      "#kiếntrúctrunghoa",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để gặp đủ chín con của rồng.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "SÉT ĐÁNH TRÚNG RỒNG",
+        "voiceover": "Năm 727, sét đánh trúng hai con rồng.",
+        "label": "✅",
+        "image_prompt": "lightning striking two fish-dragon ornaments on the roof of a Tang dynasty city gate at night",
+        "video_prompt": "a bright lightning flash, sparks fly from the roof"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "TRÊN CỔNG HƯNG GIÁO",
+        "voiceover": "Đường hội yếu ghi: năm Khai Nguyên thứ mười lăm, sét đánh hai con si vẫn trên cửa Hưng Giáo của cung Đường.",
+        "label": "✅",
+        "image_prompt": "a Tang dynasty court historian writing by lamplight, through the window a city gate roof with two fish-dragon ornaments in the storm",
+        "video_prompt": "the brush writes as rain streams down the window"
+      },
+      {
+        "duration_s": 10,
+        "on_screen_text": "CÁ GỌI MƯA",
+        "voiceover": "Trớ trêu thay, nó được đặt lên nóc để chống lửa. Sách Đường kể đó là loài cá biển phun sóng là trời mưa.",
+        "label": "📜",
+        "image_prompt": "a giant sea fish with an owl-like tail spraying waves into a stormy sky over the ocean, ink wash style",
+        "video_prompt": "the spray rises and turns into rain clouds"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "CAO 3,4 MÉT",
+        "voiceover": "Ngày nay, con lớn nhất còn lại nằm trên nóc điện Thái Hòa, Tử Cấm Thành: ghép từ mười ba mảnh ngói lưu ly, cao 3,4 mét.",
+        "label": "✅",
+        "image_prompt": "golden glazed fish-bodied dragon ornament biting the ridge of a grand imperial hall, people tiny in the courtyard below",
+        "video_prompt": "pull back from the ornament to show the whole hall"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "NHÌN LÊN NÓC NHÉ",
+        "voiceover": "Lần tới đi chùa, bạn thử nhìn lên hai đầu nóc mái xem.",
+        "label": "",
+        "image_prompt": "looking up at a temple roof ridge with a dragon ornament at each end, soft evening light",
+        "video_prompt": "slow tilt up along the ridge"
+      }
+    ]
+  }
+}

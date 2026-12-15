@@ -1,0 +1,16 @@
+{
+  "video_subject": "Công Phúc: 1.142 con rồng nhả nước ở Tử Cấm Thành",
+  "video_script": "Mỗi trận mưa lớn, quanh điện Thái Hòa có hơn một nghìn cái đầu thú cùng lúc phun nước. Người Bắc Kinh gọi đó là nghìn rồng nhả nước. Theo Bắc Kinh vãn báo, nền ba tầng của Tam Đại Điện có 1.142 đầu thú như vậy. Đuôi thu nước, miệng xả nước, đẩy mưa ra xa khỏi chân nền. Dương Thận thời Minh chép: con thứ sáu của rồng là Công Phúc, tính thích nước, nên đặt trên cột cầu. Ngày nay nhiều người gọi các đầu thú ở Cố Cung bằng tên này. Nhưng tên gọi vẫn còn tranh cãi. Có người gọi chúng là si thủ, nghĩa là đầu rồng không sừng. Còn trong danh sách sớm nhất của Lục Dung, con thích nước ở đầu cầu lại tên là Thao Thiết. Trên trục trung tâm Bắc Kinh, cầu Vạn Ninh có từ thời Nguyên. Tượng thú trấn thủy ở đây được gọi là Công Phúc, có con mang chữ khắc năm Chí Nguyên thứ tư. Dân gian còn dùng chúng làm thước đo nước. Sáu trăm năm qua, cung điện ấy thoát nước mưa một phần nhờ những cái miệng đá nhỏ này. Bạn có muốn xem cảnh nghìn rồng nhả nước một lần không?",
+  "video_terms": [
+    "forbidden city rain",
+    "marble balustrade",
+    "water spout",
+    "stone bridge",
+    "heavy rain"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

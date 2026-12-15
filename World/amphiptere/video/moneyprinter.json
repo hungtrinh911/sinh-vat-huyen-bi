@@ -1,0 +1,16 @@
+{
+  "video_subject": "Amphiptere: con rắn có cánh của huy hiệu châu Âu",
+  "video_script": "Rắn không thể bay. Ấy vậy mà ở Đông Nam Á, có loài rắn phóng mình từ ngọn cây và lượn qua không trung. Người châu Âu tưởng tượng ra một con rắn có cánh thật sự và gọi nó là amphiptere, theo tiếng Hy Lạp nghĩa là hai cánh. Không chân, chỉ có thân rắn và đôi cánh. Hơn hai nghìn năm trước, sử gia Herodotus kể rằng mỗi mùa xuân, rắn có cánh từ Ả Rập bay sang Ai Cập, và đàn cò quăm chờ sẵn ở hẻm núi để chặn chúng lại. Sách thú vật thời Trung cổ còn kể về jaculus, con rắn lao: theo lời kể, nó nấp trên cây rồi phóng xuống như một mũi lao. Bestiary Aberdeen ở Scotland, viết khoảng năm 1200, có hẳn một trang về nó. Trong huy hiệu học, amphiptere rất hiếm. Một ví dụ là dòng họ Potier ở Pháp, có hai con amphiptere trên khiên. Fantasy hiện đại sau đó mới biến nó thành một loài rồng riêng. Rắn có cánh có thể chỉ là tưởng tượng. Nhưng thiên nhiên đã tạo ra rắn lượn và thằn lằn bay. Bạn nghĩ người xưa có từng nghe kể về chúng không?",
+  "video_terms": [
+    "flying snake",
+    "tropical rainforest canopy",
+    "desert sunrise",
+    "medieval manuscript",
+    "ibis flock"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

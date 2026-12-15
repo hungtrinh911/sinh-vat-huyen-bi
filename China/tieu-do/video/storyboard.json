@@ -1,0 +1,156 @@
+{
+  "slug": "tieu-do",
+  "title_vi": "Tiêu Đồ: con của rồng thích đóng cửa",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Jiaotu: shy dragon son with a coiled spiral conch-like shell on its back, small dragon head with short whiskers that can withdraw into the shell, mother-of-pearl and bronze tones; when on a door it appears as a gilded bronze beast mask holding a ring, no wings",
+  "image_search": [
+    "Pushou",
+    "Chinese door knocker",
+    "Forbidden City door"
+  ],
+  "stock_terms": [
+    "door knocker",
+    "red chinese door",
+    "spiral shell",
+    "snail closing",
+    "ancient gate"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Có một con của rồng nhút nhát đến mức chỉ thích đóng cửa. Người thời Minh đặt nó lên cánh cổng.",
+      "visual": "Cánh cổng đỏ khép dần, vòng cửa đồng lấp lánh.",
+      "image_prompt": "a massive red Chinese gate with rows of golden door nails slowly closing, a bronze ring held in a beast mask at the center",
+      "video_prompt": "the gate doors swing shut with a heavy echo"
+    },
+    {
+      "id": 2,
+      "section": "Nguyên văn",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Dương Thận chép: con thứ chín là Tiêu Đồ, hình giống ốc, giống trai, tính thích đóng kín, nên đặt ở đế vòng cửa.",
+      "visual": "Con ốc rồng khép vỏ trên trang sách cổ.",
+      "image_prompt": "a small dragon-headed creature with a spiral conch shell withdrawing into its shell on an old book page, ink wash style",
+      "video_prompt": "the head slowly retracts and the shell closes"
+    },
+    {
+      "id": 3,
+      "section": "Truyền thuyết",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Chuyện kể ông tổ nghề mộc Lỗ Ban thấy một con ốc dưới nước, lấy chân vẽ nó. Con ốc khép vỏ lại, không cách nào mở. Ông bèn theo đó làm cánh cửa đóng thật chặt.",
+      "visual": "Lỗ Ban bên bờ nước nhìn con ốc.",
+      "image_prompt": "an ancient Chinese master carpenter crouching at a riverbank watching a snail close its shell, carpentry tools beside him",
+      "video_prompt": "the snail pulls in and the carpenter smiles thoughtfully"
+    },
+    {
+      "id": 4,
+      "section": "Mâu thuẫn",
+      "duration_s": 13,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nhưng nhìn đế vòng cửa thật thì bạn sẽ thấy mặt quái thú có sừng, mắt lồi, ngậm vòng. Bảo tàng Cleveland còn giữ một chiếc bằng đồng mạ vàng từ thế kỷ sáu.",
+      "visual": "Mặt thú đồng mạ vàng ngậm vòng.",
+      "image_prompt": "a gilded bronze monster mask with curving horns, bulging eyes and flame-like hair holding a ring in its mouth, museum lighting",
+      "video_prompt": "slow orbit around the bronze mask, light glints on the gold"
+    },
+    {
+      "id": 5,
+      "section": "Lời giải",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Lục Dung thời Minh đã tách hai con: Tiêu Đồ giống ốc trên cửa, và một con giống sư tử ở vòng cửa. Về sau, sách phổ thông gộp làm một.",
+      "visual": "Hai con vật đứng cạnh nhau rồi nhập vào nhau.",
+      "image_prompt": "a conch-shelled dragon creature and a lion-like beast mask side by side on a red door, ink wash style",
+      "video_prompt": "the two images blend into one door ornament"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Nhút nhát mà lại là người gác cổng giỏi nhất. Bạn nghĩ cánh cửa nhà mình hợp với Tiêu Đồ, hay một con khác trong chín con của rồng?",
+      "visual": "Tiêu Đồ hé đầu ra khỏi vỏ, cổng đỏ sau lưng.",
+      "image_prompt": "a shy conch-shelled little dragon peeking out of its shell in front of a red gate at dusk",
+      "video_prompt": "it peeks out, blinks, and withdraws"
+    }
+  ],
+  "youtube": {
+    "title": "Tiêu Đồ: con của rồng thích đóng cửa #longsinhcuutu #thầnthú",
+    "description": "Tiêu Đồ (椒圖), con giống ốc trong chín con của rồng, và vì sao vòng cửa thật lại là mặt quái thú.",
+    "tags": [
+      "tiêu đồ",
+      "long sinh cửu tử",
+      "chín con của rồng",
+      "vòng cửa",
+      "lỗ ban"
+    ],
+    "thumbnail": {
+      "text": "ỐC HAY QUỶ?",
+      "prompt": "split image: a shy conch-shelled dragon creature and a fierce gilded bronze beast mask holding a door ring"
+    }
+  },
+  "reel": {
+    "music": "tiếng cửa gỗ kẽo kẹt, gõ vòng cửa ba tiếng, nhạc dây nhẹ",
+    "caption": "Sách nói con của rồng canh cửa giống con ốc. Thế sao vòng cửa nào cũng là mặt quỷ?",
+    "hashtags": [
+      "#tiêuđồ",
+      "#longsinhcuutu",
+      "#lỗban",
+      "#thầnthú",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để gặp đủ chín con của rồng.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "ĐỪNG GÕ CỬA",
+        "voiceover": "Gõ cửa nhà này, bạn sẽ gặp một con của rồng.",
+        "label": "📜",
+        "image_prompt": "a hand reaching for a bronze ring held by a fierce beast mask on a red door, the mask's eyes glinting",
+        "video_prompt": "the hand stops just before touching, the eyes flash"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "SÁCH NÓI: CON ỐC",
+        "voiceover": "Theo Dương Thận, nó tên Tiêu Đồ, hình giống ốc giống trai, chỉ thích đóng kín.",
+        "label": "✅",
+        "image_prompt": "a small dragon-headed creature with a spiral conch shell on an old door, withdrawing shyly",
+        "video_prompt": "the creature tucks into its shell"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "NHƯNG ĐÂY LÀ QUỶ",
+        "voiceover": "Nhưng đế vòng cửa thật là mặt quái thú có sừng, như chiếc đồng mạ vàng thế kỷ sáu ở Bảo tàng Cleveland.",
+        "label": "✅",
+        "image_prompt": "a gilded bronze horned monster mask with bulging eyes holding a ring, dark background",
+        "video_prompt": "dramatic push in on the mask"
+      },
+      {
+        "duration_s": 10,
+        "on_screen_text": "HAI CON BỊ GỘP",
+        "voiceover": "Lục Dung thời Minh từng chép hai con khác nhau: con ốc trên cửa và con giống sư tử ở vòng cửa. Về sau người ta gộp lại.",
+        "label": "✅",
+        "image_prompt": "a conch-shelled dragon creature and a lion-like beast mask merging into one door ornament, ink wash style",
+        "video_prompt": "the two forms swirl together in ink"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "CỬA NHÀ BẠN?",
+        "voiceover": "Cửa nhà bạn có con nào đang canh không?",
+        "label": "",
+        "image_prompt": "a simple modern door with a small brass beast-face door knocker, warm evening light",
+        "video_prompt": "the knocker ring sways slightly"
+      }
+    ]
+  }
+}

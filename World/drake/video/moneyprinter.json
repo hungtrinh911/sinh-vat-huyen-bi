@@ -1,0 +1,16 @@
+{
+  "video_subject": "Firedrake: con rồng lửa hay ngôi sao băng?",
+  "video_script": "Ở Thụy Điển xưa, khi một vệt lửa bay ngang trời đêm, người ta nói: con rồng đang bay về kho báu của nó. Drake là chữ rồng của người Anh cổ, từ draca, gốc Latin draco. Trong bài thơ Beowulf, con rồng cuối cùng được gọi là fýrdraca, nghĩa là rồng lửa. Theo bài thơ, khi kẻ trộm lấy mất chiếc cốc vàng trong gò mộ, con rồng lửa bay ra thiêu rụi nhà cửa xứ Geat. Ở miền bắc nước Đức, dân gian lại kể về Drak: một tiểu yêu giữ nhà, có khi là con mèo đen, có khi là con gà mái đẻ trứng bạc, ban đêm bay qua ống khói như quả cầu lửa, mang của cải về cho chủ. Ngày nay, các nhà nghiên cứu dân gian cho rằng firedrake là cách người xưa giải thích sao băng, thiên thạch cháy sáng và ma trơi. Chữ firedrake trong tiếng Anh từng mang cả nghĩa sao băng. Rồng lửa, sao băng hay tiểu yêu giữ nhà, tất cả cùng một chữ drake. Lần tới thấy sao băng, bạn sẽ ước điều gì?",
+  "video_terms": [
+    "shooting star",
+    "night sky timelapse",
+    "fireball meteor",
+    "swamp at night",
+    "old farmhouse"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

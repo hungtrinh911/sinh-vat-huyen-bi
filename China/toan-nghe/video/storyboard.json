@@ -1,0 +1,156 @@
+{
+  "slug": "toan-nghe",
+  "title_vi": "Toan Nghê: sư tử được nhận làm con của rồng",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Suanni: serene Chinese lion-like beast with a thick curly mane, faint dragon scales along its back and legs, calm half-closed eyes, sitting upright in swirling incense smoke, gilded bronze and jade tones, wingless",
+  "image_search": [
+    "Suanni incense burner",
+    "Chinese lion incense burner",
+    "Manjushri riding lion"
+  ],
+  "stock_terms": [
+    "incense smoke",
+    "stone lion",
+    "buddhist temple",
+    "lion",
+    "silk road"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Trong chín con của rồng có một con vốn là động vật có thật. Nó không phải rồng, mà là sư tử.",
+      "visual": "Sư tử thật hóa thành thú thần bờm xoăn giữa khói hương.",
+      "image_prompt": "a real lion in ink painting gradually transforming into a serene curly-maned Suanni with faint dragon scales sitting in incense smoke",
+      "video_prompt": "brush strokes morph the lion into the mythical beast"
+    },
+    {
+      "id": 2,
+      "section": "Ăn hổ báo",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Từ điển cổ Nhĩ Nhã đã nhắc tới toan nghê, một con thú ăn thịt hổ báo. Về sau, nhà sư Huệ Lâm đời Đường viết: toan nghê chính là sư tử, đến từ Tây Vực.",
+      "visual": "Thẻ tre cổ, hình con thú bờm xoăn vờn hổ báo.",
+      "image_prompt": "ancient Chinese bamboo slips with an ink drawing of a curly-maned lion-like beast calmly facing a retreating tiger and leopard",
+      "video_prompt": "the ink beast roars silently, the tiger backs away"
+    },
+    {
+      "id": 3,
+      "section": "Con đường Tơ lụa",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Trung Quốc không có sư tử hoang dã. Sư tử được sứ thần Trung Á và An Tức đem tới triều Hán làm cống phẩm.",
+      "visual": "Đoàn lạc đà dắt sư tử vào cung Hán.",
+      "image_prompt": "Silk Road caravan with camels and foreign envoys leading a lion on a leash into a Han dynasty palace courtyard, desert light",
+      "video_prompt": "the caravan advances, courtiers stare in awe"
+    },
+    {
+      "id": 4,
+      "section": "Tòa Phật hay lư hương",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Lý Đông Dương nói Toan Nghê thích ngồi, chính là con sư tử dưới tòa Phật. Dương Thận lại gọi là Kim Nghê, thích khói lửa, đặt trên lư hương. Ngày nay hai con được gộp làm một.",
+      "visual": "Bên trái tòa Phật có sư tử, bên phải lư hương sư tử nhả khói.",
+      "image_prompt": "split composition: left a Buddha seated on a throne with lions at its base, right a gilded lion-shaped incense burner with smoke rising from its mouth",
+      "video_prompt": "smoke drifts from the burner across to the Buddha side"
+    },
+    {
+      "id": 5,
+      "section": "Trên mái Tử Cấm Thành",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Bạn còn có thể thấy toan nghê trên mái Thái Hòa điện: nó là con thứ sáu trong hàng mười con thú ở góc mái.",
+      "visual": "Cận cảnh tượng toan nghê lưu ly vàng trên mái.",
+      "image_prompt": "yellow glazed lion-like roof figurine on the corner ridge of the Hall of Supreme Harmony, Forbidden City, blue sky",
+      "video_prompt": "slow push in on the figurine"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 12,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Từ con sư tử phương xa, thành tọa kỵ của Bồ Tát, rồi thành con của rồng. Lần tới thắp hương, bạn thử xem lư hương có hình sư tử không nhé.",
+      "visual": "Toan Nghê ngồi giữa khói hương trong chùa.",
+      "image_prompt": "Suanni sitting calmly in a dim temple, incense smoke coiling around its curly mane, golden candlelight",
+      "video_prompt": "smoke swirls, the beast opens its eyes slowly"
+    }
+  ],
+  "youtube": {
+    "title": "Toan Nghê: con sư tử thành con của rồng #longsinhcuutu #toannghê",
+    "description": "Toan Nghê (狻猊): từ con thú ăn hổ báo trong Nhĩ Nhã, sư tử cống phẩm thời Hán, tòa sư tử của Phật, đến lư hương kim nghê và mái Tử Cấm Thành.",
+    "tags": [
+      "toan nghê",
+      "suanni",
+      "sư tử",
+      "long sinh cửu tử",
+      "lư hương"
+    ],
+    "thumbnail": {
+      "text": "SƯ TỬ HAY RỒNG?",
+      "prompt": "curly-maned lion-like beast with faint dragon scales sitting in incense smoke, half lion half dragon contrast"
+    }
+  },
+  "reel": {
+    "music": "chuông gió và mõ gỗ, nhịp chậm như thiền, tăng nhẹ ở shot 3",
+    "caption": "Con của rồng mà lại là sư tử? Toan Nghê đã đi một chặng đường dài từ Tây Vực tới lư hương nhà bạn.",
+    "hashtags": [
+      "#toannghê",
+      "#sưtử",
+      "#longsinhcuutu",
+      "#thầnthoạitrunghoa",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Lư hương nhà bạn có hình sư tử không? Theo dõi Sơn Hải Kỳ Thú để biết thêm.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "CON RỒNG LÀ SƯ TỬ?",
+        "voiceover": "Con của rồng mà lại là sư tử?",
+        "label": "✅",
+        "image_prompt": "lion face emerging from thick incense smoke, curly mane, golden eyes, faint dragon scales on its brow",
+        "video_prompt": "the face pushes through the smoke toward the camera"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "SƯ TỬ TỪ TÂY VỰC",
+        "voiceover": "Sách đời Đường viết thẳng: toan nghê chính là sư tử, đến từ Tây Vực.",
+        "label": "✅",
+        "image_prompt": "lion walking beside a camel caravan through desert dunes toward Chinese city walls at sunset",
+        "video_prompt": "the caravan crests a dune"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "NGỒI DƯỚI TÒA PHẬT",
+        "voiceover": "Nó thành con sư tử dưới tòa Phật, và tọa kỵ của Bồ Tát Văn Thù.",
+        "label": "✅",
+        "image_prompt": "Bodhisattva Manjushri seated on a blue lion holding a sword, temple statue, candlelight",
+        "video_prompt": "slow tilt from the lion up to the Bodhisattva"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "THÍCH NGỬI KHÓI HƯƠNG",
+        "voiceover": "Thời Minh, Dương Thận gọi nó là Kim Nghê, thích khói lửa, nên đúc thành lư hương sư tử nhả khói.",
+        "label": "📜",
+        "image_prompt": "gilded bronze lion-shaped incense burner with smoke curling out of its open mouth, dark temple altar",
+        "video_prompt": "smoke flows from the mouth in slow motion"
+      },
+      {
+        "duration_s": 7,
+        "on_screen_text": "NHÌN LẠI LƯ HƯƠNG",
+        "voiceover": "Lần tới thắp hương, bạn thử nhìn xem lư hương có hình sư tử không nhé.",
+        "label": "",
+        "image_prompt": "hand placing an incense stick into a small lion-shaped burner on a home altar, warm light",
+        "video_prompt": "smoke rises and briefly forms a lion silhouette"
+      }
+    ]
+  }
+}

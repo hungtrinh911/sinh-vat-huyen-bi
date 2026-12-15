@@ -1,4 +1,5 @@
 # Thao Thiết và Tứ Hung (饕餮 · 四凶)
+> Liên quan: [Long sinh cửu tử](../long-sinh-cuu-tu/README.md), một số dị bản xếp loài này vào chín con của rồng.
 
 > **Tóm tắt:** Tứ Hung là bốn ác thú (hoặc bốn kẻ ác) thời thượng cổ: Hỗn Độn, Cùng Kỳ, Đào Ngột, Thao Thiết. Thao Thiết là kẻ tham ăn; cái tên "thao thiết" về sau được gán cho họa tiết mặt thú trên đồ đồng đời Thương, Chu.
 > **Loại:** thần thoại · **Kết luận khoa học:** không có thật; họa tiết mặt thú trên đồ đồng là di vật có thật, còn cái tên "thao thiết" là do người đời sau đặt.

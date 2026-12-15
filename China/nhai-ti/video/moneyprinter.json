@@ -1,0 +1,16 @@
+{
+  "video_subject": "Nhai Tí: con rồng thù dai nhất",
+  "video_script": "Có một con của rồng mà chỉ cần bạn lườm nó một cái, nó sẽ nhớ suốt đời. Tên nó là Nhai Tí. Trong tiếng Hán cổ, nhai tí nghĩa là trợn mắt giận dữ, và từ này đã có trong sách sử từ thời Hán. Lý Đông Dương xếp nó thứ hai, Dương Thận xếp thứ bảy, nhưng cả hai đều nói như nhau: nó thích sát phạt. Vì vậy người ta khắc nó ở chuôi kiếm, vòng đao: một cái đầu thú ngậm lấy lưỡi gươm, để binh khí thêm uy. Đến nay người Trung Quốc vẫn nói nhai tí tất báo, chỉ kẻ thù dai, một cái lườm cũng phải trả. Thành ngữ có trước, con rồng có sau. Con rồng hiếu chiến nhất được đặt tên theo một cái lườm. Bạn có quen ai giống Nhai Tí không?",
+  "video_terms": [
+    "chinese sword",
+    "ancient weapon",
+    "bronze",
+    "martial arts",
+    "museum armor"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

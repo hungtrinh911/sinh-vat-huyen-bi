@@ -30,12 +30,12 @@ BLOCKED = re.compile(r"(nc|nd|fair use|non-free)", re.I)
 def api(params):
     params = {**params, "format": "json", "formatversion": "2"}
     req = urllib.request.Request(API + "?" + urllib.parse.urlencode(params), headers={"User-Agent": UA})
-    for attempt in range(4):
+    for attempt in range(6):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r)
         except Exception:
-            time.sleep(2 * (attempt + 1))
+            time.sleep(5 * (attempt + 1))
     raise RuntimeError("Commons API không phản hồi")
 
 
@@ -135,7 +135,11 @@ def main():
     a = ap.parse_args()
     folders = [ROOT / f for f in a.folders] or sorted(p.parent.parent for p in ROOT.glob("*/*/video/storyboard.json"))
     for f in folders:
-        process(f, a.per_query, a.max)
+        try:
+            process(f, a.per_query, a.max)
+        except Exception as e:
+            print(f"{f.relative_to(ROOT)}: lỗi {e}, chạy lại sau")
+        time.sleep(2)
 
 
 if __name__ == "__main__":

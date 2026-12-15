@@ -1,0 +1,16 @@
+{
+  "video_subject": "Wyrm: khi rồng còn là một con rắn",
+  "video_script": "Gần một nghìn năm trước, ở Thụy Điển, có người khắc lên vách đá cảnh một chàng trai nấp dưới hố và đâm gươm lên bụng con rồng. Con rồng ấy không có chân. Người Anh cổ gọi nó là wyrm, người Bắc Âu gọi là ormr. Nghĩa gốc là sinh vật dài không chân. Ngày nay ở Na Uy và Thụy Điển, orm vẫn có nghĩa là con rắn. Theo saga, Fáfnir vốn là người lùn, giết cha để chiếm vàng rồi hóa thành rồng-rắn canh kho báu. Sigurd đào hố trên đường nó đi uống nước, nấp bên dưới và hạ nó bằng thanh gươm Gram. Jörmungandr còn lớn hơn: theo thần thoại Bắc Âu, nó quấn quanh cả thế giới và cắn đuôi mình. Ở trận Ragnarök, Thor giết nó, bước thêm chín bước rồi gục vì nọc độc. Ở miền bắc nước Anh, truyền thuyết Lambton Worm kể về một con vật nhỏ như con lươn bị ném xuống giếng, rồi lớn lên quấn quanh cả một ngọn đồi. Ghi chép cổ nhất còn lại về chuyện này là năm 1785. Rồng phương Bắc phun độc trước khi phun lửa, trườn trước khi bay. Có lẽ tổ tiên của nó chỉ là con rắn độc trong rừng. Bạn có sợ rắn không?",
+  "video_terms": [
+    "viking rune stone",
+    "burial mound",
+    "pile of gold coins",
+    "stormy northern sea",
+    "misty river"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

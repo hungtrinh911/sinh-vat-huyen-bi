@@ -1,0 +1,159 @@
+{
+  "slug": "wyrm",
+  "title_vi": "Wyrm: khi rồng còn là một con rắn",
+  "channel": "World",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "colossal limbless wingless serpent dragon, heavy dark slate-grey scales with a pale gold underbelly, wedge-shaped horned head, cold yellow eyes, faint greenish venom mist from its mouth, coiled on a hoard of gold",
+  "image_search": [
+    "Ramsund carving",
+    "Hylestad stave church portal Sigurd",
+    "Lambton Worm"
+  ],
+  "stock_terms": [
+    "viking rune stone",
+    "burial mound",
+    "pile of gold coins",
+    "stormy northern sea",
+    "misty river"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 9,
+      "label": "✅",
+      "source": "archive",
+      "voiceover": "Gần một nghìn năm trước, ở Thụy Điển, có người khắc lên vách đá cảnh một chàng trai nấp dưới hố và đâm gươm lên bụng con rồng. Con rồng ấy không có chân.",
+      "visual": "Đá khắc Ramsund (ảnh Wikimedia Commons), ánh sáng quét ngang.",
+      "image_prompt": "Viking age rock carving on a flat granite outcrop of a long limbless serpent dragon forming a band of runes, a small hero below stabbing upward with a sword, low raking sunlight, moss",
+      "video_prompt": "slow tracking shot along the carved serpent band, sunlight moves across the grooves"
+    },
+    {
+      "id": 2,
+      "section": "Từ nguyên",
+      "duration_s": 11,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Người Anh cổ gọi nó là wyrm, người Bắc Âu gọi là ormr. Nghĩa gốc là sinh vật dài không chân. Ngày nay ở Na Uy và Thụy Điển, orm vẫn có nghĩa là con rắn.",
+      "visual": "Con rắn trườn qua rêu, chuyển dần thành bóng một con rồng-rắn khổng lồ.",
+      "image_prompt": "a small adder sliding across mossy rocks in a Nordic forest, its shadow on the rocks is the shape of a colossal serpent dragon",
+      "video_prompt": "the adder moves forward, its shadow grows and stretches into the giant dragon silhouette"
+    },
+    {
+      "id": 3,
+      "section": "Fáfnir",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Theo saga, Fáfnir vốn là người lùn, giết cha để chiếm vàng rồi hóa thành rồng-rắn canh kho báu. Sigurd đào hố trên đường nó đi uống nước, nấp bên dưới và hạ nó bằng thanh gươm Gram.",
+      "visual": "Con rồng-rắn khổng lồ trườn trên đồng hoang, một bóng người nấp trong hố.",
+      "image_prompt": "colossal limbless slate-grey serpent dragon sliding across a misty heath toward a stream, a young Norse warrior hiding in a pit in its path, sword gleaming",
+      "video_prompt": "the dragon's belly passes over the pit, darkness falls over the hiding warrior, he grips the sword"
+    },
+    {
+      "id": 4,
+      "section": "Rắn thế giới",
+      "duration_s": 12,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Jörmungandr còn lớn hơn: theo thần thoại Bắc Âu, nó quấn quanh cả thế giới và cắn đuôi mình. Ở trận Ragnarök, Thor giết nó, bước thêm chín bước rồi gục vì nọc độc.",
+      "visual": "Rắn khổng lồ quấn quanh đại dương bao quanh trái đất, Thor cầm búa.",
+      "image_prompt": "a world serpent of immense size encircling a misty Norse world ocean and biting its own tail, a tiny figure of Thor with a hammer on a rocky shore, storm light",
+      "video_prompt": "the serpent's coils rise from the waves, lightning strikes from the hammer, sea spray"
+    },
+    {
+      "id": 5,
+      "section": "Lambton Worm",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Ở miền bắc nước Anh, truyền thuyết Lambton Worm kể về một con vật nhỏ như con lươn bị ném xuống giếng, rồi lớn lên quấn quanh cả một ngọn đồi. Ghi chép cổ nhất còn lại về chuyện này là năm 1785.",
+      "visual": "Ngọn đồi xanh có vết rắn quấn quanh, giếng đá cổ.",
+      "image_prompt": "a giant serpent worm coiled several times around a green English hill at dawn, an old stone well in the foreground, a medieval village below",
+      "video_prompt": "the worm's coils slowly tighten around the hill, mist drifts over the village"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Rồng phương Bắc phun độc trước khi phun lửa, trườn trước khi bay. Có lẽ tổ tiên của nó chỉ là con rắn độc trong rừng. Bạn có sợ rắn không?",
+      "visual": "Rồng-rắn khổng lồ cuộn trên vàng trong gò mộ, mắt mở ra.",
+      "image_prompt": "colossal limbless slate-grey serpent dragon coiled on a hoard of gold inside a dark burial mound, a single beam of light, cold yellow eye opening",
+      "video_prompt": "the yellow eye slowly opens, coins slide down the coils, faint green mist curls from its mouth"
+    }
+  ],
+  "youtube": {
+    "title": "Wyrm: trước khi có cánh, rồng là một con rắn #wyrm #fafnir #rong",
+    "description": "Fáfnir, Jörmungandr, Níðhöggr, rồng của Beowulf và Lambton Worm: những con rồng-rắn không chân, phun độc, canh vàng của thế giới German, và dấu vết của chúng trên đá khắc thời Viking.",
+    "tags": [
+      "wyrm",
+      "fafnir",
+      "jormungandr",
+      "lambton worm",
+      "beowulf",
+      "thần thoại bắc âu",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "RỒNG KHÔNG CHÂN",
+      "prompt": "colossal limbless slate-grey serpent dragon coiled on gold in a dark cave, cold yellow eye glaring at the viewer, space on the left for big text"
+    }
+  },
+  "reel": {
+    "music": "nordic dark folk, trống khung chậm, giọng ngân thấp (YouTube Audio Library: Ambient / World)",
+    "caption": "Một con lươn nhỏ bị ném xuống giếng… và lời nguyền chín đời của dòng họ Lambton 🐍",
+    "hashtags": [
+      "#lambtonworm",
+      "#wyrm",
+      "#truyenthuyet",
+      "#england",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để nghe chuyện Fáfnir và Jörmungandr.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "📜",
+        "on_screen_text": "ĐỪNG NÉM XUỐNG GIẾNG",
+        "voiceover": "Đừng bao giờ ném thứ này xuống giếng.",
+        "image_prompt": "a hand dropping a small pale eel-like creature into a dark old stone well, droplets frozen in mid-air",
+        "video_prompt": "the creature falls into darkness, ripples spread, a deep echo"
+      },
+      {
+        "duration_s": 9,
+        "label": "📜",
+        "on_screen_text": "BỎ LỄ ĐI CÂU",
+        "voiceover": "Theo truyền thuyết miền bắc nước Anh, cậu John Lambton trốn lễ nhà thờ đi câu, kéo lên một sinh vật nhỏ như con lươn rồi ném nó xuống giếng.",
+        "image_prompt": "a young medieval English nobleman fishing by a misty river on a Sunday morning, a church spire in the distance, a strange small eel-like creature on his line",
+        "video_prompt": "the line jerks, the boy pulls up the creature, church bells ring in the distance"
+      },
+      {
+        "duration_s": 9,
+        "label": "📜",
+        "on_screen_text": "QUẤN QUANH NGỌN ĐỒI",
+        "voiceover": "Khi anh đi Thập tự chinh, con vật lớn lên, quấn quanh một ngọn đồi và bắt dân làng nộp sữa của chín con bò mỗi ngày.",
+        "image_prompt": "a giant serpent worm coiled around a green hill above a medieval village, villagers carrying milk pails toward a stone trough",
+        "video_prompt": "the worm lowers its head toward the trough, villagers step back, mist rolls"
+      },
+      {
+        "duration_s": 9,
+        "label": "📜",
+        "on_screen_text": "ÁO GIÁP ĐẦY GAI",
+        "voiceover": "John trở về, mặc áo giáp gắn đầy mũi giáo và đánh nó giữa dòng sông, để nước cuốn trôi từng khúc không cho nó liền lại.",
+        "image_prompt": "a knight in armour covered with spear points standing on a rock in a rushing river, a giant pale serpent worm rising from the water before him",
+        "video_prompt": "the worm lunges and coils, the knight braces, the river foams white"
+      },
+      {
+        "duration_s": 8,
+        "label": "📜",
+        "on_screen_text": "LỜI NGUYỀN CHÍN ĐỜI",
+        "voiceover": "Nhưng anh phải giết sinh vật đầu tiên mình gặp. Người chạy ra lại là cha anh. Theo truyền thuyết, dòng họ bị nguyền chín đời.",
+        "image_prompt": "an old nobleman running toward a knight on a riverbank at dusk, the knight lowering his sword in despair, a hunting horn in his hand",
+        "video_prompt": "the knight freezes, the sword slowly lowers, wind blows across the reeds"
+      }
+    ]
+  }
+}

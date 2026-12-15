@@ -1,0 +1,157 @@
+{
+  "slug": "cong-phuc",
+  "title_vi": "Công Phúc: 1.142 con rồng nhả nước ở Tử Cấm Thành",
+  "channel": "China",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Gongfu: water-loving dragon son with a dragon head, long lizard-like body lying flat, webbed clawed feet, smooth wet scales in jade-green and white marble tones, mouth open to spout water, often carved in white marble at the base of balustrade posts, no wings",
+  "image_search": [
+    "Forbidden City drainage dragon heads",
+    "Hall of Supreme Harmony terrace",
+    "Wanning Bridge Beijing"
+  ],
+  "stock_terms": [
+    "forbidden city rain",
+    "marble balustrade",
+    "water spout",
+    "stone bridge",
+    "heavy rain"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Mỗi trận mưa lớn, quanh điện Thái Hòa có hơn một nghìn cái đầu thú cùng lúc phun nước. Người Bắc Kinh gọi đó là nghìn rồng nhả nước.",
+      "visual": "Nền đá trắng ba tầng, hàng trăm vòi nước phun.",
+      "image_prompt": "three-tiered white marble terrace of a grand imperial hall in heavy rain, hundreds of carved dragon heads spouting streams of water in unison",
+      "video_prompt": "slow aerial pull back as water streams arc from every head"
+    },
+    {
+      "id": 2,
+      "section": "Con số",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Theo Bắc Kinh vãn báo, nền ba tầng của Tam Đại Điện có 1.142 đầu thú như vậy. Đuôi thu nước, miệng xả nước, đẩy mưa ra xa khỏi chân nền.",
+      "visual": "Mặt cắt minh họa đường nước qua thân con thú.",
+      "image_prompt": "cutaway illustration of a marble dragon-head drain at the base of a balustrade post, water flowing in at the tail and out of the mouth, ink and blueprint style",
+      "video_prompt": "animated water flows through the channel and out of the mouth"
+    },
+    {
+      "id": 3,
+      "section": "Tên gọi",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Dương Thận thời Minh chép: con thứ sáu của rồng là Công Phúc, tính thích nước, nên đặt trên cột cầu. Ngày nay nhiều người gọi các đầu thú ở Cố Cung bằng tên này.",
+      "visual": "Công Phúc nằm trên cột cầu đá, nước chảy bên dưới.",
+      "image_prompt": "a lizard-bodied dragon with webbed claws lying on a stone bridge pillar above a flowing river, misty morning",
+      "video_prompt": "water ripples beneath, the creature's eyes open slowly"
+    },
+    {
+      "id": 4,
+      "section": "Rối tên",
+      "duration_s": 13,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Nhưng tên gọi vẫn còn tranh cãi. Có người gọi chúng là si thủ, nghĩa là đầu rồng không sừng. Còn trong danh sách sớm nhất của Lục Dung, con thích nước ở đầu cầu lại tên là Thao Thiết.",
+      "visual": "Ba cái tên hiện lên quanh một đầu thú đá.",
+      "image_prompt": "a single carved marble dragon-head drain with three floating ink labels around it, rain falling, ink wash style",
+      "video_prompt": "the labels drift and fade one after another"
+    },
+    {
+      "id": 5,
+      "section": "Cầu Vạn Ninh",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Trên trục trung tâm Bắc Kinh, cầu Vạn Ninh có từ thời Nguyên. Tượng thú trấn thủy ở đây được gọi là Công Phúc, có con mang chữ khắc năm Chí Nguyên thứ tư. Dân gian còn dùng chúng làm thước đo nước.",
+      "visual": "Tượng thú đá nằm bên bờ kênh, nước lấp lánh.",
+      "image_prompt": "a weathered stone water-guardian beast with a dragon head lying on a canal bank beside an old stone bridge in Beijing, willows and calm water",
+      "video_prompt": "the water level rises slightly toward its claws"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Sáu trăm năm qua, cung điện ấy thoát nước mưa một phần nhờ những cái miệng đá nhỏ này. Bạn có muốn xem cảnh nghìn rồng nhả nước một lần không?",
+      "visual": "Mưa tạnh, nắng chiếu nền đá ướt.",
+      "image_prompt": "white marble terrace after rain with small dragon-head drains dripping, sunlight breaking through clouds over golden roofs",
+      "video_prompt": "the last drops fall, sunlight spreads across the stone"
+    }
+  ],
+  "youtube": {
+    "title": "1.142 con rồng nhả nước ở Tử Cấm Thành #longsinhcuutu #côngphúc",
+    "description": "Công Phúc (蚣蝮), con thích nước trong chín con của rồng, hệ thống thoát nước Tam Đại Điện và tượng thú trấn thủy cầu Vạn Ninh.",
+    "tags": [
+      "công phúc",
+      "long sinh cửu tử",
+      "chín con của rồng",
+      "tử cấm thành",
+      "nghìn rồng nhả nước",
+      "cầu vạn ninh"
+    ],
+    "thumbnail": {
+      "text": "NGHÌN RỒNG NHẢ NƯỚC",
+      "prompt": "white marble terrace of the Forbidden City in heavy rain, hundreds of dragon-head drains spouting water, golden roofs above"
+    }
+  },
+  "reel": {
+    "music": "tiếng mưa rào, trống dồn dần, guzheng bật lên khi nước phun",
+    "caption": "Ở Bắc Kinh, có những tượng rồng đá dùng để đo mực nước suốt hàng trăm năm.",
+    "hashtags": [
+      "#côngphúc",
+      "#longsinhcuutu",
+      "#tửcấmthành",
+      "#bắckinh",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để gặp đủ chín con của rồng.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "RỒNG ĐO NƯỚC LŨ",
+        "voiceover": "Con rồng đá này là một cái thước đo lũ.",
+        "label": "📜",
+        "image_prompt": "a stone dragon-headed water beast on a canal bank with water lapping at its claws, dark rain clouds",
+        "video_prompt": "water surges up to its claws, quick zoom on its face"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "NGẬP MÓNG LÀ LŨ",
+        "voiceover": "Ở cầu Vạn Ninh, Bắc Kinh, người ta kể: nước ngập móng là lũ sắp tới, nước xuống tới đầu là kênh quá cạn.",
+        "label": "📜",
+        "image_prompt": "split view of the same stone beast by an old bridge: flood water over its claws, then low water near its head",
+        "video_prompt": "water level slides up and down across the statue"
+      },
+      {
+        "duration_s": 10,
+        "on_screen_text": "TỪ THỜI NGUYÊN",
+        "voiceover": "Cây cầu có từ thời Nguyên. Một con thú mang chữ khắc năm Chí Nguyên thứ tư, nhưng học giả vẫn cãi nhau đó là năm 1267 hay 1338.",
+        "label": "✅",
+        "image_prompt": "close-up of a worn stone beast with faint carved characters on its side, moss and water reflections",
+        "video_prompt": "light sweeps across the carved inscription"
+      },
+      {
+        "duration_s": 10,
+        "on_screen_text": "CON THỨ SÁU",
+        "voiceover": "Người ta gọi nó là Công Phúc. Dương Thận thời Minh chép: con thứ sáu của rồng, tính thích nước, nên đặt trên cột cầu.",
+        "label": "✅",
+        "image_prompt": "a lizard-bodied dragon son with webbed claws lying on a bridge pillar, river mist, ink wash style",
+        "video_prompt": "it slowly lowers its head to drink from the river"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "BẠN ĐÃ THẤY CHƯA?",
+        "voiceover": "Đi Bắc Kinh, bạn nhớ ghé cầu Vạn Ninh xem nó nhé.",
+        "label": "",
+        "image_prompt": "an old single-arch stone bridge in Beijing at dusk with a stone beast by the water, lanterns reflecting",
+        "video_prompt": "slow push in toward the beast as lanterns flicker"
+      }
+    ]
+  }
+}

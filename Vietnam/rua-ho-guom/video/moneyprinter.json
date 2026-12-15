@@ -1,0 +1,16 @@
+{
+  "video_subject": "Rùa thần Hồ Gươm: truyền thuyết và loài rùa sắp biến mất",
+  "video_script": "Một con rùa trong truyền thuyết sáu trăm năm tuổi. Và một loài rùa thật, nay chỉ còn hai cá thể được biết đến trên thế giới. Theo truyền thuyết, Lê Lợi nhận gươm thần đánh thắng quân Minh. Khi vua dạo thuyền trên hồ Tả Vọng, rùa vàng nổi lên đòi lại gươm. Hồ được đổi tên là Hoàn Kiếm. Con rùa thật ở hồ là rùa mai mềm khổng lồ Dương Tử, Rafetus swinhoei, một trong những loài rùa nước ngọt lớn nhất thế giới. Tháng 1 năm 2016, Cụ Rùa cuối cùng của hồ Gươm qua đời. Tiêu bản của cụ và một cá thể chết năm 1967 được gìn giữ ở Hà Nội. Năm 2019, con cái cuối cùng trong vườn thú Tô Châu chết. Năm 2023, con cái duy nhất được biết ngoài tự nhiên chết ở hồ Đồng Mô. Chỉ còn hai con đực được xác nhận. Rùa thần có thể chỉ là truyền thuyết. Nhưng nếu loài rùa thật biến mất, câu chuyện ấy sẽ mất đi một nửa.",
+  "video_terms": [
+    "hoan kiem lake",
+    "hanoi old quarter",
+    "turtle tower",
+    "softshell turtle",
+    "lake morning mist"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-HoaiMyNeural-Female",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

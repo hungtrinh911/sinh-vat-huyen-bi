@@ -1,0 +1,16 @@
+{
+  "video_subject": "Người rừng Việt Nam: Bigfoot trên dãy Ngọc Linh?",
+  "video_script": "Năm 1970, một đoàn khảo sát được cho là mang về từ núi Ngọc Linh những khuôn thạch cao in dấu chân lạ. Người dân Tây Nguyên kể về người rừng: đi hai chân, lông nâu đỏ, sống tách biệt trong rừng sâu, tránh mặt con người. Trong chiến tranh, lính Mỹ ở Sơn Trà, Đà Nẵng, kể bị một loài khỉ lớn ném đá. Họ gọi nó là rock ape. Có tài liệu kể năm 1974 một đoàn do Đại tướng Hoàng Minh Thảo chỉ đạo đã vào rừng tìm kiếm, nhưng không thu được gì. Chưa từng có xương, mẫu DNA hay ảnh xác thực. Khuôn dấu chân chỉ hơi lớn hơn chân người. Vụ ném đá có thể do khỉ vàng, còn rừng tối dễ khiến ta nhìn nhầm gấu hay voọc. Người rừng có thể không có thật. Nhưng những cánh rừng Ngọc Linh vẫn còn rất nhiều điều chưa được khám phá.",
+  "video_terms": [
+    "vietnam jungle",
+    "central highlands",
+    "macaque monkey",
+    "misty mountain forest",
+    "footprint mud"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-HoaiMyNeural-Female",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

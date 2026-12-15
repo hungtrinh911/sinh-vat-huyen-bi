@@ -1,4 +1,5 @@
 # Tỳ Hưu (貔貅 Píxiū)
+> Liên quan: [Long sinh cửu tử](../long-sinh-cuu-tu/README.md), một số dị bản xếp loài này vào chín con của rồng.
 
 > **Tóm tắt:** Thần thú giống sư tử có cánh, theo quan niệm phong thủy chỉ ăn vàng bạc châu báu mà không thải ra, nên được dùng để chiêu tài, giữ của.
 > **Loại:** thần thoại, vật phẩm phong thủy · **Kết luận khoa học:** không có thật.

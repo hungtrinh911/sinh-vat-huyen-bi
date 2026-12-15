@@ -1,0 +1,16 @@
+{
+  "video_subject": "Bệ Ngạn: con của rồng canh cửa nhà ngục",
+  "video_script": "Có một con của rồng không canh cung điện, cũng không canh kho báu. Nó canh cửa nhà ngục. Tên nó là Bệ Ngạn. Dương Thận thời Minh chép: hình giống hổ, có uy lực, nên đặt ở cửa ngục. Lý Đông Dương nói nó cả đời thích kiện tụng. Nhưng hai chữ ấy có trước con thú rất lâu. Sách Khổng Tử gia ngữ kể Khổng Tử giam hai cha con kiện nhau vào cùng một chữ bệ, tức là cùng một nhà ngục. Ngay thời Minh đã có ba cách nói. Lý Đông Dương thấy đầu sư tử, Dương Thận thấy hổ, còn Lục Dung gọi con thú ở cửa ngục là Hiến Chương, thích giam giữ. Ở các huyện nha cổ như Bình Dao, Sơn Tây, người ta giới thiệu hình Bệ Ngạn ở lối vào ngục. Chi tiết này mới thấy trong lời kể du lịch, bạn nên tự kiểm tra khi đến. Một chữ nghĩa là nhà tù, qua nhiều thế kỷ, thành con của rồng. Nếu được chọn, bạn muốn Bệ Ngạn canh cửa nhà mình không?",
+  "video_terms": [
+    "prison gate",
+    "ancient courthouse",
+    "tiger statue",
+    "old wooden door",
+    "chinese ancient town"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

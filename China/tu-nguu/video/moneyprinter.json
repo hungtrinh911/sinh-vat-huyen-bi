@@ -1,0 +1,16 @@
+{
+  "video_subject": "Tù Ngưu: con rồng mê âm nhạc",
+  "video_script": "Trong chín con của rồng, có một con không thích đánh nhau. Nó chỉ thích nghe đàn. Tên nó là Tù Ngưu, nghĩa đen là con trâu bị giam. Vì sao một con rồng mê nhạc lại mang tên ấy, đến nay vẫn chưa rõ. Tù Ngưu đứng đầu danh sách chín con của Lý Đông Dương, một đại thần nhà Minh. Nhưng danh sách phổ biến của Dương Thận lại không có nó. Tương truyền con thú chạm trên đầu cần đàn hồ cầm chính là hình bóng của Tù Ngưu, ngồi đó để được nghe nhạc mãi mãi. Thật ra, đàn chạm đầu thú đã có từ trước. Tù Ngưu chỉ xuất hiện trong sách thời Minh, như một cái tên đặt cho phần trang trí ấy. Rồng sinh chín con, mỗi con một tính. Nếu là con của rồng, bạn sẽ chọn làm Tù Ngưu hay một người anh em hung dữ hơn?",
+  "video_terms": [
+    "erhu",
+    "chinese musician",
+    "traditional instrument",
+    "ming dynasty painting",
+    "temple music"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

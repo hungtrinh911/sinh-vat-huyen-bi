@@ -1,0 +1,16 @@
+{
+  "video_subject": "Phụ Hí: con rồng mê văn chương trên đỉnh bia",
+  "video_script": "Trên đỉnh nhiều tấm bia cổ có những con rồng uốn mình, như đang cúi xuống đọc chữ. Người thời Minh nói đó là một con của rồng mê văn chương. Lý Đông Dương chép: con này cả đời thích văn chương, con rồng ở hai bên bia ngày nay là hình bóng của nó. Nhưng tên Lý Đông Dương dùng cho nó là Bị Hí, đúng cái tên mà Dương Thận dùng cho con rùa ở dưới chân bia. Một cái tên, hai con vật, một trên một dưới. Sách chép lại về sau ghi là Phụ Hí. Có người cho rằng cái tên phổ biến hôm nay sinh ra từ một lần chép nhầm chữ, nhưng điều này chưa được giới học thuật xác nhận. Muốn gặp nó, bạn có thể đến Bi Lâm ở Tây An, nơi lưu giữ hàng loạt bia cổ, có cả bia Cảnh giáo dựng năm 781. Hãy nhìn lên đầu bia. Rồng thì canh của, canh ngục, canh nhà. Chỉ có đứa này ngồi đọc sách. Nếu là con của rồng, bạn muốn làm đứa nào?",
+  "video_terms": [
+    "stone stele",
+    "chinese calligraphy",
+    "ink brush",
+    "stone carving dragon",
+    "museum of steles"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

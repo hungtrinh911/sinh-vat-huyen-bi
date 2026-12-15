@@ -1,0 +1,16 @@
+{
+  "video_subject": "Si Vẫn: con rồng ngoạm nóc cung điện để chống cháy",
+  "video_script": "Trên nóc điện Thái Hòa ở Tử Cấm Thành, có một con quái vật cao 3,4 mét đang ngoạm chặt mái nhà. Đó là Si Vẫn, con của rồng mình cá. Lý Đông Dương nói nó cả đời thích nuốt. Dương Thận lại nói nó thích nhìn xa. Sách đời Đường kể: điện Bách Lương nhà Hán bị cháy, một thầy pháp phương nam nói biển Đông có loài cá đuôi như chim cú, phun sóng là trời mưa. Thế là người ta đặt hình nó lên nóc nhà để trấn lửa. Thời Hán, nó chỉ là cái đuôi chim trên nóc. Đời Đường thành con cá há miệng. Đời Tống thì giống rồng hẳn. Ngay đời Đường đã có người phàn nàn rằng gọi là si vẫn là sai tên. Nhìn kỹ lưng nó, bạn sẽ thấy một cái chuôi kiếm. Dân gian kể người ta cắm kiếm để nó không bỏ đi. Chuyện này chưa thấy trong sách cổ. Một miếng ngói che khe mái, qua hai nghìn năm, thành con của rồng giữ lửa. Lần tới đi chùa, bạn thử nhìn lên hai đầu nóc xem.",
+  "video_terms": [
+    "forbidden city roof",
+    "glazed roof tiles",
+    "palace fire",
+    "lightning storm",
+    "chinese temple roof"
+  ],
+  "video_aspect": "9:16",
+  "video_language": "vi-VN",
+  "voice_name": "vi-VN-NamMinhNeural-Male",
+  "subtitle_enabled": true,
+  "_ghi_chu": "Tham số cho MoneyPrinterTurbo (POST /api/v1/videos). Kiểm tra lại tên trường với phiên bản đang dùng."
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "lindworm",
+  "title_vi": "Lindworm: hộp sọ rồng ở Klagenfurt",
+  "channel": "World",
+  "format": "Shorts 9:16, ~70s",
+  "creature_design": "Central European lindworm: colossal serpent body with dark moss-green scales and a pale underbelly, two powerful clawed forelimbs and no hind legs, no wings, a dark horse-like mane along the spine, broad heavy horned head shaped like a rhinoceros skull, amber eyes",
+  "image_search": [
+    "Lindwurmbrunnen Klagenfurt",
+    "Lindwurm Klagenfurt skull",
+    "Ramsund carving"
+  ],
+  "stock_terms": [
+    "swamp fog",
+    "gravel quarry",
+    "Klagenfurt old town",
+    "museum fossil skull",
+    "pine forest rocks"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 9,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Năm 1335, trong một hố sỏi gần Klagenfurt ở Áo, người ta đào lên một hộp sọ to, có sừng. Ai cũng tin đó là sọ rồng.",
+      "visual": "Công nhân thời Trung cổ trong hố sỏi, hộp sọ lớn lộ ra.",
+      "image_prompt": "medieval workers in a gravel pit uncovering a huge horned fossil skull, the men stepping back in fear, overcast Alpine light",
+      "video_prompt": "gravel slides away revealing the skull, a worker drops his shovel, camera slowly pushes in"
+    },
+    {
+      "id": 2,
+      "section": "Truyền thuyết",
+      "duration_s": 13,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Theo truyền thuyết, một con Lindwurm sống trong đầm lầy, bị đổ lỗi cho những trận lụt làm chết người. Người ta buộc một con bò đực vào sợi xích có móc sắt làm mồi. Con rồng nuốt mồi và mắc câu như một con cá.",
+      "visual": "Đầm lầy sương mù, tháp canh gỗ, con bò đực buộc xích.",
+      "image_prompt": "a foggy medieval swamp with a wooden watchtower, a bull tied to a heavy chain at the water's edge, the dark moss-green lindworm with two clawed forelimbs rising from the reeds",
+      "video_prompt": "the lindworm's maned head emerges from the fog, the chain tightens, reeds sway"
+    },
+    {
+      "id": 3,
+      "section": "Tượng 1590",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "archive",
+      "voiceover": "Năm 1590, Klagenfurt dựng một bức tượng Lindwurm bằng đá nặng khoảng 9 tấn ở giữa thành phố. Nó vẫn đứng đó cho đến hôm nay.",
+      "visual": "Ảnh đài phun nước Lindwurmbrunnen (Wikimedia Commons, giấy phép tự do).",
+      "image_prompt": "Renaissance stone dragon fountain in an Austrian town square, a winged lindworm statue spouting water, pastel baroque buildings, morning light",
+      "video_prompt": "slow crane up around the statue, water glistens, pigeons take off"
+    },
+    {
+      "id": 4,
+      "section": "Bí mật cái đầu",
+      "duration_s": 13,
+      "label": "❓",
+      "source": "ai",
+      "voiceover": "Có giả thuyết cho rằng người tạc tượng đã dựng đầu con rồng theo đúng hộp sọ năm 1335. Nếu đúng, đây có thể là một trong những lần đầu tiên con người phục dựng một con vật đã tuyệt chủng.",
+      "visual": "Hộp sọ đặt cạnh đầu tượng rồng, đường nét chồng lên nhau.",
+      "image_prompt": "a fossil horned skull on a sculptor's workbench next to a half-carved stone dragon head with the same proportions, Renaissance workshop, chisels and sketches",
+      "video_prompt": "a ghostly outline of the skull slides over the stone head and aligns with it, dust in the light"
+    },
+    {
+      "id": 5,
+      "section": "Sự thật",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Thật ra, hộp sọ ấy là của tê giác lông mượt, loài sống ở châu Âu thời Băng hà. Ngày nay nó vẫn được trưng bày trong bảo tàng bang Kärnten.",
+      "visual": "Tê giác lông mượt trên thảo nguyên băng giá; hộp sọ trong tủ kính bảo tàng.",
+      "image_prompt": "a woolly rhinoceros walking through a snowy Ice Age steppe, then a museum display case with its fossil skull under soft spotlight",
+      "video_prompt": "the rhino walks past the camera into a snowstorm, cross-fade to the skull in the glass case"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Một con tê giác thời Băng hà đã trở thành con rồng của cả một thành phố. Bạn nghĩ còn bao nhiêu con rồng trong truyền thuyết thật ra là hóa thạch?",
+      "visual": "Bóng lindworm in lên tường thành Klagenfurt lúc hoàng hôn, chuyển thành bóng tê giác.",
+      "image_prompt": "the shadow of a maned lindworm with two clawed forelimbs cast on an old town wall at sunset, slowly morphing into the shadow of a woolly rhinoceros",
+      "video_prompt": "the shadow morphs from dragon to rhinoceros as the sun sets, warm light fades"
+    }
+  ],
+  "youtube": {
+    "title": "Hộp sọ rồng ở Áo thật ra là của con gì? #lindworm #klagenfurt #rong",
+    "description": "Năm 1335, một hộp sọ có sừng được đào lên gần Klagenfurt và bị coi là sọ rồng. Năm 1590, thành phố dựng tượng Lindwurm. Sự thật: tê giác lông mượt thời Băng hà.",
+    "tags": [
+      "lindworm",
+      "lindwurm",
+      "klagenfurt",
+      "tê giác lông mượt",
+      "hóa thạch",
+      "rồng châu âu",
+      "sinh vật huyền bí"
+    ],
+    "thumbnail": {
+      "text": "SỌ RỒNG CÓ THẬT?",
+      "prompt": "a huge horned fossil skull in the foreground, behind it a stone lindworm dragon statue with the same head shape, dramatic museum lighting, space on the left for big text"
+    }
+  },
+  "reel": {
+    "music": "dark fairy-tale music box, nhịp chậm, đàn dây trầm (YouTube Audio Library: Cinematic / Fairy tale)",
+    "caption": "Truyện cổ tích Đan Mạch: cô dâu của rồng mặc 7 lớp váy… và đó là cách cô sống sót 👗🐉",
+    "hashtags": [
+      "#lindworm",
+      "#cotich",
+      "#fairytale",
+      "#danmach",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để nghe chuyện hộp sọ rồng ở Klagenfurt.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "📜",
+        "on_screen_text": "CƯỚI MỘT CON RỒNG",
+        "voiceover": "Cô gái này sắp cưới một con rồng.",
+        "image_prompt": "a young shepherdess in layered wedding dresses standing before tall castle doors, the shadow of a maned serpent dragon falling across her",
+        "video_prompt": "the doors creak open, candle light spills out, the shadow grows over her"
+      },
+      {
+        "duration_s": 9,
+        "label": "📜",
+        "on_screen_text": "HOÀNG TỬ LINDWORM",
+        "voiceover": "Trong truyện cổ tích Đan Mạch Hoàng tử Lindworm, một hoàng hậu sinh đôi: một hoàng tử và một con lindworm, nửa người nửa rắn.",
+        "image_prompt": "a Scandinavian medieval queen in a candlelit chamber looking at a cradle where a small green serpent creature with a mane curls beside a human baby",
+        "video_prompt": "the small serpent lifts its head, candles flicker, the queen draws back her hand"
+      },
+      {
+        "duration_s": 9,
+        "label": "📜",
+        "on_screen_text": "CÁC CÔ DÂU BIẾN MẤT",
+        "voiceover": "Lớn lên, lindworm đòi được cưới vợ trước em trai. Nhưng những cô dâu đầu tiên đều không bao giờ trở ra khỏi phòng.",
+        "image_prompt": "a long dark castle corridor at night with a single closed bedchamber door, faint green light under the door, a fallen veil on the floor",
+        "video_prompt": "slow dolly toward the door, the green light pulses, the veil stirs in a draft"
+      },
+      {
+        "duration_s": 10,
+        "label": "📜",
+        "on_screen_text": "MỘT VÁY, MỘT LỚP DA",
+        "voiceover": "Cô gái chăn cừu mặc nhiều lớp váy. Mỗi lần con rồng bảo cô cởi một chiếc váy, cô bảo nó lột một lớp da.",
+        "image_prompt": "candlelit bedchamber, a shepherdess calmly removing one of many layered dresses while a moss-green maned serpent dragon with two clawed forelimbs sheds a pale skin beside her",
+        "video_prompt": "a dress falls to the floor, the dragon's old skin peels away in one long translucent ribbon"
+      },
+      {
+        "duration_s": 9,
+        "label": "📜",
+        "on_screen_text": "LỚP DA CUỐI CÙNG",
+        "voiceover": "Sau lớp da cuối cùng, con rồng trở lại thành người. Bạn nghĩ cô gái dũng cảm hay thông minh hơn?",
+        "image_prompt": "dawn light through a castle window, a pile of shed serpent skins on the floor, a young prince and a shepherdess standing hand in hand",
+        "video_prompt": "sunlight slowly fills the room, the shed skins crumble into dust and drift away"
+      }
+    ]
+  }
+}
