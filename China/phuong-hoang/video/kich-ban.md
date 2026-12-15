@@ -21,14 +21,14 @@
 
 ## Cảnh 3 — Hình dáng (00:20–00:33) 📜
 
-**Lời thoại:** Theo cổ thư, nó có đầu gà trống, cổ rắn, cằm én, lưng rùa, đuôi cá, mang năm màu tượng trưng năm đức của Nho gia.
+**Lời thoại:** Quách Phác chú Nhĩ Nhã tả nó: đầu gà, cằm én, cổ rắn, lưng rùa, đuôi cá, năm màu. Sơn Hải Kinh còn nói trên thân nó có vằn thành chữ Đức, Nghĩa, Lễ, Nhân, Tín.
 
 **Hình ảnh:** Cận cảnh phượng hoàng ngũ sắc.
 **Nguồn hình:** ai
 
 ## Cảnh 4 — Tính cách (00:33–00:45) 📜
 
-**Lời thoại:** Phượng hoàng chỉ đậu trên cây ngô đồng, chỉ ăn hạt trúc, chỉ uống nước suối ngọt.
+**Lời thoại:** Trang Tử kể về chim uyên sồ, một loài chim phượng: không phải cây ngô đồng không đậu, không phải hạt trúc không ăn, không phải suối ngọt không uống.
 
 **Hình ảnh:** Cây ngô đồng, rừng trúc, suối.
 **Nguồn hình:** ai

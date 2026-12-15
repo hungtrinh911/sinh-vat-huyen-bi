@@ -56,7 +56,7 @@
       "duration_s": 16,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Năm 1879, một người Cree tên Swift Runner đã giết và ăn thịt chính gia đình mình trong mùa đông đói. Vụ án thường được gắn với cái gọi là Wendigo psychosis.",
+      "voiceover": "Mùa đông 1878 sang 1879, một người Cree tên Swift Runner đã giết chính gia đình mình trong cơn đói, dù kho tiếp tế chỉ cách khoảng bốn mươi cây số. Ông bị treo cổ cuối năm 1879. Vụ án thường được gắn với cái gọi là Wendigo psychosis, một khái niệm nay bị nhiều nhà nghiên cứu nghi ngờ.",
       "visual": "Cabin cô độc trong tuyết.",
       "image_prompt": "lonely log cabin buried in deep snow under a grey sky, no smoke from the chimney",
       "video_prompt": "slow push-in on the dark window"
@@ -67,7 +67,7 @@
       "duration_s": 15,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Ngày nay, nhiều cộng đồng bản địa dùng Wendigo để nói về lòng tham: thứ càng ăn càng đói, càng lấy càng muốn lấy thêm, kể cả tàn phá thiên nhiên.",
+      "voiceover": "Ngày nay, nhiều tác giả bản địa dùng Wendigo để nói về lòng tham: thứ càng ăn càng đói, càng lấy càng muốn lấy thêm, kể cả tàn phá thiên nhiên.",
       "visual": "Rừng bị chặt, bóng Wendigo khổng lồ trên nền trời.",
       "image_prompt": "giant faint silhouette of a gaunt spirit looming over a clear-cut forest at dusk",
       "video_prompt": "silhouette dissolves into clouds"
@@ -98,5 +98,68 @@
       "text": "ĐÓI MÃI KHÔNG NO",
       "prompt": "gaunt grey spirit with sunken eyes in a blizzard behind a lone campfire"
     }
+  },
+  "reel": {
+    "music": "gió bão tuyết, drone trầm, tiếng trống da xa xăm (YouTube Audio Library: Ambient / Cinematic)",
+    "caption": "Wendigo đầu hươu mà bạn thấy khắp mạng là giả. Đây là Wendigo trong truyện kể của người bản địa.",
+    "hashtags": [
+      "#wendigo",
+      "#ojibwe",
+      "#cree",
+      "#tinnguongbandia",
+      "#sinhvathuyenbi",
+      "#truyenthuyet"
+    ],
+    "cta": "Bạn từng nghĩ Wendigo có sừng hươu không? Hãy chia sẻ để nhiều người biết sự thật nhé!",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "WENDIGO KHÔNG CÓ GẠC",
+        "label": "✅",
+        "voiceover": "Wendigo có sừng hươu? Sai hoàn toàn.",
+        "image_prompt": "deer skull with antlers on a dark background crossed out by spreading frost",
+        "video_prompt": "frost cracks across the skull, which shatters into snowflakes"
+      },
+      {
+        "duration_s": 7,
+        "on_screen_text": "KHÔNG CÓ TRONG TRUYỆN XƯA",
+        "label": "✅",
+        "voiceover": "Hình Wendigo đầu hươu bạn thấy khắp mạng không có cơ sở trong truyện kể của người Ojibwe hay Cree.",
+        "image_prompt": "snowy boreal forest at night, an empty clearing with a small campfire, no creature visible",
+        "video_prompt": "fire flickers, wind blows snow across the clearing"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "RA ĐỜI TỪ PHIM 2001",
+        "label": "✅",
+        "voiceover": "Một nghiên cứu năm 2024 lần ra nguồn gốc: Wendigo đầu hươu hoàn chỉnh xuất hiện lần đầu trong một bộ phim kinh dị năm 2001.",
+        "image_prompt": "old film projector beam cutting through darkness in an empty cinema, dust particles in the light",
+        "video_prompt": "projector light flickers, camera drifts along the beam"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "CÀNG ĂN CÀNG ĐÓI",
+        "label": "📜",
+        "voiceover": "Theo truyền thống bản địa, Wendigo gầy trơ xương, da xám tro, mắt lõm sâu. Mỗi lần ăn nó lại lớn thêm, nên không bao giờ no.",
+        "image_prompt": "gaunt emaciated humanoid spirit, ash-grey skin stretched over bones, sunken eyes, frost on its body, standing between trees in a snowy northern forest, no antlers",
+        "video_prompt": "it slowly grows taller as snow swirls around it, camera tilts up"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "LỜI CẢNH BÁO VỀ LÒNG THAM",
+        "label": "✅",
+        "voiceover": "Với nhiều tác giả bản địa ngày nay, Wendigo là lời cảnh báo về lòng tham: thứ càng lấy càng thấy thiếu.",
+        "image_prompt": "giant faint silhouette of a gaunt emaciated spirit with ash-grey skin looming over a clear-cut forest at dusk, no antlers",
+        "video_prompt": "silhouette dissolves into low clouds"
+      },
+      {
+        "duration_s": 5,
+        "on_screen_text": "HÃY KỂ ĐÚNG",
+        "label": "",
+        "voiceover": "Lần tới thấy Wendigo đầu hươu, bạn đã biết sự thật.",
+        "image_prompt": "northern lights over a frozen lake, a single set of footprints in the snow",
+        "video_prompt": "aurora ripples, camera tilts down to the footprints"
+      }
+    ]
   }
 }

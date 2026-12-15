@@ -45,7 +45,7 @@
       "duration_s": 14,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Năm 1994, sự thật được tiết lộ: cái cổ dài trong ảnh 1934 là mô hình gắn trên một chiếc tàu ngầm đồ chơi.",
+      "voiceover": "Năm 1994, sự thật được công bố: cái cổ dài trong ảnh 1934 là mô hình gắn trên một chiếc tàu ngầm đồ chơi.",
       "visual": "Mô hình tàu ngầm đồ chơi có gắn cổ quái vật.",
       "image_prompt": "small toy submarine with a sculpted sea-serpent head attached, on a lake shore, 1930s",
       "video_prompt": "toy bobs on tiny waves, camera tilts to reveal hand holding a string"
@@ -56,7 +56,7 @@
       "duration_s": 16,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Năm 2018, nhóm của Neil Gemmell lấy khoảng 250 mẫu nước để tìm DNA mọi sinh vật trong hồ. Không có DNA bò sát. Nhưng có rất, rất nhiều DNA lươn.",
+      "voiceover": "Năm 2018, nhóm của Neil Gemmell lấy khoảng 250 mẫu nước để tìm DNA mọi sinh vật trong hồ. Không có DNA bò sát. Nhưng có DNA lươn ở gần như mọi điểm lấy mẫu.",
       "visual": "Nhà khoa học lấy mẫu nước trên thuyền.",
       "image_prompt": "scientist on a small boat on Loch Ness lowering a water sampling bottle, grey sky, castle ruins in background",
       "video_prompt": "bottle descends into dark water, bubbles"
@@ -98,5 +98,68 @@
       "text": "NESSIE LÀ LƯƠN?",
       "prompt": "long neck of a lake monster rising from misty Loch Ness, a giant eel silhouette beneath"
     }
+  },
+  "reel": {
+    "music": "dark ambient pulse, nhịp tăng dần, drop nhẹ ở shot twist (YouTube Audio Library: Cinematic / Suspense)",
+    "caption": "Năm 2016, robot thật sự tìm thấy một \"Nessie\" dưới đáy hồ Loch Ness… nhưng không phải con bạn nghĩ đâu 🦕",
+    "hashtags": [
+      "#lochness",
+      "#nessie",
+      "#scotland",
+      "#cryptid",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để xem 250 mẫu nước nói gì về Nessie.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "✅",
+        "on_screen_text": "TÌM THẤY NESSIE",
+        "voiceover": "Năm 2016, robot tìm thấy Nessie dưới đáy hồ.",
+        "image_prompt": "sonar-lit silhouette of a long-necked plesiosaur-like lake creature with small head lying on the dark murky bottom of Loch Ness, underwater robot lights",
+        "video_prompt": "underwater drone glides forward, its lights sweep across the long neck shape, particles drifting"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "LÀ ĐẠO CỤ PHIM",
+        "voiceover": "Nhưng đó là đạo cụ của phim The Private Life of Sherlock Holmes năm 1970. Đạo diễn bỏ hai cái bướu, nó mất cân bằng và chìm khi quay thử.",
+        "image_prompt": "1970 film crew on a boat on Loch Ness launching a large prop of a long-necked plesiosaur-like creature with dark grey-green skin and small head, misty Scottish highlands",
+        "video_prompt": "the prop tilts and slowly sinks beneath the surface as the crew reacts, ripples spread"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "ẢNH 1934 CŨNG GIẢ",
+        "voiceover": "Bức ảnh Nessie nổi tiếng nhất, năm 1934, cũng là đồ giả: một chiếc tàu ngầm đồ chơi gắn cổ mô hình.",
+        "image_prompt": "small toy submarine with a sculpted long neck and small head floating on calm lake water, black and white 1930s photograph look",
+        "video_prompt": "camera pulls back to reveal the tiny scale of the model against the lake, film grain"
+      },
+      {
+        "duration_s": 9,
+        "label": "❓",
+        "on_screen_text": "VẪN Ở DƯỚI HỒ?",
+        "voiceover": "Theo lời kể của những người trong cuộc, khi nghe có người đến, họ dìm mô hình xuống nước. Có lẽ nó vẫn nằm đâu đó dưới hồ.",
+        "image_prompt": "a man's boot pressing a small model with a long neck under the water at the rocky edge of Loch Ness, 1930s clothing, overcast light",
+        "video_prompt": "the model sinks into dark water, bubbles rise, camera tilts down into the depths"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "15 LẦN NĂM 2026",
+        "voiceover": "Năm 2026, sổ ghi chép chính thức có 15 lần nhìn thấy Nessie, tăng từ 6. Nhà thống kê Charles Paxton nói đó chỉ là dao động bình thường.",
+        "image_prompt": "tourists with phones and binoculars on the shore of misty Loch Ness near Urquhart Castle, a dark wake on the water",
+        "video_prompt": "a wake moves across the loch, people point, camera zooms toward the ripples"
+      },
+      {
+        "duration_s": 4,
+        "label": "",
+        "on_screen_text": "DƯỚI ĐÁY CÓ GÌ?",
+        "voiceover": "Theo bạn, dưới đáy hồ còn gì nữa?",
+        "image_prompt": "humps of a long-necked plesiosaur-like lake creature breaking the surface of Loch Ness at dawn, mist, Urquhart Castle silhouette",
+        "video_prompt": "humps slowly submerge, mist rolls over the water"
+      }
+    ]
   }
 }

@@ -45,7 +45,7 @@
       "duration_s": 12,
       "label": "❓",
       "source": "ai",
-      "voiceover": "Tháng 8 năm 1962, một người dùng ống nhòm thấy hai con đuổi nhau dưới hồ. Hơn một trăm người khác cũng nói đã thấy.",
+      "voiceover": "Tháng 8 năm 1962, một người dùng kính viễn vọng thấy hai con đuổi nhau dưới hồ. Hơn một trăm người khác cũng nói đã thấy.",
       "visual": "Đám đông trên bờ chỉ tay.",
       "image_prompt": "crowd on a mountain lake shore pointing at two wakes chasing each other, 1960s",
       "video_prompt": "two wakes cross"
@@ -56,7 +56,7 @@
       "duration_s": 15,
       "label": "❓",
       "source": "ai",
-      "voiceover": "Năm 2007, một phóng viên truyền hình nói đã quay 20 phút video sáu sinh vật giống hải cẩu bơi theo từng cặp, nhanh như du thuyền.",
+      "voiceover": "Năm 2007, một người làm truyền hình ở khu bảo tồn nói đã quay 20 phút video sáu sinh vật giống hải cẩu, bơi song song thành ba cặp.",
       "visual": "Sáu đầu đen bơi song song.",
       "image_prompt": "six dark seal-like heads swimming in parallel pairs across a calm crater lake at dawn",
       "video_prompt": "creatures dive simultaneously"
@@ -67,7 +67,7 @@
       "duration_s": 14,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Các nhà khoa học hoài nghi: hồ lạnh, nghèo thức ăn, và núi lửa từng phun trào dữ dội. Thứ trôi trên mặt hồ có thể chỉ là đá bọt núi lửa.",
+      "voiceover": "Các nhà khoa học hoài nghi: hồ lạnh, đóng băng nửa năm, và núi lửa từng phun trào dữ dội năm 946. Thứ trôi trên mặt hồ có thể chỉ là đá bọt núi lửa.",
       "visual": "Đá bọt núi lửa trôi trên hồ.",
       "image_prompt": "chunks of floating volcanic pumice on a dark lake, steam vents on the crater wall",
       "video_prompt": "pumice bobs and drifts"
@@ -97,5 +97,60 @@
       "text": "QUÁI VẬT NÚI LỬA",
       "prompt": "long-necked creature rising from a blue crater lake ringed by volcanic peaks"
     }
+  },
+  "reel": {
+    "music": "dàn dây trầm + tiếng gió núi lửa, nhịp chậm rồi dồn (nhạc có giấy phép)",
+    "caption": "Hồ Thiên Trì nằm trên miệng một trong những vụ phun trào lớn nhất 2000 năm qua. Vậy mà người ta vẫn nói có thủy quái sống trong đó.",
+    "hashtags": [
+      "#thientri",
+      "#truongbachson",
+      "#thuyquai",
+      "#lochness",
+      "#bian",
+      "#reels"
+    ],
+    "cta": "Theo dõi để xem Thiên Trì đọ sức với hồ Loch Ness.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "HỒ TRÊN MIỆNG NÚI LỬA",
+        "voiceover": "Có một hồ nước nằm ngay trên miệng núi lửa.",
+        "label": "✅",
+        "image_prompt": "deep blue volcanic crater lake surrounded by jagged peaks at 2,189 meters, clouds rolling over the rim, aerial view",
+        "video_prompt": "fast drone dive over the crater rim down toward the water"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "NĂM 946: BÙNG NỔ",
+        "voiceover": "Năm 946, ngọn núi này phun ra khoảng một trăm kilômét khối tro và đá bọt, đủ phủ cả nước Anh ngập đến đầu gối.",
+        "label": "✅",
+        "image_prompt": "colossal volcanic eruption column over a mountain at night in the year 946, ash clouds glowing red, ancient forest below",
+        "video_prompt": "the ash column billows upward, lightning flickers inside the cloud"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "6 CÁI BÓNG",
+        "voiceover": "Năm 2007, một người làm truyền hình ở khu bảo tồn nói đã quay được sáu sinh vật giống hải cẩu, bơi song song thành ba cặp.",
+        "label": "❓",
+        "image_prompt": "six dark seal-like creatures with smooth grey skin and fins swimming in three parallel pairs across a volcanic crater lake at dawn, ripples, seen from a distant ridge",
+        "video_prompt": "the six shapes glide forward leaving V-shaped ripples, then dive"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "CỔ DÀI, VÒNG TRẮNG",
+        "voiceover": "Nhân chứng tả: đầu giống người, cổ dài một mét rưỡi, có vòng trắng quanh cổ. Nhưng chưa ai có bằng chứng rõ ràng.",
+        "label": "❓",
+        "image_prompt": "lake creature with a human-like head on a 1.5 meter neck, white ring at the base of the neck, smooth grey skin, seal-like fins, rising from a misty volcanic crater lake",
+        "video_prompt": "the long neck rises slowly from the water, then sinks back"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "ĐÓNG BĂNG 8 THÁNG",
+        "voiceover": "Hồ đóng băng từ tháng Mười đến tháng Sáu. Các nhà khoa học hỏi: con vật lớn nào sống nổi ở đây?",
+        "label": "✅",
+        "image_prompt": "volcanic crater lake completely frozen and covered in snow under a pale sky, jagged peaks, a single dark crack in the ice",
+        "video_prompt": "snow drifts across the ice, camera slowly pulls back to reveal the whole frozen crater"
+      }
+    ]
   }
 }

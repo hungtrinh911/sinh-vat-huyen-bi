@@ -21,7 +21,7 @@
 
 ## Cảnh 3 — Dấu vết cổ (00:21–00:34) ✅
 
-**Lời thoại:** Hình Chim Sấm xuất hiện ở các di chỉ khảo cổ khoảng 4000 năm qua, từ tranh khắc đá ở Wisconsin đến cột totem bờ Tây Bắc.
+**Lời thoại:** Hình Chim Sấm xuất hiện ở các di chỉ khảo cổ khoảng 4000 năm qua, như tranh khắc đá ở Wisconsin, và vẫn sống trên cột totem bờ Tây Bắc ngày nay.
 
 **Hình ảnh:** Cột totem có Thunderbird trên đỉnh; tranh khắc đá.
 **Nguồn hình:** archive

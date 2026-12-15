@@ -21,16 +21,16 @@
 
 ## Cảnh 3 — Khảo cổ (00:20–00:33) ✅
 
-**Lời thoại:** Ở Bộc Dương, Hà Nam, các nhà khảo cổ tìm thấy hình rồng xếp bằng vỏ trai trong một ngôi mộ khoảng 6000 năm tuổi.
+**Lời thoại:** Ở Bộc Dương, Hà Nam, các nhà khảo cổ tìm thấy hình rồng xếp bằng vỏ trai bên cạnh một bộ xương trong ngôi mộ khoảng 6500 năm tuổi.
 
 **Hình ảnh:** Hình rồng bằng vỏ trai trong mộ cổ.
 **Nguồn hình:** ai
 
 ## Cảnh 4 — Nguồn gốc (00:33–00:47) ✅
 
-**Lời thoại:** Giới học giả đưa ra bốn giả thuyết: rồng sinh ra từ con rắn, từ cá sấu Dương Tử, từ tín ngưỡng thờ sấm sét, và từ thờ thiên nhiên.
+**Lời thoại:** Giới học giả tranh luận: rồng sinh ra từ vật tổ con rắn, từ cá sấu Dương Tử, hay là tổng hợp của nhiều loài bò sát?
 
-**Hình ảnh:** Cá sấu Dương Tử, rắn, tia sét ghép thành rồng.
+**Hình ảnh:** Rắn và cá sấu Dương Tử hòa vào nhau thành rồng.
 **Nguồn hình:** ai
 
 ## Cảnh 5 — Hoàng quyền (00:47–01:01) ✅
@@ -49,7 +49,7 @@
 
 ## Mô tả video (dán lên YouTube)
 
-Hình tượng rồng: khảo cổ Tây Thủy Pha, 4 giả thuyết nguồn gốc và biểu tượng hoàng quyền.
+Hình tượng rồng: khảo cổ Tây Thủy Pha, các giả thuyết nguồn gốc (rắn, cá sấu Dương Tử, tổng hợp) và biểu tượng hoàng quyền.
 
 Nguồn tham khảo: xem README.md của sinh vật này. Nguồn ảnh: xem images/CREDITS.md.
 

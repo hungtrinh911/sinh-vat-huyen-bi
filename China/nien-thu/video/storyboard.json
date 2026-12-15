@@ -97,5 +97,59 @@
       "text": "QUÁI VẬT NGÀY TẾT",
       "prompt": "horned Nian beast fleeing from red lanterns and firecrackers in a snowy village"
     }
+  },
+  "reel": {
+    "music": "trống lân + chiêng + tiếng pháo, nhịp Tết rộn ràng (nhạc có giấy phép)",
+    "caption": "Pháo Tết ban đầu không phải để đuổi con Niên. Sách cổ 1400 năm trước nói nó đuổi một con quỷ núi tên Sơn Tao.",
+    "hashtags": [
+      "#nienthu",
+      "#tetnguyendan",
+      "#phongtuctet",
+      "#thanthoaitrunghoa",
+      "#reels"
+    ],
+    "cta": "Chia sẻ cho người bạn sắp đốt pháo Tết này nhé.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "PHÁO TẾT ĐUỔI AI?",
+        "voiceover": "Bạn nghĩ pháo Tết dùng để đuổi con Niên?",
+        "label": "📜",
+        "image_prompt": "Nian beast: flat-faced lion-like monster with dog body, two long horns, large sharp teeth, recoiling from exploding red firecrackers in a snowy ancient village",
+        "video_prompt": "firecrackers burst in red sparks, the beast flinches backward"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "CON NIÊN SỢ MÀU ĐỎ",
+        "voiceover": "Truyện kể mỗi đêm giao thừa, con Niên lên làng ăn thịt, cho đến khi một ông lão dùng màu đỏ và tiếng nổ đuổi nó đi.",
+        "label": "📜",
+        "image_prompt": "old man in a red robe standing at a village gate covered in red paper scrolls, the Nian beast with two long horns and sharp teeth retreating into snowy darkness",
+        "video_prompt": "red scrolls flutter in the wind, the beast backs away into the dark"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "CHỈ MỚI ~100 NĂM",
+        "voiceover": "Nhưng văn bản sớm nhất nhắc tới con Niên chỉ có từ đầu thế kỷ hai mươi. Sách cổ về Tết không hề có nó.",
+        "label": "✅",
+        "image_prompt": "old Chinese books and scrolls on a wooden desk lit by a candle, pages turning, an empty space on a scroll where a beast painting should be",
+        "video_prompt": "pages flip quickly then stop on a blank page"
+      },
+      {
+        "duration_s": 10,
+        "on_screen_text": "QUỶ NÚI SƠN TAO",
+        "voiceover": "Sách Kinh Sở Tuế Thời Ký, hơn một nghìn bốn trăm năm trước, viết: sáng mồng Một, đốt tre nổ trước sân để xua quỷ dữ Sơn Tao.",
+        "label": "✅",
+        "image_prompt": "ancient Chinese courtyard at dawn on New Year's Day, bamboo stalks cracking and bursting in a bonfire, a shadowy ape-like mountain spirit fleeing over the wall",
+        "video_prompt": "bamboo bursts with sparks, the shadow leaps over the wall and vanishes"
+      },
+      {
+        "duration_s": 7,
+        "on_screen_text": "VƯỢT QUA CON NIÊN",
+        "voiceover": "Con Niên có thể trẻ hơn bạn nghĩ. Nhưng mỗi Tết, người Hoa vẫn gọi là quá niên, vượt qua con Niên.",
+        "label": "📜",
+        "image_prompt": "festive Chinese street at night with red lanterns, couplets and a lion dance, a friendly silhouette of the Nian beast with two long horns watching from a rooftop",
+        "video_prompt": "lanterns sway, the lion dance leaps, camera rises to the rooftop silhouette"
+      }
+    ]
   }
 }

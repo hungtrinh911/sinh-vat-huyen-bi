@@ -35,7 +35,7 @@
 
 ## Cảnh 5 — Khoa học (00:46–01:02) ❓
 
-**Lời thoại:** Các nhà nghiên cứu hoài nghi cho rằng đó có thể là sóng, khúc gỗ trôi, đàn rái cá bơi nối đuôi nhau, hoặc một con cá tầm trắng lớn.
+**Lời thoại:** Các nhà nghiên cứu hoài nghi cho rằng đó có thể là sóng, khúc gỗ chìm, hải ly, hoặc đàn rái cá bơi nối đuôi nhau trông như một con rắn nhiều bướu.
 
 **Hình ảnh:** Đàn rái cá bơi thành hàng.
 **Nguồn hình:** ai

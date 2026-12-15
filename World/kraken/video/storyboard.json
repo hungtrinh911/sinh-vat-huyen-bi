@@ -4,44 +4,163 @@
   "channel": "World",
   "format": "Shorts 9:16, ~75s",
   "creature_design": "colossal giant squid with eight thick arms and two very long feeding tentacles, reddish-purple skin, eye the size of a dinner plate, deep sea",
-  "image_search": ["Kraken Pierre Denys de Montfort", "Architeuthis giant squid", "File:Colossal octopus by Pierre Denys de Montfort.jpg"],
-  "stock_terms": ["deep ocean", "giant squid", "stormy sea ship", "underwater darkness", "sperm whale"],
+  "image_search": [
+    "Kraken Pierre Denys de Montfort",
+    "Architeuthis giant squid",
+    "File:Colossal octopus by Pierre Denys de Montfort.jpg"
+  ],
+  "stock_terms": [
+    "deep ocean",
+    "giant squid",
+    "stormy sea ship",
+    "underwater darkness",
+    "sperm whale"
+  ],
   "scenes": [
-    {"id": 1, "section": "Hook", "duration_s": 8, "label": "📜", "source": "ai",
-     "voiceover": "Hàng trăm năm, thủy thủ Bắc Âu thề đã thấy một hòn đảo biết lặn xuống biển. Họ gọi nó là Kraken.",
-     "visual": "Tàu buồm gỗ giữa bão, mặt biển phồng lên như hòn đảo.",
-     "image_prompt": "18th century wooden sailing ship in a violent storm, the sea surface bulging like a dark island beneath it, giant tentacle tips breaking the waves",
-     "video_prompt": "slow push-in on the ship, waves crashing, a huge dark shape rising under the hull, lightning flashes"},
-    {"id": 2, "section": "Truyền thuyết", "duration_s": 14, "label": "📜", "source": "archive",
-     "voiceover": "Năm 1752, giám mục Na Uy Erik Pontoppidan viết rằng Kraken lớn như một hòn đảo, khi lặn xuống tạo xoáy nước có thể kéo chìm tàu.",
-     "visual": "Tranh cổ Kraken của Pierre Denys de Montfort (public domain), sách cổ.",
-     "image_prompt": "antique engraving style illustration of a colossal octopus attacking a three-masted ship, old book page",
-     "video_prompt": "slow parallax pan across the engraving, paper texture, candle light flicker"},
-    {"id": 3, "section": "Con vật thật", "duration_s": 14, "label": "✅", "source": "ai",
-     "voiceover": "Nhưng Kraken có thể có thật. Mực ống khổng lồ Architeuthis dài tới khoảng 12 mét, có đôi mắt lớn nhất trong giới động vật, to cỡ cái đĩa ăn.",
-     "visual": "Mực khổng lồ trôi trong bóng tối, cận cảnh con mắt.",
-     "image_prompt": "giant squid drifting in the pitch black deep sea, bioluminescent particles, close-up of a huge eye reflecting faint light",
-     "video_prompt": "tentacles slowly unfurl toward the camera, the giant eye blinks into focus, particles drifting"},
-    {"id": 4, "section": "Bằng chứng", "duration_s": 16, "label": "✅", "source": "archive",
-     "voiceover": "Năm 2004, nhà khoa học Nhật Tsunemi Kubodera chụp được mực khổng lồ sống lần đầu tiên. Năm 2012, người ta quay được nó trong môi trường tự nhiên ở độ sâu hàng trăm mét.",
-     "visual": "Tàu lặn, ánh đèn đỏ dưới biển sâu; ảnh tư liệu Smithsonian (xin phép hoặc trích ngắn).",
-     "image_prompt": "small research submersible with red lights descending into the abyss, a giant squid silhouette at the edge of the light",
-     "video_prompt": "submersible lights sweep the darkness, a giant squid arm glides through the beam"},
-    {"id": 5, "section": "Kẻ thù", "duration_s": 12, "label": "✅", "source": "ai",
-     "voiceover": "Kẻ thù của nó là cá nhà táng. Trên da cá nhà táng còn những vết giác hút tròn, dấu tích của những trận chiến dưới đáy biển.",
-     "visual": "Cá nhà táng lặn sâu, cận cảnh vết sẹo tròn.",
-     "image_prompt": "sperm whale diving into the deep, circular sucker scars on its grey skin, shafts of light fading above",
-     "video_prompt": "whale descends past the camera, slow motion, light fades to black"},
-    {"id": 6, "section": "Kết", "duration_s": 11, "label": "", "source": "ai",
-     "voiceover": "Kraken không đánh chìm tàu. Nhưng con quái vật thật vẫn đang sống ở nơi con người hiếm khi chạm tới. Bạn nghĩ biển sâu còn giấu gì nữa?",
-     "visual": "Mặt biển yên lặng lúc bình minh, một xúc tu lặn xuống.",
-     "image_prompt": "calm ocean surface at dawn, a single giant tentacle tip slipping beneath the water",
-     "video_prompt": "gentle waves, the tentacle sinks slowly, camera tilts up to the horizon"}
+    {
+      "id": 1,
+      "section": "Hook",
+      "duration_s": 8,
+      "label": "📜",
+      "source": "ai",
+      "voiceover": "Hàng trăm năm, thủy thủ Bắc Âu thề đã thấy một hòn đảo biết lặn xuống biển. Họ gọi nó là Kraken.",
+      "visual": "Tàu buồm gỗ giữa bão, mặt biển phồng lên như hòn đảo.",
+      "image_prompt": "18th century wooden sailing ship in a violent storm, the sea surface bulging like a dark island beneath it, giant tentacle tips breaking the waves",
+      "video_prompt": "slow push-in on the ship, waves crashing, a huge dark shape rising under the hull, lightning flashes"
+    },
+    {
+      "id": 2,
+      "section": "Truyền thuyết",
+      "duration_s": 14,
+      "label": "📜",
+      "source": "archive",
+      "voiceover": "Năm 1752 đến 1753, giám mục Bergen Erik Pontoppidan viết rằng Kraken lớn như một dải đảo, và nếu tóm được chiến hạm lớn nhất, nó sẽ kéo xuống đáy.",
+      "visual": "Tranh cổ Kraken của Pierre Denys de Montfort (public domain), sách cổ.",
+      "image_prompt": "antique engraving style illustration of a colossal octopus attacking a three-masted ship, old book page",
+      "video_prompt": "slow parallax pan across the engraving, paper texture, candle light flicker"
+    },
+    {
+      "id": 3,
+      "section": "Con vật thật",
+      "duration_s": 14,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Nhưng Kraken có thể có thật. Mực ống khổng lồ Architeuthis dài tới khoảng 12 đến 13 mét, có đôi mắt lớn nhất trong giới động vật, đường kính ít nhất 27 xăng-ti-mét.",
+      "visual": "Mực khổng lồ trôi trong bóng tối, cận cảnh con mắt.",
+      "image_prompt": "giant squid drifting in the pitch black deep sea, bioluminescent particles, close-up of a huge eye reflecting faint light",
+      "video_prompt": "tentacles slowly unfurl toward the camera, the giant eye blinks into focus, particles drifting"
+    },
+    {
+      "id": 4,
+      "section": "Bằng chứng",
+      "duration_s": 16,
+      "label": "✅",
+      "source": "archive",
+      "voiceover": "Năm 2004, nhà khoa học Nhật Tsunemi Kubodera chụp được mực khổng lồ sống lần đầu tiên, ở độ sâu 900 mét. Năm 2012, người ta quay được nó trong môi trường tự nhiên.",
+      "visual": "Tàu lặn, ánh đèn đỏ dưới biển sâu; ảnh tư liệu Smithsonian (xin phép hoặc trích ngắn).",
+      "image_prompt": "small research submersible with red lights descending into the abyss, a giant squid silhouette at the edge of the light",
+      "video_prompt": "submersible lights sweep the darkness, a giant squid arm glides through the beam"
+    },
+    {
+      "id": 5,
+      "section": "Kẻ thù",
+      "duration_s": 12,
+      "label": "✅",
+      "source": "ai",
+      "voiceover": "Kẻ thù của nó là cá nhà táng. Trên da cá nhà táng còn những vết giác hút tròn, dấu tích của những trận chiến dưới đáy biển.",
+      "visual": "Cá nhà táng lặn sâu, cận cảnh vết sẹo tròn.",
+      "image_prompt": "sperm whale diving into the deep, circular sucker scars on its grey skin, shafts of light fading above",
+      "video_prompt": "whale descends past the camera, slow motion, light fades to black"
+    },
+    {
+      "id": 6,
+      "section": "Kết",
+      "duration_s": 11,
+      "label": "",
+      "source": "ai",
+      "voiceover": "Kraken không đánh chìm tàu. Nhưng con quái vật thật vẫn đang sống ở nơi con người hiếm khi chạm tới. Bạn nghĩ biển sâu còn giấu gì nữa?",
+      "visual": "Mặt biển yên lặng lúc bình minh, một xúc tu lặn xuống.",
+      "image_prompt": "calm ocean surface at dawn, a single giant tentacle tip slipping beneath the water",
+      "video_prompt": "gentle waves, the tentacle sinks slowly, camera tilts up to the horizon"
+    }
   ],
   "youtube": {
     "title": "Kraken có thật? Quái vật biển cuối cùng cũng bị camera bắt gặp #kraken #quaivat",
     "description": "Từ truyền thuyết Bắc Âu đến mực ống khổng lồ Architeuthis: chuyện gì là thật, chuyện gì là phóng đại?",
-    "tags": ["kraken", "mực khổng lồ", "giant squid", "quái vật biển", "sinh vật huyền bí", "cryptid"],
-    "thumbnail": {"text": "KRAKEN CÓ THẬT?", "prompt": "giant squid eye and tentacles wrapping around a sinking sailing ship, dramatic split light, space on the left for big text"}
+    "tags": [
+      "kraken",
+      "mực khổng lồ",
+      "giant squid",
+      "quái vật biển",
+      "sinh vật huyền bí",
+      "cryptid"
+    ],
+    "thumbnail": {
+      "text": "KRAKEN CÓ THẬT?",
+      "prompt": "giant squid eye and tentacles wrapping around a sinking sailing ship, dramatic split light, space on the left for big text"
+    }
+  },
+  "reel": {
+    "music": "dark ambient pulse, nhịp tăng dần, drop nhẹ ở shot twist (YouTube Audio Library: Cinematic / Suspense)",
+    "caption": "Người làm Kraken nổi tiếng khắp thế giới lại nghĩ nó là… một con cua khổng lồ 🦀🐙",
+    "hashtags": [
+      "#kraken",
+      "#giantsquid",
+      "#quaivatbien",
+      "#cryptid",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để xem khoảnh khắc Kraken thật bị camera bắt gặp.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "✅",
+        "on_screen_text": "KRAKEN LÀ CON CUA?",
+        "voiceover": "Người viết về Kraken nổi tiếng nhất lại nghĩ nó là con cua.",
+        "image_prompt": "18th-century bishop's desk with quill and old book open to an engraving of a giant crab-like sea monster, candle light, a map of the Norwegian coast",
+        "video_prompt": "candle flickers, page turns by itself to reveal the engraving, slow push-in"
+      },
+      {
+        "duration_s": 8,
+        "label": "📜",
+        "on_screen_text": "CÂU CÁ TRÊN LƯNG",
+        "voiceover": "Theo lời ngư dân Na Uy mà giám mục Erik Pontoppidan ghi lại năm 1752 đến 1753, Kraken to như một dải đảo, và ngư dân còn liều câu cá ngay trên lưng nó.",
+        "image_prompt": "small 18th-century Norwegian fishing boats over a vast dark shape just below the sea surface that looks like a chain of small islands, fish jumping, grey northern sky",
+        "video_prompt": "the island shapes slowly sink, water starts to swirl around the boats"
+      },
+      {
+        "duration_s": 7,
+        "label": "✅",
+        "on_screen_text": "CUA, BẠCH TUỘC, SAO BIỂN?",
+        "voiceover": "Ông đoán Kraken là cua khổng lồ, rồi bạch tuộc, rồi một loài sao biển nhiều tay. Không phải mực.",
+        "image_prompt": "antique naturalist engraving style plate showing a giant crab, an octopus and a many-armed basket star side by side, aged paper",
+        "video_prompt": "slow pan across the three engravings, paper texture, gentle parallax"
+      },
+      {
+        "duration_s": 9,
+        "label": "✅",
+        "on_screen_text": "MẮT 27 CM",
+        "voiceover": "Thủ phạm thật có lẽ là mực ống khổng lồ: dài tới 12, 13 mét, mắt to ít nhất 27 xăng-ti-mét. Năm 2004 nó lần đầu bị chụp ảnh sống ở độ sâu 900 mét.",
+        "image_prompt": "colossal giant squid with eight thick arms and two very long feeding tentacles, reddish-purple skin, eye the size of a dinner plate, deep sea, lit by a single camera strobe",
+        "video_prompt": "squid's huge eye turns toward the camera, tentacles uncoil toward the lens, strobe flash"
+      },
+      {
+        "duration_s": 9,
+        "label": "✅",
+        "on_screen_text": "2025: LẦN ĐẦU QUAY",
+        "voiceover": "Tháng 3 năm 2025, người ta lần đầu quay được mực khổng lồ Nam Cực sống trong tự nhiên. Chỉ là một con non dài khoảng 30 xăng-ti-mét, ở độ sâu 600 mét.",
+        "image_prompt": "small translucent juvenile colossal squid drifting in the black deep sea near Antarctic waters, lit by the lights of a robotic submersible",
+        "video_prompt": "the juvenile squid spreads its arms and drifts slowly, submersible lights sweep, marine snow falls"
+      },
+      {
+        "duration_s": 4,
+        "label": "",
+        "on_screen_text": "BIỂN SÂU CÒN GÌ?",
+        "voiceover": "Bạn nghĩ biển sâu còn giấu con quái vật nào?",
+        "image_prompt": "giant squid silhouette with very long tentacles rising beneath a tiny sailing ship seen from far below, deep blue light",
+        "video_prompt": "camera drifts upward from the abyss toward the ship's shadow, tentacles trail past the lens"
+      }
+    ]
   }
 }

@@ -67,7 +67,7 @@
       "duration_s": 16,
       "label": "❓",
       "source": "ai",
-      "voiceover": "Các nhà nghiên cứu hoài nghi cho rằng đó có thể là sóng, khúc gỗ trôi, đàn rái cá bơi nối đuôi nhau, hoặc một con cá tầm trắng lớn.",
+      "voiceover": "Các nhà nghiên cứu hoài nghi cho rằng đó có thể là sóng, khúc gỗ chìm, hải ly, hoặc đàn rái cá bơi nối đuôi nhau trông như một con rắn nhiều bướu.",
       "visual": "Đàn rái cá bơi thành hàng.",
       "image_prompt": "line of otters swimming one behind another on a lake, looking like a serpent from far away",
       "video_prompt": "camera zooms out, otters merge into a serpent shape"
@@ -98,5 +98,68 @@
       "text": "NESSIE CỦA CANADA",
       "prompt": "serpent humps rising from a sunny Canadian lake with mountains behind"
     }
+  },
+  "reel": {
+    "music": "tiếng nước vỗ, ambient hồ đêm, sáo trầm nhẹ (YouTube Audio Library: Ambient)",
+    "caption": "Người bản địa bên hồ Okanagan nói: đừng gọi nó là Ogopogo. Vì sao?",
+    "hashtags": [
+      "#ogopogo",
+      "#okanagan",
+      "#syilx",
+      "#thuyquai",
+      "#sinhvathuyenbi",
+      "#canada"
+    ],
+    "cta": "Bạn nghĩ nên gọi sinh vật này bằng tên nào? Bình luận cho mình biết nhé!",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "ĐỪNG GỌI LÀ OGOPOGO",
+        "label": "✅",
+        "voiceover": "Người bản địa bên hồ nói: đừng gọi nó là Ogopogo.",
+        "image_prompt": "serpentine lake creature up to 15 meters long, smooth dark skin, several humps above the calm water of a mountain lake at dusk",
+        "video_prompt": "humps glide across the water, ripples spread toward the camera"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "TÊN TỪ MỘT BÀI HÁT",
+        "label": "✅",
+        "voiceover": "Cái tên Ogopogo lấy từ một bài hát vui ở hội trường âm nhạc Anh, được hát ở thị trấn Vernon năm 1924. Đọc xuôi hay ngược đều giống nhau.",
+        "image_prompt": "vintage 1920s music hall stage with a piano and warm footlights, empty audience seats",
+        "video_prompt": "stage lights flicker on, camera dollies toward the piano"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "ĐẤNG THIÊNG TRONG NƯỚC",
+        "label": "📜",
+        "voiceover": "Người Syilx gọi đó là en-ha-ha-ít-cu, nghĩa là có một đấng thiêng trong nước. Theo tín ngưỡng của họ, đó là linh thể bảo vệ nước, không phải quái vật.",
+        "image_prompt": "calm Okanagan lake at sunrise surrounded by dry hills, a faint glowing serpentine shape with smooth dark skin deep beneath the surface",
+        "video_prompt": "light ripples across the water, the shape glides slowly and fades"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "ĐO LẠI NĂM 2005",
+        "label": "❓",
+        "voiceover": "Năm 1968, Art Folden quay được một vệt sóng lớn trên hồ. Nhưng năm 2005, đo lại thực địa cho thấy vật thể ở gần bờ hơn nhiều, tức là nhỏ hơn nhiều.",
+        "image_prompt": "grainy 1960s home movie frame of a long wake on a lake seen from a highway pull-off, film scratches",
+        "video_prompt": "film flickers, the wake moves across the frame"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "LỄ VẬT CHO HỒ",
+        "label": "✅",
+        "voiceover": "Đến nay, người Syilx vẫn dâng lễ vật cho hồ mỗi mùa xuân và mùa thu, cầu cho nước luôn sạch.",
+        "image_prompt": "women singing on a lakeshore at dawn seen from behind, mist on the water, mountains in the distance, respectful documentary style",
+        "video_prompt": "mist drifts across the lake, soft morning light grows"
+      },
+      {
+        "duration_s": 4,
+        "on_screen_text": "BẠN GỌI LÀ GÌ?",
+        "label": "",
+        "voiceover": "Quái vật, hay người bảo vệ của hồ?",
+        "image_prompt": "wide view of Okanagan lake at blue hour with a single canoe on still water",
+        "video_prompt": "slow pull-back, canoe glides silently"
+      }
+    ]
   }
 }

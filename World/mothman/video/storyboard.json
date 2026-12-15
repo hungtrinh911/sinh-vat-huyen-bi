@@ -34,7 +34,7 @@
       "duration_s": 12,
       "label": "❓",
       "source": "ai",
-      "voiceover": "Họ đang ở khu TNT, một kho thuốc nổ bỏ hoang từ Thế chiến II gần Point Pleasant, West Virginia. Trong những tháng sau, hàng chục người kể đã thấy nó.",
+      "voiceover": "Họ đang ở khu TNT, một nhà máy thuốc nổ bỏ hoang từ Thế chiến II gần Point Pleasant, West Virginia. Trong 13 tháng sau, hàng chục người kể đã thấy nó.",
       "visual": "Lô cốt bê tông bỏ hoang trong rừng đêm.",
       "image_prompt": "abandoned concrete WWII explosives bunkers covered in vines at night, fog",
       "video_prompt": "camera drifts between bunkers, a winged shadow passes overhead"
@@ -43,9 +43,9 @@
       "id": 3,
       "section": "Tên gọi",
       "duration_s": 10,
-      "label": "✅",
+      "label": "❓",
       "source": "ai",
-      "voiceover": "Báo chí đặt tên nó là Mothman, người bướm, theo trào lưu phim Batman trên truyền hình lúc đó.",
+      "voiceover": "Báo chí gọi nó là Mothman, người bướm, một cái tên được cho là lấy cảm hứng từ trào lưu Batman lúc đó.",
       "visual": "Trang báo cũ với tiêu đề lớn.",
       "image_prompt": "1960s small-town newspaper front page with a dramatic headline about a winged creature",
       "video_prompt": "slow push-in on the headline"
@@ -56,7 +56,7 @@
       "duration_s": 15,
       "label": "✅",
       "source": "archive",
-      "voiceover": "Ngày 15 tháng 12 năm 1967, cầu Silver Bridge sập trong giờ cao điểm. 46 người chết. Từ đó, người ta tin Mothman là điềm báo.",
+      "voiceover": "Ngày 15 tháng 12 năm 1967, cầu Silver Bridge sập trong giờ cao điểm. 46 người chết. Từ đó, nhiều người tin Mothman là điềm báo.",
       "visual": "Cầu treo trên sông Ohio ban đêm; ảnh tư liệu cầu sập.",
       "image_prompt": "steel suspension bridge over a river at dusk with rush hour traffic, a winged silhouette perched on the tower",
       "video_prompt": "bridge sways, lights flicker, silhouette spreads its wings"
@@ -67,7 +67,7 @@
       "duration_s": 16,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Nguyên nhân sập cầu là một thanh liên kết thép bị nứt. Còn Mothman? Nhà sinh học Robert Smith cho rằng đó là sếu đồi cát, cao gần bằng người, quanh mắt có mảng đỏ.",
+      "voiceover": "Nguyên nhân sập cầu là một thanh liên kết thép có vết khuyết tật nhỏ. Còn Mothman? Nhà sinh học Robert Smith cho rằng đó là sếu đồi cát, cao gần bằng người, quanh mắt có mảng đỏ.",
       "visual": "Sếu đồi cát dang cánh trong ánh đèn pha.",
       "image_prompt": "sandhill crane with red forehead spreading wide wings in car headlights at night",
       "video_prompt": "crane takes off, wings fill the frame"
@@ -98,5 +98,68 @@
       "text": "ĐIỀM BÁO?",
       "prompt": "winged dark figure with glowing red eyes standing on a bridge tower above a river at night"
     }
+  },
+  "reel": {
+    "music": "dark ambient pulse, nhịp tăng dần, drop nhẹ ở shot twist (YouTube Audio Library: Cinematic / Suspense)",
+    "caption": "46 người chết vì một vết nứt chỉ 2,5 mm. Nhưng cả thị trấn lại đổ lỗi cho \"người bướm\" 🦋",
+    "hashtags": [
+      "#mothman",
+      "#pointpleasant",
+      "#silverbridge",
+      "#cryptid",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để xem toàn bộ hồ sơ Mothman.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "✅",
+        "on_screen_text": "VẾT NỨT 2,5 MM",
+        "voiceover": "Một khuyết tật sâu 2,5 mi-li-mét đã giết 46 người.",
+        "image_prompt": "extreme macro close-up of a tiny crack in a rusted steel eyebar link of a 1920s suspension bridge, cold night light",
+        "video_prompt": "macro push along the crack as it slowly widens, metal groans, flakes of rust fall"
+      },
+      {
+        "duration_s": 8,
+        "label": "❓",
+        "on_screen_text": "NÓ ĐUỔI THEO XE",
+        "voiceover": "Đêm 15 tháng 11 năm 1966, hai cặp vợ chồng ở Point Pleasant kể bị một sinh vật cánh lớn, mắt đỏ đuổi theo xe.",
+        "image_prompt": "tall humanoid figure about 2 meters with huge moth-like wings spread, no visible neck, two glowing red eyes, dark grey body, flying low behind a 1960s car on a dark country road",
+        "video_prompt": "car speeds toward the camera, the winged figure keeps pace behind it, headlights flare"
+      },
+      {
+        "duration_s": 8,
+        "label": "📜",
+        "on_screen_text": "13 THÁNG SAU",
+        "voiceover": "Theo truyền thuyết, nó là điềm báo. 13 tháng sau, ngày 15 tháng 12 năm 1967, cầu Silver Bridge sập giữa giờ cao điểm.",
+        "image_prompt": "1960s steel suspension bridge over the Ohio River at dusk crowded with cars, a dark winged figure with red eyes perched on top of a bridge tower",
+        "video_prompt": "slow zoom toward the tower, the figure spreads its wings and the bridge begins to shudder"
+      },
+      {
+        "duration_s": 9,
+        "label": "✅",
+        "on_screen_text": "THỦ PHẠM: THANH THÉP",
+        "voiceover": "Cuộc điều tra kéo dài 3 năm chỉ ra: thanh liên kết thép số 330 gãy vì một khuyết tật sâu khoảng 2,5 mi-li-mét. Không phải quái vật.",
+        "image_prompt": "engineers in 1960s clothing examining a broken steel eyebar on a workshop floor, investigation report and blueprints on a table",
+        "video_prompt": "camera tracks along the broken eyebar to the engineer's hand pointing at the fracture"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "CÚ KHỔNG LỒ",
+        "voiceover": "Tháng 12 năm 1966, một con cú tuyết lớn bị bắn ở Point Pleasant. Đến nay nó vẫn được trưng bày ở Bảo tàng Mothman.",
+        "image_prompt": "taxidermy snowy owl with wings spread in a glass display case in a small town museum, dim spotlight",
+        "video_prompt": "slow push-in on the owl's eyes, spotlight reflection glints"
+      },
+      {
+        "duration_s": 4,
+        "label": "",
+        "on_screen_text": "TRÙNG HỢP?",
+        "voiceover": "Điềm báo hay trùng hợp? Bạn nghĩ sao?",
+        "image_prompt": "tall humanoid figure with huge folded moth-like wings, no visible neck, two glowing red eyes, dark grey body, standing in fog at the edge of an abandoned World War II munitions bunker",
+        "video_prompt": "red eyes fade out in the fog, only darkness remains"
+      }
+    ]
   }
 }

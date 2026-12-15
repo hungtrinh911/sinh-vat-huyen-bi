@@ -45,7 +45,7 @@ brush sweeps away soil revealing shells
 
 Ảnh (text-to-image, 9:16):
 ```
-Chinese alligator, a snake and a lightning bolt merging into the shape of a dragon in ink, traditional Chinese ink wash painting blended with cinematic realism, gongbi details, misty mountains, red and gold accents, rice paper texture, epic lighting, ultra detailed
+a Chinese alligator and a coiled snake merging into the shape of a long serpentine Chinese dragon in ink, traditional Chinese ink wash painting blended with cinematic realism, gongbi details, misty mountains, red and gold accents, rice paper texture, epic lighting, ultra detailed
 ```
 Chuyển động (image-to-video, 5s):
 ```

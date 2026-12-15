@@ -56,7 +56,7 @@
       "duration_s": 15,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Hạm đội Trịnh Hòa đến Malindi, nay thuộc Kenya, và mang về một con hươu cao cổ. Triều đình gọi nó là kỳ lân, điềm lành cho hoàng đế Vĩnh Lạc.",
+      "voiceover": "Sứ thần Malindi, nay thuộc Kenya, gặp hạm đội Trịnh Hòa ở Bengal và tặng một con hươu cao cổ. Nó được đưa về Nam Kinh, triều đình gọi là kỳ lân, điềm lành cho hoàng đế Vĩnh Lạc.",
       "visual": "Thuyền báu khổng lồ cập bến châu Phi.",
       "image_prompt": "massive Ming treasure ship anchored off an East African coast, a giraffe on the shore",
       "video_prompt": "ship sails sway, giraffe walks toward the boat"
@@ -86,7 +86,7 @@
   ],
   "youtube": {
     "title": "Hoàng đế Trung Hoa nhận được kỳ lân... từ châu Phi #kỳlân #qilin",
-    "description": "Kỳ lân trong Xuân Thu, Khổng Tử và con hươu cao cổ của Trịnh Hòa năm 1414.",
+    "description": "Kỳ lân trong Kinh Thi, Xuân Thu, Khổng Tử và con hươu cao cổ đến Nam Kinh năm 1414.",
     "tags": [
       "kỳ lân",
       "qilin",
@@ -97,5 +97,68 @@
       "text": "KỲ LÂN = HƯƠU CAO CỔ?",
       "prompt": "giraffe wearing Ming dynasty silk standing in a palace with a glowing qilin spirit behind it"
     }
+  },
+  "reel": {
+    "music": "guzheng dồn dập trên nền trống trầm, nhạc tension tăng dần, dừng đột ngột ở shot cuối",
+    "caption": "Năm 481 trước Công nguyên, người ta bắt được một con kỳ lân. Hai năm sau, Khổng Tử qua đời.",
+    "hashtags": [
+      "#kỳlân",
+      "#qilin",
+      "#khổngtử",
+      "#xuânthu",
+      "#thầnthoại",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Bạn nghĩ kỳ lân là điềm lành hay điềm gở? Bình luận cho mình biết nhé.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "BẮT ĐƯỢC KỲ LÂN",
+        "voiceover": "Năm 481 trước Công nguyên, nước Lỗ bắt được một con kỳ lân.",
+        "label": "✅",
+        "image_prompt": "a gentle qilin with deer-like scaled body, single horn and flowing mane caught in hunters' ropes in an autumn forest, Spring and Autumn period hunters",
+        "video_prompt": "the qilin lifts its head sadly as ropes tighten, leaves fall"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "CHỈ MỘT NGƯỜI NHẬN RA",
+        "voiceover": "Con lân bị bắt trong một cuộc đi săn. Theo Tả Truyện, chính Khổng Tử là người nhận ra: đây là lân.",
+        "label": "✅",
+        "image_prompt": "Confucius in robes kneeling before a captured qilin with single horn and ox tail, recognizing it, onlookers puzzled behind",
+        "video_prompt": "slow push-in on Confucius' face as realization dawns"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "BỘ SỬ DỪNG LẠI",
+        "voiceover": "Truyền thống kể ông coi đó là điềm mình sắp mất. Kinh Xuân Thu kết thúc ở câu: đi săn phía tây, bắt được lân.",
+        "label": "📜",
+        "image_prompt": "bamboo slips of the Spring and Autumn Annals on a desk, a brush laid down beside the final characters, candle burning low",
+        "video_prompt": "the brush is set down, candle flame flickers and goes out"
+      },
+      {
+        "duration_s": 7,
+        "on_screen_text": "HAI NĂM SAU...",
+        "voiceover": "Hai năm sau, năm 479 trước Công nguyên, Khổng Tử qua đời.",
+        "label": "✅",
+        "image_prompt": "an empty study in ancient Lu with a lone qilin silhouette in the mist outside the window",
+        "video_prompt": "mist drifts in through the window, the silhouette fades"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "KỲ LÂN TỪ CHÂU PHI",
+        "voiceover": "Gần 1900 năm sau, một kỳ lân khác đến Trung Hoa. Lần này là một con hươu cao cổ châu Phi, năm 1414.",
+        "label": "✅",
+        "image_prompt": "a giraffe being led by an attendant into the Ming court at Nanjing, officials bowing, its spots subtly painted like qilin scales",
+        "video_prompt": "giraffe walks forward slowly, officials kneel in waves"
+      },
+      {
+        "duration_s": 5,
+        "on_screen_text": "ĐIỀM LÀNH HAY ĐIỀM GỞ?",
+        "voiceover": "Bạn nghĩ kỳ lân là điềm lành hay điềm gở? Bình luận cho mình biết nhé.",
+        "label": "",
+        "image_prompt": "qilin standing on auspicious clouds, deer-like scaled body, single horn, gentle eyes looking at the viewer",
+        "video_prompt": "clouds swirl around its hooves, it turns toward camera"
+      }
+    ]
   }
 }

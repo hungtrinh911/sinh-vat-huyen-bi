@@ -23,7 +23,7 @@
       "duration_s": 8,
       "label": "❓",
       "source": "ai",
-      "voiceover": "Ngày 20 tháng 10 năm 1967, ở Bluff Creek, California, hai người đàn ông quay được 59 giây khiến cả thế giới tranh cãi.",
+      "voiceover": "Ngày 20 tháng 10 năm 1967, ở Bluff Creek, California, hai người đàn ông quay được gần 60 giây phim khiến cả thế giới tranh cãi.",
       "visual": "Rừng gỗ đỏ, máy quay phim 16mm cũ.",
       "image_prompt": "vintage 16mm film camera on a log beside a creek in a misty redwood forest, 1960s",
       "video_prompt": "camera slowly pushes toward the creek bank, film grain flicker, fog drifting"
@@ -45,7 +45,7 @@
       "duration_s": 13,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Năm 1958, báo Humboldt Times đưa tin về những dấu chân khổng lồ ở một công trường. Cái tên Bigfoot ra đời từ đó.",
+      "voiceover": "Năm 1958, công nhân Jerry Crew tìm thấy những dấu chân khổng lồ ở một công trường gỗ. Báo Humboldt Times đưa tin, và cái tên Bigfoot ra đời.",
       "visual": "Dấu chân lớn trên bùn, công trường gỗ thập niên 50.",
       "image_prompt": "giant humanlike footprints in fresh mud next to a 1950s logging bulldozer",
       "video_prompt": "camera tracks along the footprints, shallow depth of field"
@@ -56,7 +56,7 @@
       "duration_s": 14,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Năm 2002, khi Ray Wallace qua đời, gia đình ông nói chính ông đã làm những dấu chân đó bằng một đôi chân gỗ.",
+      "voiceover": "Năm 2002, sau khi Ray Wallace qua đời, gia đình ông công bố một bộ chân gỗ chạm khắc và nói chính ông đã làm những dấu chân đó.",
       "visual": "Đôi chân gỗ khắc hình bàn chân lớn.",
       "image_prompt": "pair of carved wooden giant feet with straps lying on a workbench, dramatic side light",
       "video_prompt": "slow rotate around the wooden feet, dust particles in light"
@@ -67,7 +67,7 @@
       "duration_s": 16,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Năm 2014, các nhà di truyền học phân tích lông được cho là của người vượn. Tất cả đều thuộc loài đã biết: gấu, sói, bò, cả người. Chưa từng có một bộ xương Bigfoot.",
+      "voiceover": "Năm 2014, các nhà di truyền học phân tích 30 mẫu lông được cho là của người vượn. Tất cả thuộc loài đã biết: gấu, ngựa, bò, chó sói, cả người. Chưa từng có một bộ xương Bigfoot.",
       "visual": "Phòng thí nghiệm DNA, sợi lông dưới kính hiển vi.",
       "image_prompt": "scientist examining a single brown hair under a microscope in a modern genetics lab",
       "video_prompt": "monitor shows DNA sequence scrolling, focus pull to the scientist"
@@ -98,5 +98,68 @@
       "text": "BIGFOOT CÓ THẬT?",
       "prompt": "huge hairy ape-man walking across a forest clearing, looking back over its shoulder, grainy film look"
     }
+  },
+  "reel": {
+    "music": "dark ambient pulse, nhịp tăng dần, drop nhẹ ở shot twist (YouTube Audio Library: Cinematic / Suspense)",
+    "caption": "Đoạn phim Bigfoot nổi tiếng nhất thế giới có thể có một \"bản chạy thử\" quay từ năm 1966? 🎞️ Phim tài liệu 2026 vừa làm cộng đồng săn Bigfoot dậy sóng.",
+    "hashtags": [
+      "#bigfoot",
+      "#sasquatch",
+      "#cryptid",
+      "#bian",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để xem tập đầy đủ về đoạn phim 1967. Bình luận: thật hay giả?",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "BIGFOOT CÓ BẢN NHÁP?",
+        "label": "❓",
+        "voiceover": "Đoạn phim Bigfoot nổi tiếng nhất có thể có một bản nháp.",
+        "image_prompt": "grainy 16mm film frame of a massive hairy bipedal ape-man, 2.5 meters tall, dark reddish-brown fur, long arms, conical head, walking across a creek bed and glancing back over its shoulder, Pacific Northwest forest, 1967 home movie look",
+        "video_prompt": "the figure turns its head toward the camera mid-stride, heavy film grain and gate weave, abrupt freeze frame at the end"
+      },
+      {
+        "duration_s": 7,
+        "label": "✅",
+        "on_screen_text": "59,5 GIÂY NĂM 1967",
+        "voiceover": "Ngày 20 tháng 10 năm 1967, Roger Patterson và Bob Gimlin quay 954 khung hình ở Bluff Creek, California. Khoảng 59 giây rưỡi.",
+        "image_prompt": "two cowboys on horseback beside a creek in a misty redwood forest, one holding a vintage 16mm film camera, 1960s, Northern California",
+        "video_prompt": "slow dolly forward between the horses, fog drifting over the creek, subtle film flicker"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "HỌ ĐANG QUAY PHIM",
+        "voiceover": "Chi tiết ít người biết: vài tháng trước đó, Patterson đang quay một phim dàn dựng về cuộc săn Bigfoot, với bạn bè đóng vai.",
+        "image_prompt": "1960s amateur film set in a forest, cowboys in costume gathered around a tripod-mounted 16mm camera, a director pointing at the trees, warm late-afternoon light",
+        "video_prompt": "handheld camera circles the small film crew, director gestures toward the forest, lens flare through trees"
+      },
+      {
+        "duration_s": 10,
+        "label": "❓",
+        "on_screen_text": "CUỘN PHIM 1966?",
+        "voiceover": "Năm 2026, phim tài liệu Capturing Bigfoot công bố một cuộn phim được cho là tráng năm 1966, quay một Bigfoot gầy hơn trong rừng. Đạo diễn gọi đó là bản chạy thử. Chưa có kiểm chứng độc lập.",
+        "image_prompt": "old metal 16mm film canister opened on a workbench, a strip of film held up to a lamp showing a thinner hairy bipedal ape-man with dark reddish-brown fur and long arms walking among trees, Pacific Northwest forest in the frames",
+        "video_prompt": "camera pushes in on the film strip as light passes through it, frames flicker to life one by one"
+      },
+      {
+        "duration_s": 8,
+        "label": "❓",
+        "on_screen_text": "AI TRONG BỘ ĐỒ?",
+        "voiceover": "Bob Heironimus nói chính ông mặc bộ đồ, nhưng lời kể của ông nhiều lần không khớp. Còn Bob Gimlin vẫn luôn phủ nhận có dàn dựng.",
+        "image_prompt": "empty dark reddish-brown furry ape costume hanging on a wooden hook in a dim barn, conical head mask on a shelf, single beam of light",
+        "video_prompt": "slow push-in on the costume, dust floating in the light beam, shadow of a person passing across the wall"
+      },
+      {
+        "duration_s": 4,
+        "label": "",
+        "on_screen_text": "BẠN TIN AI?",
+        "voiceover": "Gần 60 năm sau, bạn tin đoạn phim là thật hay giả?",
+        "image_prompt": "silhouette of a massive hairy bipedal ape-man with long arms and conical head standing at the edge of a foggy Pacific Northwest forest at dusk",
+        "video_prompt": "figure slowly steps back into the fog and vanishes, camera holds on the empty trees"
+      }
+    ]
   }
 }

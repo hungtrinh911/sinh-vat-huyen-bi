@@ -23,7 +23,7 @@
       "duration_s": 8,
       "label": "❓",
       "source": "ai",
-      "voiceover": "Năm 1995, ở Puerto Rico, đàn dê chết hàng loạt với những vết thủng nhỏ ở cổ. Người ta nói chúng bị hút cạn máu.",
+      "voiceover": "Năm 1995, ở Puerto Rico, gia súc chết với những vết thủng nhỏ ở cổ. Người ta nói chúng bị hút cạn máu.",
       "visual": "Chuồng dê ban đêm, đèn pin.",
       "image_prompt": "goat pen at night in rural Puerto Rico, flashlight beam on an empty broken fence",
       "video_prompt": "flashlight sweeps, something moves in the dark"
@@ -34,7 +34,7 @@
       "duration_s": 13,
       "label": "❓",
       "source": "ai",
-      "voiceover": "Một phụ nữ ở Canóvanas, Madelyne Tolentino, mô tả sinh vật đi hai chân, mắt to, gai dọc lưng. Mô tả này thành hình mẫu Chupacabra.",
+      "voiceover": "Tháng 8 năm đó, một phụ nữ ở Canóvanas, Madelyne Tolentino, mô tả sinh vật đi hai chân, mắt to, gai dọc lưng. Mô tả này thành hình mẫu Chupacabra.",
       "visual": "Sinh vật gai lưng đứng ở bìa rừng.",
       "image_prompt": "spiny bipedal creature with large dark eyes standing at the edge of tropical forest at night",
       "video_prompt": "creature tilts its head, quills rise along its back"
@@ -67,7 +67,7 @@
       "duration_s": 15,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Còn Chupacabra ở Texas? Đó là chó sói đồng bị ghẻ nặng, rụng hết lông, da dày nhăn nheo. Máu gia súc cũng không bị hút: sau khi chết, máu đông lại.",
+      "voiceover": "Còn Chupacabra ở Texas? Xét nghiệm DNA cho thấy đó là chó sói đồng bị ghẻ nặng, rụng hết lông, da dày nhăn nheo. Và xác gia súc khi khám nghiệm vẫn còn nhiều máu.",
       "visual": "Chó sói đồng bị ghẻ trong đồng cỏ khô.",
       "image_prompt": "hairless coyote with thick wrinkled grey skin from mange walking in dry Texas brush",
       "video_prompt": "coyote looks at camera then trots away"
@@ -97,5 +97,68 @@
       "text": "SINH RA TỪ PHIM?",
       "prompt": "spiny alien-like creature with big eyes behind a goat fence at night, film reel in corner"
     }
+  },
+  "reel": {
+    "music": "dark ambient pulse, nhịp tăng dần, drop nhẹ ở shot twist (YouTube Audio Library: Cinematic / Suspense)",
+    "caption": "Quái vật hút máu nổi tiếng nhất châu Mỹ có thể đã bước ra từ… một rạp chiếu phim năm 1995 🎬",
+    "hashtags": [
+      "#chupacabra",
+      "#puertorico",
+      "#cryptid",
+      "#quaivat",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để xem toàn bộ cuộc điều tra Chupacabra.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "✅",
+        "on_screen_text": "QUÁI VẬT TỪ RẠP PHIM",
+        "voiceover": "Con quái vật này có thể bước ra từ rạp phim.",
+        "image_prompt": "spiny bipedal creature about 1.2 meters tall, large dark almond eyes, grey skin, row of quills down its back, clawed hands, standing in the flickering light of an old movie theater projector beam",
+        "video_prompt": "projector light flickers across the creature, it tilts its head toward the camera, dust in the beam"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "TÊN TỪ RADIO",
+        "voiceover": "Năm 1995, gia súc ở Puerto Rico chết với vết thủng nhỏ. Cái tên Chupacabra, kẻ hút máu dê, được cho là do một danh hài đặt ra trên radio.",
+        "image_prompt": "1990s radio studio in San Juan, a microphone with an on-air light, newspaper about dead goats on the desk, tropical night outside the window",
+        "video_prompt": "on-air light switches on, slow push-in on the microphone"
+      },
+      {
+        "duration_s": 9,
+        "label": "❓",
+        "on_screen_text": "NHÂN CHỨNG ĐẦU TIÊN",
+        "voiceover": "Tháng 8 năm 1995, bà Madelyne Tolentino kể thấy một sinh vật đi hai chân, mắt to, gai dọc lưng ở Canóvanas.",
+        "image_prompt": "spiny bipedal creature about 1.2 meters tall with large dark almond eyes, grey skin and quills down its back, glimpsed through a window of a small Puerto Rican house at night, palm trees",
+        "video_prompt": "curtain moves in the breeze, the creature turns and leaps out of view"
+      },
+      {
+        "duration_s": 9,
+        "label": "✅",
+        "on_screen_text": "BÀ ĐÃ XEM SPECIES",
+        "voiceover": "Nhà điều tra Benjamin Radford phát hiện bà đã xem phim Species vài tuần trước đó. Quái vật trong phim giống mô tả của bà đến kinh ngạc.",
+        "image_prompt": "investigator's desk with a witness sketch of a spiny big-eyed creature placed next to a generic 1995 sci-fi movie ticket and VHS tape, notes and a magnifying glass",
+        "video_prompt": "camera slides from the sketch to the movie ticket, a hand circles matching details in red pen"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "CHỈ LÀ CHÓ SÓI ĐỒNG",
+        "voiceover": "Còn xác Chupacabra ở Texas? DNA cho thấy là chó sói đồng bị ghẻ nặng. Và gia súc khám nghiệm vẫn còn nhiều máu.",
+        "image_prompt": "hairless coyote with grey wrinkled skin suffering from mange standing in dry Texas brush at dusk, documentary wildlife photo",
+        "video_prompt": "coyote sniffs the air and trots away into the brush"
+      },
+      {
+        "duration_s": 4,
+        "label": "",
+        "on_screen_text": "BẠN CÓ TIN?",
+        "voiceover": "Bạn còn tin có Chupacabra không?",
+        "image_prompt": "spiny bipedal creature with large dark almond eyes and quills down its back silhouetted behind a goat fence under a full moon",
+        "video_prompt": "moonlight dims behind clouds, the silhouette vanishes"
+      }
+    ]
   }
 }

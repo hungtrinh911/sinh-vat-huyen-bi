@@ -42,7 +42,7 @@
 
 ## Cảnh 6 — Kết (01:03–01:15) 
 
-**Lời thoại:** Ngày nay Flatwoods có ghế khổng lồ hình quái vật và cả một bảo tàng. Một con cú đã làm nên huyền thoại.
+**Lời thoại:** Ngày nay Flatwoods có ghế khổng lồ hình quái vật và cả một bảo tàng. Rất có thể, một con cú đã làm nên huyền thoại.
 
 **Hình ảnh:** Ghế khổng lồ hình quái vật.
 **Nguồn hình:** ai

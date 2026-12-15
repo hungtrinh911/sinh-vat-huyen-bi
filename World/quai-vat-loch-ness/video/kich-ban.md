@@ -21,14 +21,14 @@
 
 ## Cảnh 3 — Vụ giả mạo (00:20–00:34) ✅
 
-**Lời thoại:** Năm 1994, sự thật được tiết lộ: cái cổ dài trong ảnh 1934 là mô hình gắn trên một chiếc tàu ngầm đồ chơi.
+**Lời thoại:** Năm 1994, sự thật được công bố: cái cổ dài trong ảnh 1934 là mô hình gắn trên một chiếc tàu ngầm đồ chơi.
 
 **Hình ảnh:** Mô hình tàu ngầm đồ chơi có gắn cổ quái vật.
 **Nguồn hình:** ai
 
 ## Cảnh 4 — eDNA (00:34–00:50) ✅
 
-**Lời thoại:** Năm 2018, nhóm của Neil Gemmell lấy khoảng 250 mẫu nước để tìm DNA mọi sinh vật trong hồ. Không có DNA bò sát. Nhưng có rất, rất nhiều DNA lươn.
+**Lời thoại:** Năm 2018, nhóm của Neil Gemmell lấy khoảng 250 mẫu nước để tìm DNA mọi sinh vật trong hồ. Không có DNA bò sát. Nhưng có DNA lươn ở gần như mọi điểm lấy mẫu.
 
 **Hình ảnh:** Nhà khoa học lấy mẫu nước trên thuyền.
 **Nguồn hình:** ai

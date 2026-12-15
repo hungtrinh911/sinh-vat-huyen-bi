@@ -45,7 +45,7 @@
       "duration_s": 16,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Tháng 1 năm 1909, hàng nghìn người khắp New Jersey và Philadelphia báo thấy dấu móng lạ trên tuyết, kể cả trên mái nhà. Trường học đóng cửa, nhà máy cho nghỉ.",
+      "voiceover": "Tháng 1 năm 1909, báo chí khắp New Jersey và Philadelphia đăng hàng trăm lời kể về dấu móng lạ trên tuyết và sinh vật bay. Một số trường học đóng cửa, công nhân ở nhà.",
       "visual": "Dấu móng trên mái nhà phủ tuyết.",
       "image_prompt": "hoof prints on snow-covered rooftops of an early 1900s town, morning light",
       "video_prompt": "camera pans across rooftops following the prints"
@@ -97,5 +97,68 @@
       "text": "QUỶ NEW JERSEY",
       "prompt": "horse-headed bat-winged devil over snowy rooftops at night, full moon"
     }
+  },
+  "reel": {
+    "music": "dark folk, violin pizzicato căng thẳng, nhịp nhanh dần (YouTube Audio Library: Cinematic / Suspense)",
+    "caption": "Benjamin Franklin có góp tay tạo ra Jersey Devil? Câu chuyện thật đằng sau con quỷ New Jersey.",
+    "hashtags": [
+      "#jerseydevil",
+      "#benjaminfranklin",
+      "#sinhvathuyenbi",
+      "#truyenthuyet",
+      "#cryptid",
+      "#lichsu"
+    ],
+    "cta": "Bạn tin con quỷ của truyền thuyết hay lời giải của sử gia? Bình luận cho mình biết nhé!",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "FRANKLIN TẠO RA QUỶ?",
+        "label": "❓",
+        "voiceover": "Benjamin Franklin đã góp tay tạo ra một con quỷ?",
+        "image_prompt": "creature with a horse-like head and large bat wings silhouetted behind an old 18th-century almanac page lit by a candle, Pine Barrens forest in the background",
+        "video_prompt": "fast push-in on the almanac, candle flame flickers, wings unfold in shadow"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "HỒN MA NHÀ LEEDS",
+        "label": "✅",
+        "voiceover": "Thập niên 1730, Franklin đùa trên niên lịch rằng đối thủ Titan Leeds đã chết, rồi cứ thế viết như thể Titan là một hồn ma, kể cả khi ông ấy còn sống.",
+        "image_prompt": "old colonial almanac pages on a wooden desk lit by candlelight, a faint translucent ghostly figure of an 18th-century man rising from the paper",
+        "video_prompt": "pages flutter, ghostly figure slowly rises and fades"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "HUY HIỆU RỒNG CÁNH DƠI",
+        "label": "✅",
+        "voiceover": "Trước đó, cộng đồng Quaker còn in sách gọi cha của Titan, Daniel Leeds, là kẻ báo hiệu của Satan. Và huy hiệu nhà Leeds có hình một con rồng cánh dơi.",
+        "image_prompt": "old carved wooden coat of arms featuring a wyvern, a bat-winged dragon standing on two legs, dusty colonial interior",
+        "video_prompt": "slow orbit around the carving, dust drifting in a light beam"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "ĐỨA CON THỨ 13",
+        "label": "📜",
+        "voiceover": "Theo truyền thuyết, năm 1735, Mẹ Leeds nguyền rủa đứa con thứ mười ba. Nó hóa quỷ và bay qua ống khói vào rừng Pine Barrens.",
+        "image_prompt": "colonial cabin in a pine forest on a stormy night, a creature with a horse-like head, large bat wings, hooves and a forked tail flying out of the chimney into the sky",
+        "video_prompt": "lightning flash, creature bursts upward, pine trees sway in the storm"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "QUỶ SINH RA TỪ TIN ĐỒN",
+        "label": "❓",
+        "voiceover": "Sử gia Brian Regal cho rằng con quỷ ấy sinh ra từ tin đồn chính trị, rồi báo chí và giới bầu show năm 1909 biến nó thành quái vật.",
+        "image_prompt": "yellowed 1909 newspaper front pages scattered on snow beside a line of hoofprints, pine forest at dusk",
+        "video_prompt": "camera glides along the hoofprints, newspapers rustle in the wind"
+      },
+      {
+        "duration_s": 5,
+        "on_screen_text": "BẠN TIN AI?",
+        "label": "",
+        "voiceover": "Một trò đùa ba trăm năm tuổi vẫn còn sống. Bạn tin con quỷ, hay tin sử gia?",
+        "image_prompt": "silhouette of a creature with a horse-like head and bat wings perched on a pine branch under a full moon, Pine Barrens",
+        "video_prompt": "wings slowly spread, moonlit fog rolls through the pines"
+      }
+    ]
   }
 }

@@ -7,14 +7,14 @@
 
 ## Cảnh 1 — Hook (00:00–00:08) ❓
 
-**Lời thoại:** Năm 1995, ở Puerto Rico, đàn dê chết hàng loạt với những vết thủng nhỏ ở cổ. Người ta nói chúng bị hút cạn máu.
+**Lời thoại:** Năm 1995, ở Puerto Rico, gia súc chết với những vết thủng nhỏ ở cổ. Người ta nói chúng bị hút cạn máu.
 
 **Hình ảnh:** Chuồng dê ban đêm, đèn pin.
 **Nguồn hình:** ai
 
 ## Cảnh 2 — Nhân chứng (00:08–00:21) ❓
 
-**Lời thoại:** Một phụ nữ ở Canóvanas, Madelyne Tolentino, mô tả sinh vật đi hai chân, mắt to, gai dọc lưng. Mô tả này thành hình mẫu Chupacabra.
+**Lời thoại:** Tháng 8 năm đó, một phụ nữ ở Canóvanas, Madelyne Tolentino, mô tả sinh vật đi hai chân, mắt to, gai dọc lưng. Mô tả này thành hình mẫu Chupacabra.
 
 **Hình ảnh:** Sinh vật gai lưng đứng ở bìa rừng.
 **Nguồn hình:** ai
@@ -35,7 +35,7 @@
 
 ## Cảnh 5 — Lời giải 2 (00:48–01:03) ✅
 
-**Lời thoại:** Còn Chupacabra ở Texas? Đó là chó sói đồng bị ghẻ nặng, rụng hết lông, da dày nhăn nheo. Máu gia súc cũng không bị hút: sau khi chết, máu đông lại.
+**Lời thoại:** Còn Chupacabra ở Texas? Xét nghiệm DNA cho thấy đó là chó sói đồng bị ghẻ nặng, rụng hết lông, da dày nhăn nheo. Và xác gia súc khi khám nghiệm vẫn còn nhiều máu.
 
 **Hình ảnh:** Chó sói đồng bị ghẻ trong đồng cỏ khô.
 **Nguồn hình:** ai

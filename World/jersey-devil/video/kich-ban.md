@@ -21,7 +21,7 @@
 
 ## Cảnh 3 — Tháng 1/1909 (00:20–00:36) ✅
 
-**Lời thoại:** Tháng 1 năm 1909, hàng nghìn người khắp New Jersey và Philadelphia báo thấy dấu móng lạ trên tuyết, kể cả trên mái nhà. Trường học đóng cửa, nhà máy cho nghỉ.
+**Lời thoại:** Tháng 1 năm 1909, báo chí khắp New Jersey và Philadelphia đăng hàng trăm lời kể về dấu móng lạ trên tuyết và sinh vật bay. Một số trường học đóng cửa, công nhân ở nhà.
 
 **Hình ảnh:** Dấu móng trên mái nhà phủ tuyết.
 **Nguồn hình:** ai

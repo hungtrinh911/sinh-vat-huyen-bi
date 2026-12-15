@@ -7,7 +7,7 @@
 
 ## Cảnh 1 — Hook (00:00–00:08) ❓
 
-**Lời thoại:** Năm 1976, sáu cán bộ địa phương ở Thần Nông Giá báo gặp một sinh vật lạ trên đường. Cả Trung Quốc phát sốt vì dã nhân.
+**Lời thoại:** Tháng 5 năm 1976, một xe jeep chở các cán bộ địa phương ở Thần Nông Giá báo gặp một sinh vật lông đỏ đi hai chân. Cả Trung Quốc phát sốt vì dã nhân.
 
 **Hình ảnh:** Xe jeep thập niên 70 trên đường núi, bóng lông đỏ.
 **Nguồn hình:** ai
@@ -21,14 +21,14 @@
 
 ## Cảnh 3 — Thám hiểm (00:20–00:34) ✅
 
-**Lời thoại:** Năm 1977, Viện Khoa học Trung Quốc tổ chức đoàn khảo sát lớn. Hàng chục năm sau đó, người ta thu được lông, dấu chân, thậm chí cả xác.
+**Lời thoại:** Năm 1977, Viện Khoa học Trung Quốc đưa hơn một trăm người vào rừng suốt bốn tháng. Hàng chục năm sau đó, người ta thu được lông, dấu chân, thậm chí cả xác.
 
 **Hình ảnh:** Đoàn khảo sát trong rừng.
 **Nguồn hình:** ai
 
 ## Cảnh 4 — Kết quả (00:34–00:49) ✅
 
-**Lời thoại:** Kết quả: tất cả bằng chứng đều thuộc động vật đã biết, gấu, khỉ và vượn. Đến cuối thập niên 1980, giới khoa học gần như từ bỏ.
+**Lời thoại:** Kết quả: tất cả bằng chứng đều thuộc động vật đã biết như gấu, khỉ, sơn dương, thậm chí là người. Đến cuối thập niên 1980, giới khoa học gần như từ bỏ.
 
 **Hình ảnh:** Khỉ vàng mũi hếch trên cây.
 **Nguồn hình:** ai

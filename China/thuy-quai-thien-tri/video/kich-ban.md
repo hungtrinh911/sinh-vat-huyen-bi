@@ -21,21 +21,21 @@
 
 ## Cảnh 3 — 1962 (00:20–00:32) ❓
 
-**Lời thoại:** Tháng 8 năm 1962, một người dùng ống nhòm thấy hai con đuổi nhau dưới hồ. Hơn một trăm người khác cũng nói đã thấy.
+**Lời thoại:** Tháng 8 năm 1962, một người dùng kính viễn vọng thấy hai con đuổi nhau dưới hồ. Hơn một trăm người khác cũng nói đã thấy.
 
 **Hình ảnh:** Đám đông trên bờ chỉ tay.
 **Nguồn hình:** ai
 
 ## Cảnh 4 — 2007 (00:32–00:47) ❓
 
-**Lời thoại:** Năm 2007, một phóng viên truyền hình nói đã quay 20 phút video sáu sinh vật giống hải cẩu bơi theo từng cặp, nhanh như du thuyền.
+**Lời thoại:** Năm 2007, một người làm truyền hình ở khu bảo tồn nói đã quay 20 phút video sáu sinh vật giống hải cẩu, bơi song song thành ba cặp.
 
 **Hình ảnh:** Sáu đầu đen bơi song song.
 **Nguồn hình:** ai
 
 ## Cảnh 5 — Khoa học (00:47–01:01) ✅
 
-**Lời thoại:** Các nhà khoa học hoài nghi: hồ lạnh, nghèo thức ăn, và núi lửa từng phun trào dữ dội. Thứ trôi trên mặt hồ có thể chỉ là đá bọt núi lửa.
+**Lời thoại:** Các nhà khoa học hoài nghi: hồ lạnh, đóng băng nửa năm, và núi lửa từng phun trào dữ dội năm 946. Thứ trôi trên mặt hồ có thể chỉ là đá bọt núi lửa.
 
 **Hình ảnh:** Đá bọt núi lửa trôi trên hồ.
 **Nguồn hình:** ai

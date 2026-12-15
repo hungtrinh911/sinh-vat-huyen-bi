@@ -56,7 +56,7 @@
       "duration_s": 15,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Đây không chỉ là truyền thuyết. Trong hang Đôn Hoàng, người ta tìm thấy bản chép tay Bạch Trạch Tinh Quái Đồ từ hơn nghìn năm trước.",
+      "voiceover": "Đây không chỉ là truyền thuyết. Trong hang Đôn Hoàng, người ta tìm thấy bản chép tay Bạch Trạch Tinh Quái Đồ từ đời Đường, nay ở Paris và London.",
       "visual": "Hang Đôn Hoàng, bản thảo cổ.",
       "image_prompt": "Dunhuang cave with Buddhist murals and stacks of ancient manuscripts, torchlight",
       "video_prompt": "hand lifts a fragile manuscript"
@@ -67,7 +67,7 @@
       "duration_s": 12,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Tranh Bạch Trạch được treo để trừ tà, ở Nhật thời Edo còn được mang theo khi đi đường hay mùa dịch bệnh.",
+      "voiceover": "Tranh Bạch Trạch được treo trong nhà để trừ tà. Ở Nhật, năm 1858 khi dịch tả hoành hành ở Edo, người ta đặt tranh Bạch Trạch lên gối trước khi ngủ.",
       "visual": "Tranh Bạch Trạch treo trước cửa.",
       "image_prompt": "painted talisman of the Baize beast hanging on a wooden door, Edo period street",
       "video_prompt": "talisman flutters in wind"
@@ -98,5 +98,68 @@
       "text": "11.520 LOÀI YÊU MA",
       "prompt": "white many-eyed mythical beast before a giant scroll full of monsters"
     }
+  },
+  "reel": {
+    "music": "guzheng dồn dập trên nền trống trầm, nhạc tension tăng dần, dừng đột ngột ở shot cuối",
+    "caption": "Truyền thuyết nói có 11.520 loài yêu quái. Bản chép tay thật nghìn năm tuổi lại ghi một con số khác hẳn.",
+    "hashtags": [
+      "#bạchtrạch",
+      "#baize",
+      "#yêuquái",
+      "#đônhoàng",
+      "#thầnthoại",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú: Bạch Trạch sẽ dẫn bạn gặp từng loài yêu quái.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "11.520 LOÀI YÊU QUÁI",
+        "voiceover": "Có một cuốn sách ghi tên 11.520 loài yêu quái.",
+        "label": "📜",
+        "image_prompt": "an ancient scroll unrolling endlessly across a dark room, filled with hundreds of tiny painted monsters, Baize's many eyes glowing in the shadows",
+        "video_prompt": "scroll unrolls fast toward the camera, eyes blink in the dark"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "THẦN THÚ BIẾT NÓI",
+        "voiceover": "Truyền thuyết kể thần thú Bạch Trạch gặp Hoàng Đế bên bờ biển, kể cho ông nghe từng loài, để vẽ thành Bạch Trạch Đồ.",
+        "label": "📜",
+        "image_prompt": "Baize, white lion-ox beast with goat beard, horns and multiple wise eyes on its face and flanks, speaking to the Yellow Emperor on a misty seashore",
+        "video_prompt": "waves roll in, Baize opens its mouth to speak, the emperor listens"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "CUỐN SÁCH CÓ THẬT",
+        "voiceover": "Cuốn sách ấy có thật. Một bản chép tay đời Đường tìm thấy trong hang Đôn Hoàng, nay nằm ở Paris.",
+        "label": "✅",
+        "image_prompt": "a fragile yellowed Tang dynasty paper handscroll with ink drawings of strange creatures and columns of text, in a library archive with soft light",
+        "video_prompt": "gloved hands carefully unroll the scroll, dust floats in the light"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "CHỈ CÓ 199",
+        "voiceover": "Nhưng lời cuối của cuộn sách chỉ ghi 199 ổ yêu quái, kèm cả cách bói vết máu và tiếng nồi kêu.",
+        "label": "✅",
+        "image_prompt": "close-up of handwritten Chinese colophon on old paper next to small ink sketches of a boiling cauldron and odd creatures",
+        "video_prompt": "slow zoom onto the colophon, ink strokes shimmer"
+      },
+      {
+        "duration_s": 7,
+        "on_screen_text": "GỌI TÊN LÀ THẮNG",
+        "voiceover": "Bí quyết của sách là: gọi đúng tên yêu quái, bạn sẽ được bình an. Hô chi tắc cát.",
+        "label": "✅",
+        "image_prompt": "a scholar holding up a Baize painting talisman before a shadowy spirit that dissolves into ink mist",
+        "video_prompt": "the spirit dissolves into swirling ink as the name is spoken"
+      },
+      {
+        "duration_s": 5,
+        "on_screen_text": "THEO DÕI ĐỂ XEM TIẾP",
+        "voiceover": "Theo dõi Sơn Hải Kỳ Thú. Bạch Trạch sẽ dẫn bạn gặp từng loài yêu quái.",
+        "label": "",
+        "image_prompt": "Baize sitting calmly on a cliff above clouds, multiple eyes glowing softly, looking at the viewer",
+        "video_prompt": "Baize turns its head toward camera, eyes open one by one"
+      }
+    ]
   }
 }

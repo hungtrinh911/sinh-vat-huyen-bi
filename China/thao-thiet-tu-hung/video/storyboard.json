@@ -98,5 +98,60 @@
       "text": "TỨ HUNG",
       "prompt": "four ancient Chinese monsters in a row with a bronze taotie face glowing above them"
     }
+  },
+  "reel": {
+    "music": "guzheng + trống trầm, nhịp dồn dần (nhạc có giấy phép, ví dụ YouTube Audio Library 'Chinese traditional')",
+    "caption": "Khuôn mặt trên chiếc đỉnh 3000 năm này chưa bao giờ tên là Thao Thiết. Cái tên ấy do người đời sau đặt cho nó.",
+    "hashtags": [
+      "#thaothiet",
+      "#tuhung",
+      "#sonhaikinh",
+      "#thanthoaitrunghoa",
+      "#lichsu",
+      "#reels"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để gặp ba ác thú còn lại của Tứ Hung.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "NÓ ĐANG NHÌN BẠN",
+        "voiceover": "Khuôn mặt này đã nhìn chằm chằm vào con người suốt ba nghìn năm.",
+        "label": "✅",
+        "image_prompt": "extreme close-up of a Taotie mask: monstrous symmetrical bronze face with huge bulging eyes, curling horns, gaping mouth with no lower jaw, emerging from darkness, green bronze patina",
+        "video_prompt": "very fast push-in to the bulging bronze eyes, a single flicker of light across them"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "KHÔNG AI BIẾT TÊN THẬT",
+        "voiceover": "Người đời Thương đúc nó lên đỉnh đồng, nhưng họ gọi nó là gì thì không ai biết. Giáp cốt văn đời Thương không hé lộ gì về nó.",
+        "label": "✅",
+        "image_prompt": "Shang dynasty bronze ding cauldron with a symmetrical monster mask band around its rim, lit by torches in an ancient ritual hall, oracle bones scattered on a stone altar",
+        "video_prompt": "slow orbit around the ding, torch flames flicker, dust drifts"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "CÁI TÊN: KẺ THAM ĂN",
+        "voiceover": "Hàng trăm năm sau, sách Lã Thị Xuân Thu gọi nó là Thao Thiết, kẻ tham ăn: có đầu mà không có thân.",
+        "label": "✅",
+        "image_prompt": "giant bodiless Taotie head made of bronze floating in black smoke, huge bulging eyes, horns, gaping mouth with no lower jaw, ancient Chinese calligraphy scroll unrolling below",
+        "video_prompt": "the head drifts forward, the scroll unrolls beneath it, smoke curls"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "ĂN LUÔN THÂN MÌNH",
+        "voiceover": "Truyền thuyết nói nó tham đến mức nuốt luôn thân mình, chỉ còn lại cái đầu.",
+        "label": "📜",
+        "image_prompt": "mythic Taotie beast with a bronze mask-like face and huge bulging eyes, its body dissolving into golden dust that swirls into its own open mouth, no gore, dark background",
+        "video_prompt": "the body turns to glowing dust and spirals into the mouth until only the head remains"
+      },
+      {
+        "duration_s": 7,
+        "on_screen_text": "LỜI RĂN 3000 NĂM",
+        "voiceover": "Khuôn mặt ấy là một lời răn: lòng tham không đáy cuối cùng sẽ nuốt chính bạn.",
+        "label": "📜",
+        "image_prompt": "lone Shang bronze ding with a Taotie mask motif in a dark museum hall under a single spotlight, reflection on polished floor",
+        "video_prompt": "spotlight slowly dims as the camera pulls back"
+      }
+    ]
   }
 }

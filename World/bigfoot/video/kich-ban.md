@@ -7,7 +7,7 @@
 
 ## Cảnh 1 — Hook (00:00–00:08) ❓
 
-**Lời thoại:** Ngày 20 tháng 10 năm 1967, ở Bluff Creek, California, hai người đàn ông quay được 59 giây khiến cả thế giới tranh cãi.
+**Lời thoại:** Ngày 20 tháng 10 năm 1967, ở Bluff Creek, California, hai người đàn ông quay được gần 60 giây phim khiến cả thế giới tranh cãi.
 
 **Hình ảnh:** Rừng gỗ đỏ, máy quay phim 16mm cũ.
 **Nguồn hình:** ai
@@ -21,21 +21,21 @@
 
 ## Cảnh 3 — Cái tên Bigfoot (00:20–00:33) ✅
 
-**Lời thoại:** Năm 1958, báo Humboldt Times đưa tin về những dấu chân khổng lồ ở một công trường. Cái tên Bigfoot ra đời từ đó.
+**Lời thoại:** Năm 1958, công nhân Jerry Crew tìm thấy những dấu chân khổng lồ ở một công trường gỗ. Báo Humboldt Times đưa tin, và cái tên Bigfoot ra đời.
 
 **Hình ảnh:** Dấu chân lớn trên bùn, công trường gỗ thập niên 50.
 **Nguồn hình:** ai
 
 ## Cảnh 4 — Vụ giả mạo (00:33–00:47) ✅
 
-**Lời thoại:** Năm 2002, khi Ray Wallace qua đời, gia đình ông nói chính ông đã làm những dấu chân đó bằng một đôi chân gỗ.
+**Lời thoại:** Năm 2002, sau khi Ray Wallace qua đời, gia đình ông công bố một bộ chân gỗ chạm khắc và nói chính ông đã làm những dấu chân đó.
 
 **Hình ảnh:** Đôi chân gỗ khắc hình bàn chân lớn.
 **Nguồn hình:** ai
 
 ## Cảnh 5 — Khoa học (00:47–01:03) ✅
 
-**Lời thoại:** Năm 2014, các nhà di truyền học phân tích lông được cho là của người vượn. Tất cả đều thuộc loài đã biết: gấu, sói, bò, cả người. Chưa từng có một bộ xương Bigfoot.
+**Lời thoại:** Năm 2014, các nhà di truyền học phân tích 30 mẫu lông được cho là của người vượn. Tất cả thuộc loài đã biết: gấu, ngựa, bò, chó sói, cả người. Chưa từng có một bộ xương Bigfoot.
 
 **Hình ảnh:** Phòng thí nghiệm DNA, sợi lông dưới kính hiển vi.
 **Nguồn hình:** ai

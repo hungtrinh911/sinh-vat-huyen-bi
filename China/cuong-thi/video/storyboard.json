@@ -98,5 +98,60 @@
       "text": "CƯƠNG THI CÓ THẬT?",
       "prompt": "jiangshi in Qing robes with yellow talisman leaping toward camera on a foggy night"
     }
+  },
+  "reel": {
+    "music": "chuông đồng lắc lẻ tẻ + trống trầm, tiếng gió đêm (nhạc có giấy phép)",
+    "caption": "Đoàn xác nhảy lúc nửa đêm ở Tương Tây có thật không? Bí mật nằm ở hai cây tre.",
+    "hashtags": [
+      "#cuongthi",
+      "#jiangshi",
+      "#tuongtay",
+      "#chuyenma",
+      "#bian",
+      "#reels"
+    ],
+    "cta": "Bạn có dám đi đường đêm ở Tương Tây không? Bình luận nhé.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "XÁC CHẾT ĐANG NHẢY",
+        "voiceover": "Nửa đêm, một đoàn xác chết nhảy đều qua làng.",
+        "label": "📜",
+        "image_prompt": "line of jiangshi: stiff corpses in Qing dynasty official robes and hats, pale greenish skin, arms stretched forward, yellow talismans on their foreheads, hopping along a foggy mountain path at night",
+        "video_prompt": "the corpses hop forward in unison toward the camera, fog swirls, a lantern sways"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "ĐẠO SĨ RUNG CHUÔNG",
+        "voiceover": "Đi trước là một người rung chuông. Ai nghe tiếng chuông đều đóng chặt cửa, vì nhìn thấy xác là xui xẻo.",
+        "label": "📜",
+        "image_prompt": "Taoist priest in a dark robe ringing a brass handbell at the head of a procession of jiangshi in Qing robes with yellow talismans, village doors shut, paper lanterns",
+        "video_prompt": "the bell swings, a door slams shut in the background, lantern light trembles"
+      },
+      {
+        "duration_s": 10,
+        "on_screen_text": "SỰ THẬT: HAI CÂY TRE",
+        "voiceover": "Sự thật có thể đơn giản hơn: thợ cản thi Tương Tây buộc thi thể vào hai cây tre dài rồi khiêng đi. Tre nhún lên xuống, từ xa trông như xác đang nhảy.",
+        "label": "✅",
+        "image_prompt": "two porters at night carrying long flexible bamboo poles on their shoulders with shrouded figures tied upright between them, mountain path in western Hunan, lantern light, no faces visible",
+        "video_prompt": "the bamboo poles flex up and down, making the shrouded figures appear to hop"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "VÌ SAO ĐI ĐÊM",
+        "voiceover": "Họ đưa người chết xa quê về chôn cạnh tổ tiên, và đi đêm để tránh người. Nghề này giờ đã biến mất.",
+        "label": "✅",
+        "image_prompt": "lonely mountain trail in western Hunan at dawn, footprints in mud, an old village with tiled roofs in the distance, mist",
+        "video_prompt": "slow pan along the trail toward the village as morning mist lifts"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "1985: CHUẨN MỰC MỚI",
+        "voiceover": "Năm 1985, phim Cương thi tiên sinh biến quan phục nhà Thanh và lá bùa vàng thành hình ảnh cương thi mà bạn biết hôm nay.",
+        "label": "✅",
+        "image_prompt": "retro 1980s Hong Kong cinema poster style: a jiangshi in Qing official robe and hat with a yellow talisman on its forehead, arms outstretched, a Taoist priest with a peach-wood sword",
+        "video_prompt": "the talisman flutters, film grain flickers, camera pushes in"
+      }
+    ]
   }
 }

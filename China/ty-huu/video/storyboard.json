@@ -23,7 +23,7 @@
       "duration_s": 8,
       "label": "📜",
       "source": "ai",
-      "voiceover": "Có một loài thần thú chỉ ăn vàng bạc châu báu, mà không bao giờ thải ra. Người ta đặt nó trong nhà để giữ của.",
+      "voiceover": "Người ta tin có một loài thần thú chỉ ăn vàng bạc châu báu mà không bao giờ thải ra, nên đặt nó trong nhà để giữ của.",
       "visual": "Tỳ Hưu nuốt đồng vàng.",
       "image_prompt": "winged lion-like Pixiu swallowing a stream of gold coins, glowing",
       "video_prompt": "coins pour into its mouth"
@@ -56,7 +56,7 @@
       "duration_s": 15,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Quanh Nam Kinh vẫn còn những tượng đá thú có cánh khổng lồ canh lăng mộ từ thời Nam triều, hơn 1500 năm tuổi.",
+      "voiceover": "Quanh Nam Kinh vẫn còn những tượng đá thú có cánh canh lăng mộ thời Nam triều, khoảng 1500 năm tuổi. Thú hai sừng ở đó được gọi là tịch tà.",
       "visual": "Tượng đá thú có cánh phủ rêu ngoài đồng.",
       "image_prompt": "giant weathered stone winged beast statue guarding a tomb path in a field near Nanjing, morning mist",
       "video_prompt": "slow orbit around the statue"
@@ -97,5 +97,60 @@
       "text": "CHỈ ĂN VÀNG",
       "prompt": "jade and gold Pixiu sitting on a mountain of gold coins"
     }
+  },
+  "reel": {
+    "music": "guzheng dồn dập trên nền trống trầm, nhạc tension tăng dần, dừng đột ngột ở shot cuối",
+    "caption": "Tỳ Hưu không có hậu môn? Câu chuyện thật về \"thần giữ của\" bắt đầu từ một con thú lạ phương Tây trong sử Hán.",
+    "hashtags": [
+      "#tỳhưu",
+      "#pixiu",
+      "#phongthủy",
+      "#namkinh",
+      "#thầnthoại",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Bạn có đang đeo một con Tỳ Hưu không? Theo dõi Sơn Hải Kỳ Thú để xem thêm.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "KHÔNG CÓ HẬU MÔN?",
+        "voiceover": "Người ta nói Tỳ Hưu không có hậu môn.",
+        "label": "📜",
+        "image_prompt": "a jade-green Pixiu, muscular winged lion-like beast with one horn and curled mane, sitting on a pile of gold coins, seen from behind with a mysterious glow",
+        "video_prompt": "camera circles around the Pixiu, gold coins glint"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "BỊ NGỌC HOÀNG PHẠT",
+        "voiceover": "Dân gian kể nó phóng uế trên Thiên Đình, bị Ngọc Hoàng phạt bịt kín, nên chỉ ăn vàng mà không thải ra. Nhưng đó là chuyện rất muộn.",
+        "label": "📜",
+        "image_prompt": "the Jade Emperor on a cloud throne pointing sternly at a small sheepish winged Pixiu with big belly, celestial palace",
+        "video_prompt": "the Pixiu lowers its head, clouds drift, light comedic tone"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "THÚ LẠ TÂY VỰC",
+        "voiceover": "Gần hai nghìn năm trước, sách Hán Thư chép một nước Tây Vực có thú lạ. Lời chú nói con một sừng gọi là thiên lộc, hai sừng gọi là tịch tà.",
+        "label": "✅",
+        "image_prompt": "a Han dynasty scholar reading bamboo slips, above him ink-drawn visions of two horned beasts, one with a single horn and one with two horns, desert caravans of the Silk Road",
+        "video_prompt": "the ink beasts emerge from the slips and walk across the page"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "CANH MỘ 1500 NĂM",
+        "voiceover": "Ở Nam Kinh, những tượng đá thú có cánh vẫn canh lăng mộ các vua Nam triều suốt khoảng 1500 năm. Hôm nay tịch tà là biểu tượng của thành phố.",
+        "label": "✅",
+        "image_prompt": "ancient weathered stone winged lion-like beast with two horns guarding a tomb in a green field near Nanjing, mist at dawn",
+        "video_prompt": "slow dolly around the stone beast, mist moves through grass"
+      },
+      {
+        "duration_s": 6,
+        "on_screen_text": "BẠN CÓ ĐANG ĐEO?",
+        "voiceover": "Từ thú lạ phương xa, thành tượng canh mộ, rồi thành bùa giữ của. Bạn có đang đeo một con không?",
+        "label": "",
+        "image_prompt": "a small gold and jade Pixiu pendant on a red string resting on a palm, warm light",
+        "video_prompt": "the pendant swings gently, light glints off it"
+      }
+    ]
   }
 }

@@ -28,7 +28,7 @@
 
 ## Cảnh 4 — Trịnh Hòa (00:34–00:49) ✅
 
-**Lời thoại:** Hạm đội Trịnh Hòa đến Malindi, nay thuộc Kenya, và mang về một con hươu cao cổ. Triều đình gọi nó là kỳ lân, điềm lành cho hoàng đế Vĩnh Lạc.
+**Lời thoại:** Sứ thần Malindi, nay thuộc Kenya, gặp hạm đội Trịnh Hòa ở Bengal và tặng một con hươu cao cổ. Nó được đưa về Nam Kinh, triều đình gọi là kỳ lân, điềm lành cho hoàng đế Vĩnh Lạc.
 
 **Hình ảnh:** Thuyền báu khổng lồ cập bến châu Phi.
 **Nguồn hình:** ai
@@ -49,7 +49,7 @@
 
 ## Mô tả video (dán lên YouTube)
 
-Kỳ lân trong Xuân Thu, Khổng Tử và con hươu cao cổ của Trịnh Hòa năm 1414.
+Kỳ lân trong Kinh Thi, Xuân Thu, Khổng Tử và con hươu cao cổ đến Nam Kinh năm 1414.
 
 Nguồn tham khảo: xem README.md của sinh vật này. Nguồn ảnh: xem images/CREDITS.md.
 

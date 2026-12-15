@@ -34,7 +34,7 @@
       "duration_s": 13,
       "label": "📜",
       "source": "ai",
-      "voiceover": "Người Sherpa kể về Yeti, sinh vật hoang dã của núi cao. Báo chí phương Tây gọi nó là Người tuyết đáng ghê tởm từ năm 1921.",
+      "voiceover": "Người Sherpa kể về Yeti, sinh vật hoang dã của núi cao. Năm 1921, một nhà báo dịch sai lời kể, và báo chí phương Tây gọi nó là Người tuyết đáng ghê tởm.",
       "visual": "Tu viện Tây Tạng trong tuyết, cờ cầu nguyện.",
       "image_prompt": "Tibetan Buddhist monastery in a snowstorm with prayer flags, a dark shape on the ridge above",
       "video_prompt": "prayer flags flutter, shape on the ridge vanishes into snow"
@@ -45,7 +45,7 @@
       "duration_s": 13,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Một tu viện ở Khumjung giữ một da đầu Yeti. Năm 1960, đoàn của Edmund Hillary mượn đi phân tích. Kết luận: làm từ da sơn dương.",
+      "voiceover": "Tu viện Khumjung giữ một da đầu Yeti. Năm 1960, đoàn của Edmund Hillary mượn đi phân tích. Kết luận: làm từ da một loài rất giống sơn dương.",
       "visual": "Hiện vật da đầu hình nón trong hộp gỗ.",
       "image_prompt": "cone-shaped reddish fur scalp relic displayed in a wooden box in a dim monastery room",
       "video_prompt": "candle light flickers across the relic, slow push-in"
@@ -56,7 +56,7 @@
       "duration_s": 16,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Năm 2017, nhóm của Charlotte Lindqvist xét nghiệm 9 mẫu Yeti: xương, răng, da, lông. 8 mẫu là gấu, gồm gấu nâu Himalaya và gấu ngựa. Mẫu còn lại là chó.",
+      "voiceover": "Năm 2017, nhóm của Charlotte Lindqvist xét nghiệm 9 mẫu Yeti: xương, răng, da, lông. 8 mẫu là gấu, phần lớn là gấu nâu Tây Tạng, còn có gấu nâu Himalaya và gấu ngựa. Mẫu còn lại là chó.",
       "visual": "Phòng thí nghiệm, ống nghiệm dán nhãn YETI.",
       "image_prompt": "test tubes labeled YETI in a rack in a genetics lab, blue light",
       "video_prompt": "robotic pipette moves, DNA helix hologram rotates"
@@ -98,5 +98,68 @@
       "text": "YETI LÀ GẤU?",
       "prompt": "giant white-furred yeti silhouette on a Himalayan ridge with a DNA helix glowing in the sky"
     }
+  },
+  "reel": {
+    "music": "dark ambient pulse, nhịp tăng dần, drop nhẹ ở shot twist (YouTube Audio Library: Cinematic / Suspense)",
+    "caption": "Bàn tay Yeti: bị lấy trộm, bị đồn tuồn qua biên giới trong hành lý một ngôi sao Hollywood, rồi xét nghiệm DNA ra… 🖐️",
+    "hashtags": [
+      "#yeti",
+      "#nguoituyet",
+      "#himalaya",
+      "#cryptid",
+      "#sinhvathuyenbi",
+      "#hosoquaivat"
+    ],
+    "cta": "Theo dõi Hồ Sơ Quái Vật để xem tập đầy đủ: xét nghiệm DNA người tuyết.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "label": "❓",
+        "on_screen_text": "TAY YETI BỊ TRỘM",
+        "voiceover": "Bàn tay Yeti từng bị trộm khỏi một tu viện.",
+        "image_prompt": "mummified clawed hand relic with dark fur traces on red silk inside a wooden box in a dim Himalayan monastery, butter lamps, a towering ape-like creature with thick white-grey fur faintly visible in a mural behind",
+        "video_prompt": "butter lamp flames flicker, slow push-in on the hand, a shadow reaches into frame"
+      },
+      {
+        "duration_s": 7,
+        "label": "📜",
+        "on_screen_text": "THÁNH TÍCH PANGBOCHE",
+        "voiceover": "Theo truyền thống ở tu viện Pangboche, Nepal, các nhà sư giữ một bàn tay được tôn là tay Yeti.",
+        "image_prompt": "Tibetan Buddhist monastery in Pangboche under snow, prayer flags, monks walking, Himalayan peaks behind",
+        "video_prompt": "prayer flags flutter in strong wind, camera cranes down to the monastery doorway"
+      },
+      {
+        "duration_s": 9,
+        "label": "❓",
+        "on_screen_text": "TUỒN QUA BIÊN GIỚI",
+        "voiceover": "Người ta kể năm 1959, nhà thám hiểm Peter Byrne lấy trộm mảnh xương ngón tay. Có tin đồn tài tử James Stewart giấu nó trong hành lý bay về London.",
+        "image_prompt": "1950s leather suitcase opened on a hotel bed, a small bone wrapped in silk hidden among folded clothes, airline tags, warm lamp light",
+        "video_prompt": "hands close the suitcase quickly, camera tilts up to an airplane window view"
+      },
+      {
+        "duration_s": 9,
+        "label": "✅",
+        "on_screen_text": "KẾT QUẢ: NGƯỜI",
+        "voiceover": "Ngón tay nằm ở Royal College of Surgeons tại London. Cuối năm 2011, các nhà khoa học ở Edinburgh xét nghiệm DNA. Kết quả: ngón tay người.",
+        "image_prompt": "single dried finger bone in a labeled specimen jar in a modern genetics lab, DNA sequence on a monitor behind, cool blue light",
+        "video_prompt": "monitor result appears, focus racks from the screen to the jar"
+      },
+      {
+        "duration_s": 8,
+        "label": "✅",
+        "on_screen_text": "BẢN SAO ĐẠO CỤ PHIM",
+        "voiceover": "Năm 1991, cả bàn tay bị đánh cắp. Tu viện giờ giữ một bản sao do Wētā Workshop, xưởng đạo cụ phim New Zealand, làm tặng.",
+        "image_prompt": "artisan workshop bench with a sculpted replica of a clawed hand and a cone-shaped fur scalp, paint brushes, reference photographs pinned to the wall",
+        "video_prompt": "slow orbit around the replica hand, workshop light flickers"
+      },
+      {
+        "duration_s": 4,
+        "label": "",
+        "on_screen_text": "YETI CÒN BÍ ẨN?",
+        "voiceover": "Theo bạn, Yeti còn bí ẩn nào chưa được giải?",
+        "image_prompt": "towering ape-like creature with thick white-grey fur, ice in its fur, walking upright away through a Himalayan blizzard",
+        "video_prompt": "snow thickens until the figure disappears, footprints remain"
+      }
+    ]
   }
 }

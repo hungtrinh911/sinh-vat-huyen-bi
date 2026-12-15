@@ -97,5 +97,60 @@
       "text": "CÁ HÓA CHIM",
       "prompt": "gigantic fish breaching and turning into a cloud-winged bird over a stormy sea"
     }
+  },
+  "reel": {
+    "music": "guzheng + trống trầm, nhịp dồn dần (nhạc có giấy phép, ví dụ YouTube Audio Library 'Chinese traditional')",
+    "caption": "Con cá dài nghìn dặm hóa thành chim che kín bầu trời. Và tên nó đang bay trên đầu bạn: máy bay Y-20 tên chính thức là Côn Bằng.",
+    "hashtags": [
+      "#conbang",
+      "#trangtu",
+      "#tieudaodu",
+      "#thanthoaitrunghoa",
+      "#Y20",
+      "#reels"
+    ],
+    "cta": "Theo dõi để nghe tiếp: vì sao biển Nam của chim Bằng lại tên là Thiên Trì?",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "CÁ DÀI NGHÌN DẶM",
+        "voiceover": "Một con cá to đến mức không ai biết nó dài bao nhiêu nghìn dặm.",
+        "label": "📜",
+        "image_prompt": "colossal whale-like fish shadow thousands of li long beneath a dark northern ocean, seen from high above, tiny islands for scale",
+        "video_prompt": "camera rises fast as the shadow keeps extending beyond the frame"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "RỒI NÓ HÓA CHIM",
+        "voiceover": "Trang Tử viết: Biển Bắc có cá tên Côn. Côn hóa thành chim, tên là Bằng, cánh như mây rủ che kín bầu trời.",
+        "label": "✅",
+        "image_prompt": "Kunpeng: colossal whale-like fish breaching the ocean and transforming mid-air into a gigantic bird whose wings are like clouds covering the sky",
+        "video_prompt": "the fish arcs upward, fins unfold into vast cloud-wings, sea spray falls"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "9 VẠN DẶM",
+        "voiceover": "Nó vỗ nước ba nghìn dặm, cưỡi gió lốc bay lên chín vạn dặm, hướng về biển Nam.",
+        "label": "📜",
+        "image_prompt": "gigantic bird with cloud-like wings riding a towering whirlwind above a churning ocean, sun breaking through, tiny ships below",
+        "video_prompt": "wings beat once, a spiral of wind lifts the bird into the clouds"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "TÊN NÓ ĐANG BAY",
+        "voiceover": "Hai nghìn năm sau, Trung Quốc đặt tên chính thức cho máy bay vận tải Y-20 là Côn Bằng. Huawei cũng đặt tên chip máy chủ như vậy.",
+        "label": "✅",
+        "image_prompt": "large military transport aircraft flying above clouds at sunset, the faint ghostly silhouette of a colossal mythical bird with cloud-like wings overlapping it",
+        "video_prompt": "the aircraft and the ghost bird glide in parallel, the bird fades into the clouds"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "CHỜ GIÓ LỚN",
+        "voiceover": "Nhưng Trang Tử nhắc bạn: đến chim Bằng cũng phải chờ gió đủ dày mới bay được.",
+        "label": "✅",
+        "image_prompt": "Kunpeng giant bird with cloud-like wings perched on a sea cliff at dawn, wind gathering clouds around it, ink wash style",
+        "video_prompt": "wind builds, feathers ripple, the bird spreads its wings and lifts off"
+      }
+    ]
   }
 }

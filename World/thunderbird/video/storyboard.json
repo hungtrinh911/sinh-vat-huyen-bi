@@ -45,7 +45,7 @@
       "duration_s": 13,
       "label": "✅",
       "source": "archive",
-      "voiceover": "Hình Chim Sấm xuất hiện ở các di chỉ khảo cổ khoảng 4000 năm qua, từ tranh khắc đá ở Wisconsin đến cột totem bờ Tây Bắc.",
+      "voiceover": "Hình Chim Sấm xuất hiện ở các di chỉ khảo cổ khoảng 4000 năm qua, như tranh khắc đá ở Wisconsin, và vẫn sống trên cột totem bờ Tây Bắc ngày nay.",
       "visual": "Cột totem có Thunderbird trên đỉnh; tranh khắc đá.",
       "image_prompt": "carved wooden totem pole topped by a thunderbird with outstretched wings, overcast sky",
       "video_prompt": "camera tilts up the totem pole"
@@ -98,5 +98,68 @@
       "text": "CHIM SẤM",
       "prompt": "gigantic thunderbird with lightning eyes spreading wings over a stormy coastline"
     }
+  },
+  "reel": {
+    "music": "tiếng sấm xa, sóng biển, trống trầm chậm (YouTube Audio Library: Cinematic / Ambient)",
+    "caption": "Truyện Chim Sấm và Cá Voi có thể lưu giữ ký ức về một trận động đất năm 1700?",
+    "hashtags": [
+      "#thunderbird",
+      "#chimsam",
+      "#dongdat",
+      "#cascadia",
+      "#tinnguongbandia",
+      "#sinhvathuyenbi"
+    ],
+    "cta": "Bạn có biết truyền thuyết nào ở Việt Nam cũng có thể là ký ức về thiên tai không? Kể cho mình nghe nhé!",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "CHIM SẤM GHI LẠI ĐỘNG ĐẤT?",
+        "label": "❓",
+        "voiceover": "Một truyện về Chim Sấm có thể là ký ức về một trận động đất?",
+        "image_prompt": "colossal bird of prey with storm-dark feathers, lightning crackling from its eyes, wingspan larger than a canoe, Pacific Northwest style motifs, over a stormy ocean",
+        "video_prompt": "lightning flashes, the bird beats its wings once toward the camera"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "CHIM SẤM ĐẤU CÁ VOI",
+        "label": "📜",
+        "voiceover": "Theo truyền thống của nhiều dân tộc bờ Tây Bắc, Chim Sấm cắm vuốt vào lưng Cá Voi, bị kéo xuống biển sâu, đất rung chuyển và nước dâng tràn.",
+        "image_prompt": "colossal bird of prey with storm-dark feathers and lightning eyes, Pacific Northwest style motifs, grasping a huge whale's back in a dark stormy sea",
+        "video_prompt": "waves surge, the whale dives, sea churns violently"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "THÁNG 1 NĂM 1700",
+        "label": "✅",
+        "voiceover": "Tháng 1 năm 1700, một trận động đất ước tính khoảng 9 độ ở vùng Cascadia gây sóng thần sang tận Nhật Bản.",
+        "image_prompt": "rugged Pacific Northwest coastline at night with a tsunami wave rising offshore, dark cedar forest on cliffs",
+        "video_prompt": "wave swells and rolls toward the shore, ground trembles"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "KÝ ỨC HAY TRÙNG HỢP?",
+        "label": "❓",
+        "voiceover": "Các nhà địa chấn học Đại học Washington cho rằng nhiều truyện Chim Sấm và Cá Voi có thể lưu giữ ký ức về những trận động đất như vậy. Đây vẫn là giả thuyết.",
+        "image_prompt": "seismograph needle drawing jagged lines beside an old handwritten notebook of oral stories, warm lamp light",
+        "video_prompt": "needle swings, pages turn slowly"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "ĐẤNG THIÊNG, KHÔNG PHẢI QUÁI VẬT",
+        "label": "✅",
+        "voiceover": "Với nhiều dân tộc bản địa, Chim Sấm là một đấng thiêng, không phải quái vật. Hãy nghe câu chuyện bằng sự tôn trọng.",
+        "image_prompt": "silhouette of a colossal bird of prey with storm-dark feathers formed by thunderclouds over mountains at sunset, Pacific Northwest style motifs",
+        "video_prompt": "clouds slowly shift, soft lightning glows inside them"
+      },
+      {
+        "duration_s": 4,
+        "on_screen_text": "LẦN TỚI NGHE SẤM",
+        "label": "",
+        "voiceover": "Lần tới nghe tiếng sấm, hãy nhớ đến câu chuyện này.",
+        "image_prompt": "rain-soaked cedar forest after a storm, light breaking through clouds",
+        "video_prompt": "camera tilts up from dripping branches to the clearing sky"
+      }
+    ]
   }
 }

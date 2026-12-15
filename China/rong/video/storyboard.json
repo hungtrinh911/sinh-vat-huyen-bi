@@ -45,7 +45,7 @@
       "duration_s": 13,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Ở Bộc Dương, Hà Nam, các nhà khảo cổ tìm thấy hình rồng xếp bằng vỏ trai trong một ngôi mộ khoảng 6000 năm tuổi.",
+      "voiceover": "Ở Bộc Dương, Hà Nam, các nhà khảo cổ tìm thấy hình rồng xếp bằng vỏ trai bên cạnh một bộ xương trong ngôi mộ khoảng 6500 năm tuổi.",
       "visual": "Hình rồng bằng vỏ trai trong mộ cổ.",
       "image_prompt": "ancient Neolithic burial with a dragon figure made of arranged clam shells beside a skeleton, archaeological dig",
       "video_prompt": "brush sweeps away soil revealing shells"
@@ -56,9 +56,9 @@
       "duration_s": 14,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Giới học giả đưa ra bốn giả thuyết: rồng sinh ra từ con rắn, từ cá sấu Dương Tử, từ tín ngưỡng thờ sấm sét, và từ thờ thiên nhiên.",
-      "visual": "Cá sấu Dương Tử, rắn, tia sét ghép thành rồng.",
-      "image_prompt": "Chinese alligator, a snake and a lightning bolt merging into the shape of a dragon in ink",
+      "voiceover": "Giới học giả tranh luận: rồng sinh ra từ vật tổ con rắn, từ cá sấu Dương Tử, hay là tổng hợp của nhiều loài bò sát?",
+      "visual": "Rắn và cá sấu Dương Tử hòa vào nhau thành rồng.",
+      "image_prompt": "a Chinese alligator and a coiled snake merging into the shape of a long serpentine Chinese dragon in ink",
       "video_prompt": "elements swirl together into a dragon"
     },
     {
@@ -86,7 +86,7 @@
   ],
   "youtube": {
     "title": "Rồng Trung Hoa đến từ đâu? Bí mật 6000 năm #rồng #thầnthoại",
-    "description": "Hình tượng rồng: khảo cổ Tây Thủy Pha, 4 giả thuyết nguồn gốc và biểu tượng hoàng quyền.",
+    "description": "Hình tượng rồng: khảo cổ Tây Thủy Pha, các giả thuyết nguồn gốc (rắn, cá sấu Dương Tử, tổng hợp) và biểu tượng hoàng quyền.",
     "tags": [
       "rồng",
       "chinese dragon",
@@ -97,5 +97,68 @@
       "text": "RỒNG TỪ ĐÂU RA?",
       "prompt": "majestic Chinese dragon coiled around a pearl above misty mountains, ink and gold"
     }
+  },
+  "reel": {
+    "music": "guzheng dồn dập trên nền trống trầm, nhạc tension tăng dần, dừng đột ngột ở shot cuối",
+    "caption": "Tiệm thuốc Trung Hoa xưa từng bán \"xương rồng\". Sự thật về thứ thuốc ấy làm thay đổi cả lịch sử chữ viết.",
+    "hashtags": [
+      "#rồng",
+      "#xươngrồng",
+      "#giápcốtvăn",
+      "#lịchsửtrunghoa",
+      "#thầnthoại",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để nghe thêm bí mật về rồng.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "TIỆM THUỐC BÁN XƯƠNG RỒNG",
+        "voiceover": "Ở Trung Hoa xưa, bạn có thể mua xương rồng ở tiệm thuốc.",
+        "label": "✅",
+        "image_prompt": "dim old Chinese apothecary with wooden herb drawers, a pile of pale ancient bones on the counter, the ghostly shape of a long serpentine wingless Chinese dragon with deer antlers rising from incense smoke above them",
+        "video_prompt": "slow push-in on the bones while the smoke dragon coils upward and fades"
+      },
+      {
+        "duration_s": 7,
+        "on_screen_text": "HÓA THẠCH, KHÔNG PHẢI RỒNG",
+        "voiceover": "Người ta nghiền chúng thành bột để làm thuốc. Thực ra phần lớn là hóa thạch thú cổ, như loài ngựa ba ngón Hipparion.",
+        "label": "✅",
+        "image_prompt": "a stone mortar grinding fossil bone into white powder, beside it a faint ink sketch of an extinct three-toed horse Hipparion skeleton",
+        "video_prompt": "pestle grinds slowly, powder drifts, the horse sketch fades in behind"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "XƯƠNG CÓ KHẮC CHỮ",
+        "voiceover": "Thế kỷ 19, nông dân vùng An Dương đào được những mảnh xương và mai rùa, đem bán làm thuốc. Trên đó có những vết khắc rất lạ.",
+        "label": "✅",
+        "image_prompt": "Qing dynasty farmers digging in a millet field near Anyang, uncovering turtle shells and ox shoulder blades with carved marks",
+        "video_prompt": "hands brush soil off a turtle shell revealing carved strokes"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "CHỮ VIẾT 3000 NĂM",
+        "voiceover": "Năm 1899, học giả Vương Ý Vinh nhận ra đó là chữ viết của nhà Thương, hơn 3000 năm tuổi: giáp cốt văn.",
+        "label": "✅",
+        "image_prompt": "a Qing scholar in robes holding a magnifying lens over an inscribed oracle bone by lamplight, ancient characters glowing faintly red",
+        "video_prompt": "camera moves close as the carved characters light up one by one"
+      },
+      {
+        "duration_s": 7,
+        "on_screen_text": "CHỮ LONG CỔ NHẤT",
+        "voiceover": "Và trong thứ chữ cổ ấy, chữ long được vẽ như một con vật cuộn mình. Không biết bao nhiêu trang sử đã bị nghiền thành thuốc.",
+        "label": "✅",
+        "image_prompt": "the oracle bone script character for dragon carved on bone, its coiled shape transforming in ink into a long serpentine wingless Chinese dragon holding a flaming pearl",
+        "video_prompt": "the carved character morphs into the dragon, which uncoils and flies upward through clouds"
+      },
+      {
+        "duration_s": 5,
+        "on_screen_text": "THEO DÕI ĐỂ XEM TIẾP",
+        "voiceover": "Theo dõi Sơn Hải Kỳ Thú để nghe thêm bí mật về rồng.",
+        "label": "",
+        "image_prompt": "long serpentine wingless Chinese dragon with deer antlers and flowing whiskers coiled around a glowing pearl above misty mountains",
+        "video_prompt": "dragon turns its head toward the camera, mist swirls"
+      }
+    ]
   }
 }

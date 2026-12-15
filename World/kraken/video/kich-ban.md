@@ -14,21 +14,21 @@
 
 ## Cảnh 2 — Truyền thuyết (00:08–00:22) 📜
 
-**Lời thoại:** Năm 1752, giám mục Na Uy Erik Pontoppidan viết rằng Kraken lớn như một hòn đảo, khi lặn xuống tạo xoáy nước có thể kéo chìm tàu.
+**Lời thoại:** Năm 1752 đến 1753, giám mục Bergen Erik Pontoppidan viết rằng Kraken lớn như một dải đảo, và nếu tóm được chiến hạm lớn nhất, nó sẽ kéo xuống đáy.
 
 **Hình ảnh:** Tranh cổ Kraken của Pierre Denys de Montfort (public domain), sách cổ.
 **Nguồn hình:** archive
 
 ## Cảnh 3 — Con vật thật (00:22–00:36) ✅
 
-**Lời thoại:** Nhưng Kraken có thể có thật. Mực ống khổng lồ Architeuthis dài tới khoảng 12 mét, có đôi mắt lớn nhất trong giới động vật, to cỡ cái đĩa ăn.
+**Lời thoại:** Nhưng Kraken có thể có thật. Mực ống khổng lồ Architeuthis dài tới khoảng 12 đến 13 mét, có đôi mắt lớn nhất trong giới động vật, đường kính ít nhất 27 xăng-ti-mét.
 
 **Hình ảnh:** Mực khổng lồ trôi trong bóng tối, cận cảnh con mắt.
 **Nguồn hình:** ai
 
 ## Cảnh 4 — Bằng chứng (00:36–00:52) ✅
 
-**Lời thoại:** Năm 2004, nhà khoa học Nhật Tsunemi Kubodera chụp được mực khổng lồ sống lần đầu tiên. Năm 2012, người ta quay được nó trong môi trường tự nhiên ở độ sâu hàng trăm mét.
+**Lời thoại:** Năm 2004, nhà khoa học Nhật Tsunemi Kubodera chụp được mực khổng lồ sống lần đầu tiên, ở độ sâu 900 mét. Năm 2012, người ta quay được nó trong môi trường tự nhiên.
 
 **Hình ảnh:** Tàu lặn, ánh đèn đỏ dưới biển sâu; ảnh tư liệu Smithsonian (xin phép hoặc trích ngắn).
 **Nguồn hình:** archive

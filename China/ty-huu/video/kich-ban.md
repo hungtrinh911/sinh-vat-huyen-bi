@@ -7,7 +7,7 @@
 
 ## Cảnh 1 — Hook (00:00–00:08) 📜
 
-**Lời thoại:** Có một loài thần thú chỉ ăn vàng bạc châu báu, mà không bao giờ thải ra. Người ta đặt nó trong nhà để giữ của.
+**Lời thoại:** Người ta tin có một loài thần thú chỉ ăn vàng bạc châu báu mà không bao giờ thải ra, nên đặt nó trong nhà để giữ của.
 
 **Hình ảnh:** Tỳ Hưu nuốt đồng vàng.
 **Nguồn hình:** ai
@@ -28,7 +28,7 @@
 
 ## Cảnh 4 — Lăng mộ (00:33–00:48) ✅
 
-**Lời thoại:** Quanh Nam Kinh vẫn còn những tượng đá thú có cánh khổng lồ canh lăng mộ từ thời Nam triều, hơn 1500 năm tuổi.
+**Lời thoại:** Quanh Nam Kinh vẫn còn những tượng đá thú có cánh canh lăng mộ thời Nam triều, khoảng 1500 năm tuổi. Thú hai sừng ở đó được gọi là tịch tà.
 
 **Hình ảnh:** Tượng đá thú có cánh phủ rêu ngoài đồng.
 **Nguồn hình:** ai

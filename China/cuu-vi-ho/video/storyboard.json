@@ -23,7 +23,7 @@
       "duration_s": 8,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Sơn Hải Kinh viết: ở núi Thanh Khâu có loài thú như cáo, chín đuôi, tiếng kêu như trẻ con, ăn thịt người.",
+      "voiceover": "Sơn Hải Kinh viết: ở núi Thanh Khâu có loài thú như cáo, chín đuôi, tiếng kêu như trẻ sơ sinh, ăn thịt người.",
       "visual": "Cuộn Sơn Hải Kinh mở ra thành cáo chín đuôi.",
       "image_prompt": "ancient bamboo scroll unrolling, ink fox with nine tails leaping out of it",
       "video_prompt": "ink fox jumps off the scroll"
@@ -45,7 +45,7 @@
       "duration_s": 13,
       "label": "📜",
       "source": "ai",
-      "voiceover": "Học giả Quách Phác viết: cáo năm mươi tuổi hóa thành đàn bà, trăm tuổi thành mỹ nữ, nghìn tuổi thông thiên.",
+      "voiceover": "Sách Huyền Trung Ký đời Tấn, tương truyền của Quách Phác, viết: cáo năm mươi tuổi hóa thành đàn bà, trăm tuổi thành mỹ nữ, nghìn tuổi thông với trời, thành thiên hồ.",
       "visual": "Cáo biến hình thành người dưới trăng.",
       "image_prompt": "fox transforming into a beautiful woman in Han hanfu under a full moon, fox-fire swirling",
       "video_prompt": "silhouette morphs from fox to woman"
@@ -98,5 +98,68 @@
       "text": "THẦN HAY YÊU?",
       "prompt": "white nine-tailed fox with glowing eyes in front of a red palace under a full moon"
     }
+  },
+  "reel": {
+    "music": "guzheng dồn dập trên nền trống trầm, nhạc tension tăng dần, dừng đột ngột ở shot cuối",
+    "caption": "Sách cổ nói ăn thịt cáo chín đuôi thì không trúng độc. Vậy sao nó lại thành yêu nữ Đát Kỷ?",
+    "hashtags": [
+      "#cửuvĩhồ",
+      "#hồlytinh",
+      "#đátkỷ",
+      "#sơnhảikinh",
+      "#thầnthoại",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để biết thêm về thần thú Trung Hoa.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "ĂN THỊT CÁO CHÍN ĐUÔI?",
+        "voiceover": "Một cuốn sách cổ viết: ai ăn thịt cáo chín đuôi sẽ không trúng độc.",
+        "label": "✅",
+        "image_prompt": "majestic white fox with nine long flowing tails and glowing amber eyes staring from a dark bamboo forest, faint blue fox-fire",
+        "video_prompt": "the nine tails fan out slowly, fox-fire flickers"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "NÚI THANH KHÂU",
+        "voiceover": "Đó là Sơn Hải Kinh. Ở núi Thanh Khâu có loài thú như cáo, chín đuôi, tiếng kêu như trẻ sơ sinh, ăn được thịt người.",
+        "label": "✅",
+        "image_prompt": "misty green mountain Qingqiu with jade outcrops, a white nine-tailed fox on a ledge, ancient Shanhaijing scroll texture",
+        "video_prompt": "camera rises up the mountain to reveal the fox on the ledge"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "TỪNG LÀ ĐIỀM LÀNH",
+        "voiceover": "Nhưng thời Hán, cáo chín đuôi lại là điềm lành. Truyền thuyết kể vua Vũ gặp cáo trắng chín đuôi rồi cưới được nàng Nữ Kiều.",
+        "label": "📜",
+        "image_prompt": "ancient ruler Yu the Great in simple robes meeting a calm white nine-tailed fox by a river at sunrise, auspicious clouds",
+        "video_prompt": "the fox bows its head, sunlight spreads over the water"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "CHIẾU CHỈ PHÁ MIẾU",
+        "voiceover": "Đến thời Tống, hồ ly bị coi là yêu tinh. Năm 1111, triều đình ra chiếu phá nhiều miếu thờ ở Khai Phong, trong đó có miếu thờ Đát Kỷ.",
+        "label": "✅",
+        "image_prompt": "Song dynasty soldiers tearing down a small shrine with a fox statue in Kaifeng at dusk, an imperial edict scroll held up",
+        "video_prompt": "incense smoke swirls as the shrine roof collapses, no people harmed"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "ĐÁT KỶ LÀ HỒ LY?",
+        "voiceover": "Rồi tiểu thuyết Phong Thần Diễn Nghĩa thời Minh kể hồ ly chín đuôi nhập vào Đát Kỷ. Đó là hư cấu, nhưng nó theo Đát Kỷ đến tận hôm nay.",
+        "label": "📜",
+        "image_prompt": "a beautiful Shang dynasty queen in ornate robes whose shadow on the palace wall is a fox with nine tails",
+        "video_prompt": "she turns her head slowly, the shadow tails sway"
+      },
+      {
+        "duration_s": 5,
+        "on_screen_text": "THEO DÕI ĐỂ XEM TIẾP",
+        "voiceover": "Theo dõi Sơn Hải Kỳ Thú để biết thêm về thần thú Trung Hoa.",
+        "label": "",
+        "image_prompt": "white nine-tailed fox under a full moon on a misty peak, faint blue fox-fire",
+        "video_prompt": "tails wave, moonlight glows"
+      }
+    ]
   }
 }

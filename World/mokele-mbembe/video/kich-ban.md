@@ -35,7 +35,7 @@
 
 ## Cảnh 5 — Khoa học (00:48–01:02) ✅
 
-**Lời thoại:** Khủng long chân thằn lằn tuyệt chủng 66 triệu năm trước. Nhiều lời kể có thể là voi rừng, hà mã hoặc linh vật trong tín ngưỡng địa phương.
+**Lời thoại:** Khủng long chân thằn lằn tuyệt chủng 66 triệu năm trước. Nhiều lời kể có thể là ký ức về tê giác đen, voi rừng, hà mã hoặc linh vật trong tín ngưỡng địa phương.
 
 **Hình ảnh:** Voi rừng châu Phi lội sông.
 **Nguồn hình:** ai

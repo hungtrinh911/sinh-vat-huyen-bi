@@ -45,7 +45,7 @@
       "duration_s": 13,
       "label": "📜",
       "source": "ai",
-      "voiceover": "Theo cổ thư, nó có đầu gà trống, cổ rắn, cằm én, lưng rùa, đuôi cá, mang năm màu tượng trưng năm đức của Nho gia.",
+      "voiceover": "Quách Phác chú Nhĩ Nhã tả nó: đầu gà, cằm én, cổ rắn, lưng rùa, đuôi cá, năm màu. Sơn Hải Kinh còn nói trên thân nó có vằn thành chữ Đức, Nghĩa, Lễ, Nhân, Tín.",
       "visual": "Cận cảnh phượng hoàng ngũ sắc.",
       "image_prompt": "detailed fenghuang with rooster head and long five-colored tail feathers perched on a parasol tree",
       "video_prompt": "tail feathers sway in the wind"
@@ -56,7 +56,7 @@
       "duration_s": 12,
       "label": "📜",
       "source": "ai",
-      "voiceover": "Phượng hoàng chỉ đậu trên cây ngô đồng, chỉ ăn hạt trúc, chỉ uống nước suối ngọt.",
+      "voiceover": "Trang Tử kể về chim uyên sồ, một loài chim phượng: không phải cây ngô đồng không đậu, không phải hạt trúc không ăn, không phải suối ngọt không uống.",
       "visual": "Cây ngô đồng, rừng trúc, suối.",
       "image_prompt": "Chinese parasol tree beside a clear spring in a bamboo forest, golden light",
       "video_prompt": "fenghuang lands softly on the branch"
@@ -96,5 +96,68 @@
       "text": "KHÔNG PHẢI PHOENIX",
       "prompt": "five-colored Chinese fenghuang spreading its tail feathers in front of a palace"
     }
+  },
+  "reel": {
+    "music": "guzheng dồn dập trên nền trống trầm, nhạc tension tăng dần, dừng đột ngột ở shot cuối",
+    "caption": "Có một loài chim mang năm chữ trên người. Khổng Tử chờ nó cả đời mà không thấy.",
+    "hashtags": [
+      "#phượnghoàng",
+      "#fenghuang",
+      "#sơnhảikinh",
+      "#khổngtử",
+      "#thầnthoại",
+      "#sơnhảikỳthú"
+    ],
+    "cta": "Theo dõi Sơn Hải Kỳ Thú để gặp thêm thần thú phương Đông.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "CHIM MANG CHỮ TRÊN NGƯỜI",
+        "voiceover": "Có một loài chim mang chữ viết trên người.",
+        "label": "📜",
+        "image_prompt": "close-up of a Chinese fenghuang with rooster head and snake neck, faint golden calligraphy characters glowing within its five-colored feathers",
+        "video_prompt": "feathers ruffle and the golden characters flicker into view"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "ĐỨC NGHĨA LỄ NHÂN TÍN",
+        "voiceover": "Sơn Hải Kinh chép: vằn trên đầu nó là chữ Đức, trên cánh là Nghĩa, trên lưng là Lễ, trên ngực là Nhân, trên bụng là Tín.",
+        "label": "📜",
+        "image_prompt": "full view of an elegant Chinese fenghuang with swallow chin and long flowing tail of red, gold, green, blue and black feathers, five glowing calligraphy characters on head, wings, back, breast and belly",
+        "video_prompt": "camera pans from head to tail as each character lights up in turn"
+      },
+      {
+        "duration_s": 7,
+        "on_screen_text": "PHƯỢNG ĐẾN, THIÊN HẠ YÊN",
+        "voiceover": "Sách nói nó xuất hiện thì thiên hạ yên ổn. Vì thế phượng hoàng là điềm báo của minh quân.",
+        "label": "📜",
+        "image_prompt": "fenghuang soaring over a peaceful ancient Chinese city with farmers and terraced fields at golden dawn",
+        "video_prompt": "bird glides across the sky, people below look up"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "KHỔNG TỬ CHỜ KHÔNG ĐẾN",
+        "voiceover": "Còn Khổng Tử, sống giữa thời loạn, đã than trong Luận Ngữ: chim phượng chẳng đến, ta hết hy vọng rồi.",
+        "label": "✅",
+        "image_prompt": "elderly Confucius in plain robes standing alone on a hill under a grey empty sky, looking for a bird that never comes",
+        "video_prompt": "wind moves his sleeves, empty sky, slow pull-back"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "HƠN 4.000 HẠT NGỌC TRAI",
+        "voiceover": "Hai nghìn năm sau, phượng hoàng lên mũ hoàng hậu. Phượng quan nhà Minh có chín rồng, chín phượng và hơn bốn nghìn hạt ngọc trai.",
+        "label": "✅",
+        "image_prompt": "Ming dynasty empress phoenix crown of gold filigree with kingfisher-blue feathers, dragons and phoenixes, thousands of pearls, displayed in a dark museum case",
+        "video_prompt": "slow orbit around the crown, pearls catch the light"
+      },
+      {
+        "duration_s": 5,
+        "on_screen_text": "THEO DÕI ĐỂ XEM TIẾP",
+        "voiceover": "Theo dõi Sơn Hải Kỳ Thú để gặp thêm thần thú phương Đông.",
+        "label": "",
+        "image_prompt": "fenghuang perched on a wutong tree branch beside bamboo, misty mountains behind",
+        "video_prompt": "bird spreads its long tail and takes off"
+      }
+    ]
   }
 }

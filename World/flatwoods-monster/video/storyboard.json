@@ -78,7 +78,7 @@
       "duration_s": 12,
       "label": "",
       "source": "ai",
-      "voiceover": "Ngày nay Flatwoods có ghế khổng lồ hình quái vật và cả một bảo tàng. Một con cú đã làm nên huyền thoại.",
+      "voiceover": "Ngày nay Flatwoods có ghế khổng lồ hình quái vật và cả một bảo tàng. Rất có thể, một con cú đã làm nên huyền thoại.",
       "visual": "Ghế khổng lồ hình quái vật.",
       "image_prompt": "giant roadside chair shaped like the red-faced spade-hooded monster in a small town",
       "video_prompt": "camera cranes up"
@@ -97,5 +97,68 @@
       "text": "ALIEN HAY CON CÚ?",
       "prompt": "red-faced spade-hooded giant figure in a flashlight beam on a dark hill"
     }
+  },
+  "reel": {
+    "music": "synth retro thập niên 50, theremin rùng rợn, nhịp tăng dần (YouTube Audio Library: Sci-fi / Suspense)",
+    "caption": "Năm 1952 nó làm 7 người bỏ chạy. Năm 2026 nó lên biển số xe. Quái vật Flatwoods là gì?",
+    "hashtags": [
+      "#flatwoodsmonster",
+      "#braxie",
+      "#westvirginia",
+      "#ufo",
+      "#sinhvathuyenbi",
+      "#cryptid"
+    ],
+    "cta": "Bạn tin là người ngoài hành tinh hay một con cú? Bình luận nhé!",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "QUÁI VẬT LÊN BIỂN SỐ XE",
+        "label": "✅",
+        "voiceover": "Con quái vật này vừa được in lên biển số xe!",
+        "image_prompt": "close-up of a vintage-style car license plate illustration of a 3-meter tall figure with a round blood-red face and a pointed ace-of-spades shaped hood, glowing eyes, dark green body with skirt-like folds",
+        "video_prompt": "quick zoom out from the plate to a foggy rural road at night"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "12/9/1952, FLATWOODS",
+        "label": "❓",
+        "voiceover": "Tối 12 tháng 9 năm 1952, ở Flatwoods, West Virginia, bảy người kể đã thấy một hình người cao ba mét, mặt đỏ rực, đầu như quân bích.",
+        "image_prompt": "1950s group of townspeople with one flashlight climbing a dark wooded hill, a red pulsing glow at the top",
+        "video_prompt": "flashlight beam sweeps, red glow pulses"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "CẢNH SÁT: KHÔNG THẤY GÌ",
+        "label": "❓",
+        "voiceover": "Nhân chứng kể nó rít lên và lướt tới, cả nhóm bỏ chạy. Cảnh sát trưởng đến sau thì không thấy, không nghe, không ngửi thấy gì.",
+        "image_prompt": "3-meter tall figure with a round blood-red face, a pointed ace-of-spades shaped hood around the head, glowing eyes, dark green body with skirt-like folds, lit by a flashlight beam among trees",
+        "video_prompt": "the figure glides forward, flashlight drops to the ground"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "THỦ PHẠM: MỘT CON CÚ?",
+        "label": "✅",
+        "voiceover": "Nhà điều tra Joe Nickell đưa ra lời giải: vệt sáng là sao băng, ánh đỏ là đèn hiệu máy bay, còn quái vật có lẽ là một con cú lợn đậu trên cành.",
+        "image_prompt": "barn owl perched on a tree branch at night, heart-shaped pale face lit by a flashlight, leaves below forming a skirt-like shape",
+        "video_prompt": "owl turns its head and hisses, camera slowly pulls back"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "BRAXIE, NGÔI SAO CỦA BANG",
+        "label": "✅",
+        "voiceover": "Vậy mà cuối năm 2026, bang West Virginia bán biển số xe có hình Braxie, tên thân mật của quái vật Flatwoods.",
+        "image_prompt": "giant roadside chair shaped like a 3-meter tall figure with a round red face and ace-of-spades shaped hood, small-town West Virginia in daylight",
+        "video_prompt": "slow orbit around the chair, cars pass in the background"
+      },
+      {
+        "duration_s": 4,
+        "on_screen_text": "CÚ HAY NGƯỜI NGOÀI HÀNH TINH?",
+        "label": "",
+        "voiceover": "Một con cú, hay một vị khách từ vũ trụ?",
+        "image_prompt": "starry night sky over wooded West Virginia hills with a meteor streak",
+        "video_prompt": "meteor streaks across the sky, camera tilts down to the hill"
+      }
+    ]
   }
 }

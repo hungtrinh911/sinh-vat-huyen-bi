@@ -14,28 +14,28 @@
 
 ## Cảnh 2 — Khu TNT (00:08–00:20) ❓
 
-**Lời thoại:** Họ đang ở khu TNT, một kho thuốc nổ bỏ hoang từ Thế chiến II gần Point Pleasant, West Virginia. Trong những tháng sau, hàng chục người kể đã thấy nó.
+**Lời thoại:** Họ đang ở khu TNT, một nhà máy thuốc nổ bỏ hoang từ Thế chiến II gần Point Pleasant, West Virginia. Trong 13 tháng sau, hàng chục người kể đã thấy nó.
 
 **Hình ảnh:** Lô cốt bê tông bỏ hoang trong rừng đêm.
 **Nguồn hình:** ai
 
-## Cảnh 3 — Tên gọi (00:20–00:30) ✅
+## Cảnh 3 — Tên gọi (00:20–00:30) ❓
 
-**Lời thoại:** Báo chí đặt tên nó là Mothman, người bướm, theo trào lưu phim Batman trên truyền hình lúc đó.
+**Lời thoại:** Báo chí gọi nó là Mothman, người bướm, một cái tên được cho là lấy cảm hứng từ trào lưu Batman lúc đó.
 
 **Hình ảnh:** Trang báo cũ với tiêu đề lớn.
 **Nguồn hình:** ai
 
 ## Cảnh 4 — Thảm họa (00:30–00:45) ✅
 
-**Lời thoại:** Ngày 15 tháng 12 năm 1967, cầu Silver Bridge sập trong giờ cao điểm. 46 người chết. Từ đó, người ta tin Mothman là điềm báo.
+**Lời thoại:** Ngày 15 tháng 12 năm 1967, cầu Silver Bridge sập trong giờ cao điểm. 46 người chết. Từ đó, nhiều người tin Mothman là điềm báo.
 
 **Hình ảnh:** Cầu treo trên sông Ohio ban đêm; ảnh tư liệu cầu sập.
 **Nguồn hình:** archive
 
 ## Cảnh 5 — Khoa học (00:45–01:01) ✅
 
-**Lời thoại:** Nguyên nhân sập cầu là một thanh liên kết thép bị nứt. Còn Mothman? Nhà sinh học Robert Smith cho rằng đó là sếu đồi cát, cao gần bằng người, quanh mắt có mảng đỏ.
+**Lời thoại:** Nguyên nhân sập cầu là một thanh liên kết thép có vết khuyết tật nhỏ. Còn Mothman? Nhà sinh học Robert Smith cho rằng đó là sếu đồi cát, cao gần bằng người, quanh mắt có mảng đỏ.
 
 **Hình ảnh:** Sếu đồi cát dang cánh trong ánh đèn pha.
 **Nguồn hình:** ai

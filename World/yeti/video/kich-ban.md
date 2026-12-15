@@ -14,21 +14,21 @@
 
 ## Cảnh 2 — Truyền thuyết (00:08–00:21) 📜
 
-**Lời thoại:** Người Sherpa kể về Yeti, sinh vật hoang dã của núi cao. Báo chí phương Tây gọi nó là Người tuyết đáng ghê tởm từ năm 1921.
+**Lời thoại:** Người Sherpa kể về Yeti, sinh vật hoang dã của núi cao. Năm 1921, một nhà báo dịch sai lời kể, và báo chí phương Tây gọi nó là Người tuyết đáng ghê tởm.
 
 **Hình ảnh:** Tu viện Tây Tạng trong tuyết, cờ cầu nguyện.
 **Nguồn hình:** ai
 
 ## Cảnh 3 — Da đầu Yeti (00:21–00:34) ✅
 
-**Lời thoại:** Một tu viện ở Khumjung giữ một da đầu Yeti. Năm 1960, đoàn của Edmund Hillary mượn đi phân tích. Kết luận: làm từ da sơn dương.
+**Lời thoại:** Tu viện Khumjung giữ một da đầu Yeti. Năm 1960, đoàn của Edmund Hillary mượn đi phân tích. Kết luận: làm từ da một loài rất giống sơn dương.
 
 **Hình ảnh:** Hiện vật da đầu hình nón trong hộp gỗ.
 **Nguồn hình:** ai
 
 ## Cảnh 4 — DNA (00:34–00:50) ✅
 
-**Lời thoại:** Năm 2017, nhóm của Charlotte Lindqvist xét nghiệm 9 mẫu Yeti: xương, răng, da, lông. 8 mẫu là gấu, gồm gấu nâu Himalaya và gấu ngựa. Mẫu còn lại là chó.
+**Lời thoại:** Năm 2017, nhóm của Charlotte Lindqvist xét nghiệm 9 mẫu Yeti: xương, răng, da, lông. 8 mẫu là gấu, phần lớn là gấu nâu Tây Tạng, còn có gấu nâu Himalaya và gấu ngựa. Mẫu còn lại là chó.
 
 **Hình ảnh:** Phòng thí nghiệm, ống nghiệm dán nhãn YETI.
 **Nguồn hình:** ai

@@ -28,14 +28,14 @@
 
 ## Cảnh 4 — Đôn Hoàng (00:35–00:50) ✅
 
-**Lời thoại:** Đây không chỉ là truyền thuyết. Trong hang Đôn Hoàng, người ta tìm thấy bản chép tay Bạch Trạch Tinh Quái Đồ từ hơn nghìn năm trước.
+**Lời thoại:** Đây không chỉ là truyền thuyết. Trong hang Đôn Hoàng, người ta tìm thấy bản chép tay Bạch Trạch Tinh Quái Đồ từ đời Đường, nay ở Paris và London.
 
 **Hình ảnh:** Hang Đôn Hoàng, bản thảo cổ.
 **Nguồn hình:** ai
 
 ## Cảnh 5 — Bùa hộ mệnh (00:50–01:02) ✅
 
-**Lời thoại:** Tranh Bạch Trạch được treo để trừ tà, ở Nhật thời Edo còn được mang theo khi đi đường hay mùa dịch bệnh.
+**Lời thoại:** Tranh Bạch Trạch được treo trong nhà để trừ tà. Ở Nhật, năm 1858 khi dịch tả hoành hành ở Edo, người ta đặt tranh Bạch Trạch lên gối trước khi ngủ.
 
 **Hình ảnh:** Tranh Bạch Trạch treo trước cửa.
 **Nguồn hình:** ai

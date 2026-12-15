@@ -23,7 +23,7 @@
       "duration_s": 8,
       "label": "❓",
       "source": "ai",
-      "voiceover": "Năm 1976, sáu cán bộ địa phương ở Thần Nông Giá báo gặp một sinh vật lạ trên đường. Cả Trung Quốc phát sốt vì dã nhân.",
+      "voiceover": "Tháng 5 năm 1976, một xe jeep chở các cán bộ địa phương ở Thần Nông Giá báo gặp một sinh vật lông đỏ đi hai chân. Cả Trung Quốc phát sốt vì dã nhân.",
       "visual": "Xe jeep thập niên 70 trên đường núi, bóng lông đỏ.",
       "image_prompt": "1970s jeep on a mountain road in central China at dawn, a reddish hairy figure crossing ahead",
       "video_prompt": "figure turns and vanishes into forest"
@@ -45,7 +45,7 @@
       "duration_s": 14,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Năm 1977, Viện Khoa học Trung Quốc tổ chức đoàn khảo sát lớn. Hàng chục năm sau đó, người ta thu được lông, dấu chân, thậm chí cả xác.",
+      "voiceover": "Năm 1977, Viện Khoa học Trung Quốc đưa hơn một trăm người vào rừng suốt bốn tháng. Hàng chục năm sau đó, người ta thu được lông, dấu chân, thậm chí cả xác.",
       "visual": "Đoàn khảo sát trong rừng.",
       "image_prompt": "large 1970s Chinese scientific expedition with backpacks and plaster casts in a misty forest",
       "video_prompt": "team examines a footprint"
@@ -56,7 +56,7 @@
       "duration_s": 15,
       "label": "✅",
       "source": "ai",
-      "voiceover": "Kết quả: tất cả bằng chứng đều thuộc động vật đã biết, gấu, khỉ và vượn. Đến cuối thập niên 1980, giới khoa học gần như từ bỏ.",
+      "voiceover": "Kết quả: tất cả bằng chứng đều thuộc động vật đã biết như gấu, khỉ, sơn dương, thậm chí là người. Đến cuối thập niên 1980, giới khoa học gần như từ bỏ.",
       "visual": "Khỉ vàng mũi hếch trên cây.",
       "image_prompt": "golden snub-nosed monkey with reddish-golden fur on a snowy branch in Shennongjia",
       "video_prompt": "monkey leaps between branches"
@@ -98,5 +98,60 @@
       "text": "BIGFOOT TRUNG QUỐC",
       "prompt": "red-haired wild man silhouette in misty Chinese mountain forest"
     }
+  },
+  "reel": {
+    "music": "trống trầm + tiếng rừng đêm, nhịp hồi hộp (nhạc có giấy phép)",
+    "caption": "Năm 1976 một xe jeep chở cán bộ gặp 'người lông đỏ' ở Thần Nông Giá. Trung Quốc huy động hơn 100 người đi tìm. Họ tìm được gì?",
+    "hashtags": [
+      "#danhan",
+      "#thannonggia",
+      "#yeren",
+      "#bigfoot",
+      "#bian",
+      "#reels"
+    ],
+    "cta": "Bạn tin dã nhân có thật không? Bình luận và theo dõi để xem tập Bigfoot.",
+    "shots": [
+      {
+        "duration_s": 3,
+        "on_screen_text": "5 GIỜ SÁNG, 1976",
+        "voiceover": "Năm giờ sáng, đèn xe chiếu vào một thứ lông đỏ đang đi bằng hai chân.",
+        "label": "❓",
+        "image_prompt": "1970s jeep headlights on a mountain road in central China before dawn, a tall reddish-brown haired wild man about 2 meters walking upright with long arms crossing ahead into dense forest",
+        "video_prompt": "headlights sweep, the figure turns its head and strides into the trees"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "BỐN NGƯỜI ĐUỔI THEO",
+        "voiceover": "Đó là lời kể của những cán bộ địa phương ở Thần Nông Giá. Bốn người nhảy xuống xe đuổi theo, nhưng nó biến vào bụi rậm.",
+        "label": "❓",
+        "image_prompt": "four men in 1970s Chinese cadre jackets chasing into dense misty mountain forest at dawn, a tall reddish-brown haired upright figure vanishing between trees",
+        "video_prompt": "handheld chase camera, branches whip past, the figure disappears"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "HƠN 100 NGƯỜI SĂN TÌM",
+        "voiceover": "Năm 1977, Viện Khoa học Trung Quốc đưa hơn một trăm người vào rừng suốt bốn tháng. Họ thấy ổ, lông, dấu chân lớn.",
+        "label": "✅",
+        "image_prompt": "1970s Chinese scientific expedition with soldiers and researchers in a misty forest, measuring a large footprint in mud, plaster cast, notebooks",
+        "video_prompt": "slow push-in on the giant footprint as researchers kneel around it"
+      },
+      {
+        "duration_s": 9,
+        "on_screen_text": "KẾT QUẢ BẤT NGỜ",
+        "voiceover": "Nhưng khi phân tích, lông và xác đều là của gấu, khỉ, sơn dương, thậm chí là của người.",
+        "label": "✅",
+        "image_prompt": "laboratory table with labelled hair samples and a bear skull, a microscope, 1980s documents stamped with Chinese characters",
+        "video_prompt": "rack focus from the hair samples to the bear skull"
+      },
+      {
+        "duration_s": 8,
+        "on_screen_text": "LÔNG VÀNG CÓ THẬT",
+        "voiceover": "Còn khu rừng này thì có thật một loài linh trưởng lông vàng cam: hơn một nghìn sáu trăm con khỉ vàng mũi hếch.",
+        "label": "✅",
+        "image_prompt": "golden snub-nosed monkey with bright orange fur sitting on a mossy branch in misty Shennongjia forest, looking at the camera",
+        "video_prompt": "the monkey turns its head toward the camera and leaps away"
+      }
+    ]
   }
 }

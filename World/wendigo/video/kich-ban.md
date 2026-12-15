@@ -28,14 +28,14 @@
 
 ## Cảnh 4 — Bi kịch thật (00:31–00:47) ✅
 
-**Lời thoại:** Năm 1879, một người Cree tên Swift Runner đã giết và ăn thịt chính gia đình mình trong mùa đông đói. Vụ án thường được gắn với cái gọi là Wendigo psychosis.
+**Lời thoại:** Mùa đông 1878 sang 1879, một người Cree tên Swift Runner đã giết chính gia đình mình trong cơn đói, dù kho tiếp tế chỉ cách khoảng bốn mươi cây số. Ông bị treo cổ cuối năm 1879. Vụ án thường được gắn với cái gọi là Wendigo psychosis, một khái niệm nay bị nhiều nhà nghiên cứu nghi ngờ.
 
 **Hình ảnh:** Cabin cô độc trong tuyết.
 **Nguồn hình:** ai
 
 ## Cảnh 5 — Ý nghĩa (00:47–01:02) ✅
 
-**Lời thoại:** Ngày nay, nhiều cộng đồng bản địa dùng Wendigo để nói về lòng tham: thứ càng ăn càng đói, càng lấy càng muốn lấy thêm, kể cả tàn phá thiên nhiên.
+**Lời thoại:** Ngày nay, nhiều tác giả bản địa dùng Wendigo để nói về lòng tham: thứ càng ăn càng đói, càng lấy càng muốn lấy thêm, kể cả tàn phá thiên nhiên.
 
 **Hình ảnh:** Rừng bị chặt, bóng Wendigo khổng lồ trên nền trời.
 **Nguồn hình:** ai

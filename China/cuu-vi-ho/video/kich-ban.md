@@ -7,7 +7,7 @@
 
 ## Cảnh 1 — Hook (00:00–00:08) ✅
 
-**Lời thoại:** Sơn Hải Kinh viết: ở núi Thanh Khâu có loài thú như cáo, chín đuôi, tiếng kêu như trẻ con, ăn thịt người.
+**Lời thoại:** Sơn Hải Kinh viết: ở núi Thanh Khâu có loài thú như cáo, chín đuôi, tiếng kêu như trẻ sơ sinh, ăn thịt người.
 
 **Hình ảnh:** Cuộn Sơn Hải Kinh mở ra thành cáo chín đuôi.
 **Nguồn hình:** ai
@@ -21,7 +21,7 @@
 
 ## Cảnh 3 — Tu luyện (00:20–00:33) 📜
 
-**Lời thoại:** Học giả Quách Phác viết: cáo năm mươi tuổi hóa thành đàn bà, trăm tuổi thành mỹ nữ, nghìn tuổi thông thiên.
+**Lời thoại:** Sách Huyền Trung Ký đời Tấn, tương truyền của Quách Phác, viết: cáo năm mươi tuổi hóa thành đàn bà, trăm tuổi thành mỹ nữ, nghìn tuổi thông với trời, thành thiên hồ.
 
 **Hình ảnh:** Cáo biến hình thành người dưới trăng.
 **Nguồn hình:** ai
