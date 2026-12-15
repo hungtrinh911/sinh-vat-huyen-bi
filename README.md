@@ -3,6 +3,10 @@
 Kho tư liệu về các sinh vật huyền bí (cryptid) và sinh vật trong truyền thuyết, dùng làm nền cho loạt video.
 Mỗi sinh vật có một hồ sơ riêng gồm nguồn gốc, mô tả, truyền thuyết, các lần nhìn thấy, giải thích khoa học, nguồn tham khảo và ý tưởng kịch bản.
 
+## Làm video bằng giao diện web
+
+Thư mục [`studio/`](studio/README.md) là web app chạy trên máy: chọn loài, chọn giọng (VieNeu tiếng Việt, Kokoro tiếng Anh), chọn kịch bản có sẵn hoặc để DeepSeek viết mới, bấm **Tạo video** và theo dõi từng bước trực tiếp. Hướng dẫn cài trên Mac ở [studio/README.md](studio/README.md).
+
 ## Quy ước độ tin cậy
 
 Mỗi thông tin trong hồ sơ được gắn nhãn để không lẫn truyền thuyết với sự thật:

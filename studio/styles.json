@@ -1,0 +1,30 @@
+[
+  {
+    "id": "storybook",
+    "name": "Tranh minh họa board game (gần kiểu Leder Games)",
+    "note": "Mảng màu phẳng, chất gouache, hình khối đậm, bảng màu trầm ấm. Mô phỏng phong cách chung, không chép tác phẩm cụ thể.",
+    "prompt": "storybook board game illustration, hand-painted gouache texture, flat bold shapes with soft painterly shading, whimsical folk-tale atmosphere, limited muted earthy palette with warm accent colors, clean readable silhouettes, subtle paper grain, full scene composition, no text",
+    "negative": "photorealistic, 3d render, text, watermark, logo, signature, deformed, blurry, low quality, gore"
+  },
+  {
+    "id": "channel",
+    "name": "Theo phong cách của kênh (channel.json)",
+    "note": "World: phim tài liệu tối màu. China: thủy mặc kết hợp điện ảnh.",
+    "prompt": "",
+    "negative": ""
+  },
+  {
+    "id": "dark-storybook",
+    "name": "Truyện cổ tích u tối (minh họa sách)",
+    "note": "Minh họa sách kiểu cổ, ánh trăng, sương mù, hợp chuyện kinh dị nhẹ.",
+    "prompt": "dark fairy tale book illustration, textured gouache and ink, moonlit fog, deep blues and amber lantern light, dramatic silhouettes, painterly brush strokes, full scene composition, no text",
+    "negative": "photorealistic, 3d render, cartoon, anime, text, watermark, logo, signature, deformed, blurry, gore"
+  },
+  {
+    "id": "sticker",
+    "name": "Sticker / cutout (để so sánh)",
+    "note": "Hình dán viền trắng, màu phẳng. Rẻ và vui nhưng trông kém 'điện ảnh'.",
+    "prompt": "die-cut sticker illustration, thick white outline, flat vector colors, simple pastel background, cute, centered subject, no text",
+    "negative": "photorealistic, text, watermark, logo, deformed, blurry"
+  }
+]
